@@ -2,6 +2,8 @@
 
 A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecommuting) resources.
 
+> **Cari loker remote otomatis:** lihat [JOBS.md](JOBS.md) - diperbarui tiap 3 jam dari Remotive, RemoteOK, Jobicy, Himalayas, dan We Work Remotely. Filter ada di [`config/job-search.json`](config/job-search.json).
+
 ## Languages
 
 - [English (default)](README.md)
