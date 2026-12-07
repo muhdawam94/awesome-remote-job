@@ -99,6 +99,23 @@
     "title": "Senior Federal Platform Engineer",
     "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
+  "1d9aa64d2008e5e6": {
+    "company": "Keeper Security",
+    "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring an experienced Senior Software Engineer to join our Vault team. In this role, you will help design and build modern, high-performance web and Electron-based desktop applications that secure data for millions of users",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "1d9aa64d2008e5e6",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:03:20+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Front-End Programming",
+      "Full-Time"
+    ],
+    "title": "Senior Frontend Software Engineer, Web Vault",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+  },
   "2987ec01732f4ef3": {
     "company": "Anthropic",
     "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a",
@@ -115,6 +132,22 @@
     ],
     "title": "Research Engineer, Machine Learning (RL Velocity)",
     "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-machine-learning-rl-velocity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+  },
+  "30221cafb0641bb7": {
+    "company": "Supabase",
+    "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "30221cafb0641bb7",
+    "location": "Anywhere",
+    "posted": "2026-12-07T04:04:43+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Software Engineering"
+    ],
+    "title": "SDK Engineer - Python",
+    "url": "https://jobicy.com/jobs/159374-sdk-engineer-python"
   },
   "344c064c422efec9": {
     "company": "Sezzle",
@@ -148,6 +181,71 @@
     ],
     "title": "Software Engineer, Developer Relations",
     "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556"
+  },
+  "3701f888f2693550": {
+    "company": "Prime Intellect",
+    "excerpt": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. Our platform, Lab, unifies compute, environments, evaluations, secure sandboxes, high-performance t",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "3701f888f2693550",
+    "location": "APAC, USA",
+    "posted": "2026-12-07T05:06:08+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "DevOps & Infrastructure"
+    ],
+    "title": "Member of Technical Staff - GPU Infrastructure",
+    "url": "https://jobicy.com/jobs/167822-member-of-technical-staff-gpu-infrastructure"
+  },
+  "3c1fb733357bd2bf": {
+    "company": "Supabase",
+    "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking a p",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "3c1fb733357bd2bf",
+    "location": "Anywhere",
+    "posted": "2026-12-07T04:04:32+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "DevOps & Infrastructure"
+    ],
+    "title": "Platform Engineer, Edge & Networking",
+    "url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking"
+  },
+  "3cfe51858a23106d": {
+    "company": "Affirm",
+    "excerpt": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the role Join Affirm as a Machine Learning Engineering Manager and",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "3cfe51858a23106d",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:01:44+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "All Other Remote",
+      "Full-Time"
+    ],
+    "title": "Manager, Machine Learning Engineering",
+    "url": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  "44b26595c87698ad": {
+    "company": "Supabase",
+    "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "44b26595c87698ad",
+    "location": "Anywhere",
+    "posted": "2026-12-07T04:04:50+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "DevOps & Infrastructure"
+    ],
+    "title": "OrioleDB Deployment Engineer",
+    "url": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer"
   },
   "4b61ef184c847268": {
     "company": "GitLab",
@@ -200,6 +298,23 @@
     "title": "Staff Machine Learning Engineer",
     "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
+  "5d39f95413344141": {
+    "company": "Pinterest",
+    "excerpt": "Headquarters: San Francisco, CA, US; New York, NY, US; Seattle, WA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "5d39f95413344141",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:03:20+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "All Other Remote",
+      "Full-Time"
+    ],
+    "title": "Staff Machine Learning Engineer, Content Understanding",
+    "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-content-understanding?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
   "692394e9a12445ef": {
     "company": "Reddit",
     "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
@@ -233,6 +348,23 @@
     ],
     "title": "Machine Learning Engineer II (ROA + LTV ML)",
     "url": "https://weworkremotely.com/remote-jobs/affirm-machine-learning-engineer-ii-roa-ltv-ml?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  "6c8732b8d02d7127": {
+    "company": "Zscaler",
+    "excerpt": "Headquarters: Remote - USA; Santa Clara, California, USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data l",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "6c8732b8d02d7127",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:01:17+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Principal Site Reliability Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "6d09409d73fa02e5": {
     "company": "Mindrift",
@@ -268,6 +400,83 @@
     ],
     "title": "QA Analyst, Keeper App (Backend & Platform)",
     "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
+  "6fc774437aff7088": {
+    "company": "Reddit",
+    "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "6fc774437aff7088",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:03:41+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Front-End Programming",
+      "Full-Time"
+    ],
+    "title": "Senior Frontend Software Engineer, Consumer Engineering",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+  },
+  "72a0025253c61f06": {
+    "company": "Reddit",
+    "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "72a0025253c61f06",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:03:41+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Front-End Programming",
+      "Full-Time"
+    ],
+    "title": "Senior Frontend Engineer, Ads Creative",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+  },
+  "75e8c0d829ec9155": {
+    "company": "micro1",
+    "excerpt": "Role Title: AI Video Evaluator Role Type: Contractor with flexible hours Location: Remote micro1 is engaging AI Video Evaluators to contribute to a customer's innovative robotics project.",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "75e8c0d829ec9155",
+    "location": "Remote",
+    "posted": "2026-12-07T12:20:13+00:00",
+    "salary": "$12/hourly-$15/hourly",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "AI-Video-Evaluator",
+      "Video-Content-Evaluation",
+      "AI-Content-Evaluator",
+      "AI-Evaluator",
+      "Video-AI",
+      "AI-Content-Evaluation",
+      "AI-Quality-Evaluator",
+      "AI-Content-Quality-Evaluator",
+      "AI-ML-Evaluator",
+      "AI-Evaluation",
+      "AI-Safety-Evaluator"
+    ],
+    "title": "AI Video Evaluator",
+    "url": "https://himalayas.app/companies/micro1/jobs/ai-video-evaluator?utm_source=api"
+  },
+  "775e0ff70ee9d7cb": {
+    "company": "Supabase",
+    "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "775e0ff70ee9d7cb",
+    "location": "Anywhere",
+    "posted": "2026-12-07T04:04:18+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "DevOps & Infrastructure"
+    ],
+    "title": "FinOps Engineer",
+    "url": "https://jobicy.com/jobs/159370-finops-engineer"
   },
   "8454fac33c6af109": {
     "company": "Anthropic",
@@ -392,6 +601,23 @@
     "title": "Full-Stack Developer",
     "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
   },
+  "a2e6e36be51f0c88": {
+    "company": "Anthropic",
+    "excerpt": "Headquarters: Remote-Friendly, United States; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for societ",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "a2e6e36be51f0c88",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:01:52+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Security Engineer, Offensive Security",
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-offensive-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
   "a45decf27e4454ad": {
     "company": "Pinterest",
     "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
@@ -442,6 +668,22 @@
     ],
     "title": "Forward Deployed Engineer",
     "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+  },
+  "b71239be855f378e": {
+    "company": "Supabase",
+    "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers: Database, Auth, Storage, Edge Functions, Realtime, and Vector Search, all deeply integrated. About the Role Developers decide what to build with by listening to people they trust, mu",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "b71239be855f378e",
+    "location": "Anywhere",
+    "posted": "2026-12-07T04:04:01+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Marketing & Sales"
+    ],
+    "title": "Senior Developer Relations, Twitter Brand Rep",
+    "url": "https://jobicy.com/jobs/159353-senior-developer-relations-twitter-brand-rep"
   },
   "bb57250fd027afe8": {
     "company": "Polygon Labs",
@@ -544,6 +786,23 @@
     "title": "Sr. UX Engineer",
     "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
   },
+  "d1fba90de9c16605": {
+    "company": "Sezzle",
+    "excerpt": "Headquarters: Türkiye, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with sea",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "d1fba90de9c16605",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:04:13+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
   "d2e8db2fec389c6b": {
     "company": "Sezzle",
     "excerpt": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seam",
@@ -627,6 +886,57 @@
     ],
     "title": "Strategic Client Architect",
     "url": "https://weworkremotely.com/remote-jobs/wrike-strategic-client-architect-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
+  "dba2d9a66d54868f": {
+    "company": "Anthropic",
+    "excerpt": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gro",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "dba2d9a66d54868f",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:01:52+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-rf-and-technical-surveillance-countermeasures?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "dfd90c4ceb70a920": {
+    "company": "Dropbox",
+    "excerpt": "Headquarters: Remote - Canada: Select locations Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM and build the shared platform capabilities that support dependable endpoint operations. You will combine hands-on",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "dfd90c4ceb70a920",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:02:53+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "e60e58fb09a26a3a": {
+    "company": "Pinterest",
+    "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
+    "first_seen": "2026-12-07T13:18:06.807959+00:00",
+    "id": "e60e58fb09a26a3a",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-07T06:03:20+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "title": "Staff Machine Learning Engineer, Ads Lightweight Ranking",
+    "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-ads-lightweight-ranking?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   "ec9e7edfb8de1597": {
     "company": "Keeper Security",
