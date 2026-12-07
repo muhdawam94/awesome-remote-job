@@ -1,4 +1,21 @@
 {
+  "00bd75ff47fc7ef5": {
+    "company": "Reddit",
+    "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+    "first_seen": "2026-12-07T02:32:31.810456+00:00",
+    "id": "00bd75ff47fc7ef5",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-06T18:34:47+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Sales and Marketing",
+      "Full-Time"
+    ],
+    "title": "Senior Forward Deployed Engineer (AI Enablement)",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
+  },
   "0887433d6450823e": {
     "company": "Freenome",
     "excerpt": "About this opportunity: In this role, you will design and build reliable, maintainable, scalable architectures that drive our life-saving mission to transform cancer detection. You will join a cross-functional group of scientists and engineers, navigating complex technical challe",
@@ -64,6 +81,23 @@
     ],
     "title": "Senior Payments Engineer — Acquiring & Payment Processing",
     "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
+  "1a24fd9ebfe41fab": {
+    "company": "Keeper Security",
+    "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Federal Platform Engineer to support the deployment, operation, and sustainment of Keeper solutions across U.S. Government environments, including IL5, IL6, and classified networks. This is a 100% remote posi",
+    "first_seen": "2026-12-07T02:32:31.810456+00:00",
+    "id": "1a24fd9ebfe41fab",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-06T18:32:27+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Senior Federal Platform Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "2987ec01732f4ef3": {
     "company": "Anthropic",
@@ -149,6 +183,23 @@
     "title": "Demo Architect, EMEA",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-demo-architect-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
   },
+  "5a676789f4195186": {
+    "company": "Pinterest",
+    "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
+    "first_seen": "2026-12-07T02:32:31.810456+00:00",
+    "id": "5a676789f4195186",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-06T18:31:44+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "title": "Staff Machine Learning Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+  },
   "692394e9a12445ef": {
     "company": "Reddit",
     "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
@@ -182,6 +233,24 @@
     ],
     "title": "Machine Learning Engineer II (ROA + LTV ML)",
     "url": "https://weworkremotely.com/remote-jobs/affirm-machine-learning-engineer-ii-roa-ltv-ml?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  "6d09409d73fa02e5": {
+    "company": "Mindrift",
+    "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
+    "first_seen": "2026-12-07T02:32:31.810456+00:00",
+    "id": "6d09409d73fa02e5",
+    "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
+    "posted": "2026-12-07T00:27:06+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "AI-Data-Contributor",
+      "Data-Contributor",
+      "Medical-Data-Contributor"
+    ],
+    "title": "Medical Lab Report Holder - Freelance AI Data Contributor",
+    "url": "https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor?utm_source=api"
   },
   "6d1755d72e30066f": {
     "company": "Keeper Security",
@@ -323,6 +392,40 @@
     "title": "Full-Stack Developer",
     "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
   },
+  "a45decf27e4454ad": {
+    "company": "Pinterest",
+    "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
+    "first_seen": "2026-12-07T02:32:31.810456+00:00",
+    "id": "a45decf27e4454ad",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-06T18:31:43+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "All Other Remote",
+      "Full-Time"
+    ],
+    "title": "Staff Data Scientist, Trust and Safety",
+    "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-data-scientist-trust-and-safety?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  "b05a3a942351e503": {
+    "company": "Anthropic",
+    "excerpt": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gro",
+    "first_seen": "2026-12-07T02:32:31.810456+00:00",
+    "id": "b05a3a942351e503",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-06T18:32:19+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "All Other Remote",
+      "Full-Time"
+    ],
+    "title": "Security Data Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-security-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
   "b19cdbecbaa1c692": {
     "company": "Databricks",
     "excerpt": "Headquarters: Remote - Brazil; Sao Paulo, Brazil CSQ128R152 About the Team The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to design, build, and producti",
@@ -372,6 +475,23 @@
     ],
     "title": "Principal Software Engineer (Applied AI)",
     "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+  },
+  "c7894d254db26a75": {
+    "company": "Stripe",
+    "excerpt": "Headquarters: US - Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business",
+    "first_seen": "2026-12-07T02:32:31.810456+00:00",
+    "id": "c7894d254db26a75",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-06T18:33:16+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Offensive Security Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "c869fa13d5759afa": {
     "company": "Stripe",
@@ -424,6 +544,23 @@
     "title": "Sr. UX Engineer",
     "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
   },
+  "d2e8db2fec389c6b": {
+    "company": "Sezzle",
+    "excerpt": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seam",
+    "first_seen": "2026-12-07T02:32:31.810456+00:00",
+    "id": "d2e8db2fec389c6b",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-06T18:33:44+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Senior Security Engineer, Network & Zero Trust",
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-network-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
   "d3c9d41a23a10014": {
     "company": "Healthie",
     "excerpt": "Our Mission Healthie is an AI-Native, ONC Certified EHR for modern outpatient healthcare.Â Healthie is proud to power clinically excellent healthcare for over 40,000 providers who deliver clinically excellent healthcare - longitudinal and collaboratively, with patient and provide",
@@ -456,6 +593,23 @@
     ],
     "title": "Senior Backend Engineer, Compliance Engineering",
     "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
+  "d5923208786bd995": {
+    "company": "Dropbox",
+    "excerpt": "Headquarters: Remote - Poland Role Description As a Senior Atlassian Cloud Engineer at Dropbox, you will design, build, and evolve the platforms that help our employees collaborate and get support. With a focus on Jira Service Management (JSM), you will own solutions that simplif",
+    "first_seen": "2026-12-07T02:32:31.810456+00:00",
+    "id": "d5923208786bd995",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-06T18:31:44+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "dabcc248650a8ca9": {
     "company": "Wrike",

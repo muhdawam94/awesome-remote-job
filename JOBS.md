@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 07 Dec 2026 01:22 WIB  
-**Baru:** 0 | **Total match:** 32  
+**Terakhir update:** 07 Dec 2026 09:32 WIB  
+**Baru:** 9 | **Total match:** 41  
 **Sumber:** remotive (14), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,12 +13,31 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-Belum ada lowongan baru pada pengecekan ini.
+| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
+| --- | --- | --- | --- | --- | --- |
+| NEW [Medical Lab Report Holder - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 07 Dec 07:27 WIB |
+| NEW [Senior Forward Deployed Engineer (AI Enablement)](https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:34 WIB |
+| NEW [Senior Security Engineer, Network & Zero Trust](https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-network-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:33 WIB |
+| NEW [Offensive Security Engineer](https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Stripe | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:33 WIB |
+| NEW [Senior Federal Platform Engineer](https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:32 WIB |
+| NEW [Security Data Engineer](https://weworkremotely.com/remote-jobs/anthropic-security-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:32 WIB |
+| NEW [Staff Machine Learning Engineer](https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:31 WIB |
+| NEW [Senior Atlassian Cloud Engineer, Jira Service Management](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:31 WIB |
+| NEW [Staff Data Scientist, Trust and Safety](https://weworkremotely.com/remote-jobs/pinterest-staff-data-scientist-trust-and-safety?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:31 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| NEW [Medical Lab Report Holder - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 07 Dec 07:27 WIB |
+| NEW [Senior Forward Deployed Engineer (AI Enablement)](https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:34 WIB |
+| NEW [Senior Security Engineer, Network & Zero Trust](https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-network-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:33 WIB |
+| NEW [Offensive Security Engineer](https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Stripe | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:33 WIB |
+| NEW [Senior Federal Platform Engineer](https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:32 WIB |
+| NEW [Security Data Engineer](https://weworkremotely.com/remote-jobs/anthropic-security-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:32 WIB |
+| NEW [Staff Machine Learning Engineer](https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:31 WIB |
+| NEW [Senior Atlassian Cloud Engineer, Jira Service Management](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:31 WIB |
+| NEW [Staff Data Scientist, Trust and Safety](https://weworkremotely.com/remote-jobs/pinterest-staff-data-scientist-trust-and-safety?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:31 WIB |
 | [Full Stack (Python & React) Developer](https://himalayas.app/companies/hivex/jobs/full-stack-python-react-developer-880151218?utm_source=api) | Hivex | Remote | - | Himalayas | 07 Dec 00:02 WIB |
 | [Data Analyst II](https://jobicy.com/jobs/167731-data-analyst-ii) | Motive | APAC | - | Jobicy | 06 Dec 15:37 WIB |
 | [Machine Learning Engineer II (ROA + LTV ML)](https://weworkremotely.com/remote-jobs/affirm-machine-learning-engineer-ii-roa-ltv-ml?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Anywhere in the World | - | WeWorkRemotely | 06 Dec 13:04 WIB |
