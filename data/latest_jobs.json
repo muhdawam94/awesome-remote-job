@@ -1,18 +1,188 @@
 {
-  "updated": "2026-12-08T04:22:38.191652+00:00",
-  "count": 77,
-  "new": 18,
+  "updated": "2026-12-08T18:19:16.398319+00:00",
+  "count": 88,
+  "new": 11,
   "jobs": [
     {
-      "id": "6de999f781da406e",
-      "title": "⚪️ Software Architect — Network Router OS (Unix)",
+      "id": "8b644667bc0ab1d6",
+      "title": "Applied AI Architect, Public Sector (State & Local Government)",
+      "company": "Anthropic",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-state-local-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:04:39+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Customer Support",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial f",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
+      "id": "ad8e6f11a4e0822a",
+      "title": "Applied AI Architect, Public Sector (GovTech)",
+      "company": "Anthropic",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-govtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:04:39+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Customer Support",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and f",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
+      "id": "a37f237b5d0c3729",
+      "title": "Senior Software Engineer (Colombia)",
+      "company": "Sezzle",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:04:20+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Back-End Programming",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Colombia, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with se",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
+      "id": "6a54bd271a082389",
+      "title": "Senior Software Engineer (Chile)",
+      "company": "Sezzle",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:04:09+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Back-End Programming",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Chile, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seaml",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
+      "id": "46de1ea506ec1ba9",
+      "title": "Manager, RevOps Business Automation (AI Workflows & GTM Systems)",
+      "company": "Twilio",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:03:56+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Product",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
+      "id": "9506b6fdf30a91cb",
+      "title": "Architect, Software Engineering",
+      "company": "Twilio",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:03:51+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
+      "id": "c2914680aa9b1d02",
+      "title": "Strategic Solutions Engineer, East",
+      "company": "Glean",
+      "url": "https://weworkremotely.com/remote-jobs/glean-strategic-solutions-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:03:44+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Customer Support",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
+      "id": "5f9a2a70fec900b5",
+      "title": "Senior Machine Learning Engineer, Ads ML Efficiency",
+      "company": "Reddit",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:03:23+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
+      "id": "c14eb5c24070817d",
+      "title": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
+      "company": "Reddit",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-forecasting-scenarios?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:03:22+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
+      "id": "8610e59f414e2cf6",
+      "title": "Security Engineer, Corporate Security",
+      "company": "Coinbase",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-corporate-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-08T06:03:09+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps and Sysadmin",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
+    },
+    {
       "company": "Аrctic7",
-      "url": "https://himalayas.app/companies/rctic7/jobs/software-architect-network-router-os-unix?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "About the project We’re working on a software router used by Fortune 500 companies, focused on high-speed VPN connections and enhanced security across various platforms.",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "6de999f781da406e",
       "location": "Remote",
       "posted": "2026-12-08T01:19:51+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Software-Architect",
@@ -20,8 +190,8 @@
         "Systems-Software-Engineer",
         "Network-OS-Engineer"
       ],
-      "excerpt": "About the project We’re working on a software router used by Fortune 500 companies, focused on high-speed VPN connections and enhanced security across various platforms.",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
+      "title": "⚪️ Software Architect — Network Router OS (Unix)",
+      "url": "https://himalayas.app/companies/rctic7/jobs/software-architect-network-router-os-unix?utm_source=api"
     },
     {
       "id": "35531836ee7da768",
@@ -58,21 +228,38 @@
       "first_seen": "2026-12-08T04:22:38.191652+00:00"
     },
     {
-      "id": "3dbfe1c57e72b23e",
-      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
       "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - US: Select locations Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will own and improve Dropbox’s Windows endpoint platform. You will bring deep Windows and Intune expertise, make patching and application delivery more",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "3dbfe1c57e72b23e",
       "location": "Anywhere in the World",
       "posted": "2026-12-07T18:34:21+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - US: Select locations Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will own and improve Dropbox’s Windows endpoint platform. You will bring deep Windows and Intune expertise, make patching and application delivery more",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
+      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+    },
+    {
+      "company": "Reddit",
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "91ca2200b73580f2",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-07T18:33:12+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "source": "WeWorkRemotely",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time"
+      ],
+      "title": "Senior Machine Learning Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     },
     {
       "id": "e7c70499f549306d",
@@ -92,157 +279,140 @@
       "first_seen": "2026-12-08T04:22:38.191652+00:00"
     },
     {
-      "id": "91ca2200b73580f2",
-      "title": "Senior Machine Learning Engineer",
-      "company": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:33:12+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
-    },
-    {
-      "id": "ef99f9b9d4f356eb",
-      "title": "Senior Engineer, Security Automation",
       "company": "Twilio",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "ef99f9b9d4f356eb",
       "location": "Anywhere in the World",
       "posted": "2026-12-07T18:33:12+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
+      "title": "Senior Engineer, Security Automation",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
-      "id": "a3e582d96471ee02",
-      "title": "Senior Linux Engineer, Privileged Access",
       "company": "Keeper Security",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-linux-engineer-privileged-access?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Linux Systems Engineer to join our Privileged Access Management team and help build secure endpoint privilege management capabilities for Linux environments. This is a 100% remote position, with an opportunit",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "a3e582d96471ee02",
       "location": "Anywhere in the World",
       "posted": "2026-12-07T18:33:11+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Linux Systems Engineer to join our Privileged Access Management team and help build secure endpoint privilege management capabilities for Linux environments. This is a 100% remote position, with an opportunit",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
+      "title": "Senior Linux Engineer, Privileged Access",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-linux-engineer-privileged-access?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
-      "id": "40a8937be0780c00",
-      "title": "Senior Analytics Engineer",
       "company": "Twilio",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "40a8937be0780c00",
       "location": "Anywhere in the World",
       "posted": "2026-12-07T18:33:00+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "All Other Remote",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
+      "title": "Senior Analytics Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
     },
     {
-      "id": "f311f53775b61bdb",
-      "title": "Senior Software Engineer, Identity",
       "company": "Upstart",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "f311f53775b61bdb",
       "location": "Anywhere in the World",
       "posted": "2026-12-07T18:31:38+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
+      "title": "Senior Software Engineer, Identity",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
-      "id": "071f6303be55f034",
-      "title": "Senior Software Engineer, Home Lending",
       "company": "Upstart",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:31:33+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
       "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
-    },
-    {
-      "id": "ff13f224f8ec403f",
-      "title": "Security Technology Deployment Specialist",
-      "company": "Anthropic",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-security-technology-deployment-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "WeWorkRemotely",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "071f6303be55f034",
       "location": "Anywhere in the World",
       "posted": "2026-12-07T18:31:33+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Product",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
+      "title": "Senior Software Engineer, Home Lending",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     },
     {
-      "id": "4de7de088de1f183",
-      "title": "Partner Solutions Engineer, Ecosystem",
-      "company": "Stripe",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "company": "Anthropic",
+      "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "ff13f224f8ec403f",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-07T18:31:33+00:00",
+      "salary": "",
+      "salary_min_usd": null,
       "source": "WeWorkRemotely",
+      "tags": [
+        "Product",
+        "Full-Time"
+      ],
+      "title": "Security Technology Deployment Specialist",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-security-technology-deployment-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+    },
+    {
+      "company": "Stripe",
+      "excerpt": "Headquarters: US-NYC; US-SF; US-Chicago; US-Atlanta; US-Seattle; US-Remote Please note - for candidates living within 35 miles of a Stripe office (San Francisco, Seattle, New York, Chicago or Georgia) we operate a hybrid work policy where 50% office attendance per month is expect",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "4de7de088de1f183",
       "location": "Anywhere in the World",
       "posted": "2026-12-07T18:31:27+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Product",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: US-NYC; US-SF; US-Chicago; US-Atlanta; US-Seattle; US-Remote Please note - for candidates living within 35 miles of a Stripe office (San Francisco, Seattle, New York, Chicago or Georgia) we operate a hybrid work policy where 50% office attendance per month is expect",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
+      "title": "Partner Solutions Engineer, Ecosystem",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     },
     {
-      "id": "474fd117a8d447da",
-      "title": "Staff Machine Learning Engineer, Homefeed",
       "company": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
+      "first_seen": "2026-12-08T04:22:38.191652+00:00",
+      "id": "474fd117a8d447da",
       "location": "Anywhere in the World",
       "posted": "2026-12-07T18:30:50+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "All Other Remote",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00"
+      "title": "Staff Machine Learning Engineer, Homefeed",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
     },
     {
       "company": "micro1",
@@ -553,6 +723,33 @@
       ],
       "title": "Senior Developer Relations, Twitter Brand Rep",
       "url": "https://jobicy.com/jobs/159353-senior-developer-relations-twitter-brand-rep"
+    },
+    {
+      "id": "6508115c0aae7f62",
+      "title": "Tier III Service Desk Engineer",
+      "company": "Unio Digital",
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "source": "Remotive",
+      "location": "Worldwide",
+      "posted": "2026-12-07T01:10:52+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "azure",
+        "cisco",
+        "security",
+        "video",
+        "documentation",
+        "hardware",
+        "helpdesk",
+        "onboarding",
+        "MSP",
+        "ticketing",
+        "Microsoft 365",
+        "IT systems"
+      ],
+      "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S",
+      "first_seen": "2026-12-08T18:19:16.398319+00:00"
     },
     {
       "company": "Mindrift",
@@ -1180,37 +1377,37 @@
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556"
     },
     {
-      "id": "d3c9d41a23a10014",
-      "title": "Staff Engineer, Mobile",
       "company": "Healthie",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
-      "source": "RemoteOK",
+      "excerpt": "Our Mission Healthie is an AI-Native, ONC Certified EHR for modern outpatient healthcare.Â Healthie is proud to power clinically excellent healthcare for over 40,000 providers who deliver clinically excellent healthcare - longitudinal and collaboratively, with patient and provide",
+      "first_seen": "2026-12-06T18:20:55.384674+00:00",
+      "id": "d3c9d41a23a10014",
       "location": "Worldwide",
       "posted": "2026-12-04T05:40:10+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "RemoteOK",
       "tags": [
         "programming"
       ],
-      "excerpt": "Our Mission Healthie is an AI-Native, ONC Certified EHR for modern outpatient healthcare.Â Healthie is proud to power clinically excellent healthcare for over 40,000 providers who deliver clinically excellent healthcare - longitudinal and collaboratively, with patient and provide",
-      "first_seen": "2026-12-06T18:20:55.384674+00:00"
+      "title": "Staff Engineer, Mobile",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549"
     },
     {
-      "id": "d4ec07340866e52c",
-      "title": "Senior Backend Engineer, Compliance Engineering",
       "company": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "first_seen": "2026-12-06T18:20:55.384674+00:00",
+      "id": "d4ec07340866e52c",
       "location": "Anywhere in the World",
       "posted": "2026-12-03T18:33:22+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Back-End Programming",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-06T18:20:55.384674+00:00"
+      "title": "Senior Backend Engineer, Compliance Engineering",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
     },
     {
       "company": "Reddit",
@@ -1297,21 +1494,21 @@
       "first_seen": "2026-12-06T18:20:55.384674+00:00"
     },
     {
-      "company": "Smartsheet",
-      "excerpt": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual task",
-      "first_seen": "2026-12-06T18:20:55.384674+00:00",
       "id": "9484e3522def4599",
+      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "posted": "2026-12-02T06:02:44+00:00",
       "salary": "",
       "salary_min_usd": null,
-      "source": "WeWorkRemotely",
       "tags": [
         "Front-End Programming",
         "Full-Time"
       ],
-      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+      "excerpt": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual task",
+      "first_seen": "2026-12-06T18:20:55.384674+00:00"
     },
     {
       "company": "Maven Clinic",
