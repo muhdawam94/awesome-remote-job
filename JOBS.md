@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 10 Dec 2026 16:33 WIB  
-**Baru:** 7 | **Total match:** 100  
-**Sumber:** remotive (13), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
+**Terakhir update:** 11 Dec 2026 12:51 WIB  
+**Baru:** 10 | **Total match:** 100  
+**Sumber:** remotive (14), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -15,20 +15,33 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Junior Boomi Developer](https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Solvative | Asia Only | - | WeWorkRemotely | 10 Dec 16:20 WIB |
-| NEW [PHP Backend Developer (Laravel) - UKRAINE ONLY](https://himalayas.app/companies/keepgo/jobs/php-backend-developer-laravel?utm_source=api) | Keepgo | Remote | - | Himalayas | 10 Dec 14:17 WIB |
-| NEW [Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799) | Collibra | Asia | - | RemoteOK | 09 Dec 10:40 WIB |
-| NEW [AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)](https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Lunavia | Anywhere in the World | - | WeWorkRemotely | 07 Dec 21:11 WIB |
-| NEW [Senior .NET Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Lemon.io | Anywhere in the World | - | WeWorkRemotely | 04 Dec 19:49 WIB |
-| NEW [Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Lemon.io | Anywhere in the World | - | WeWorkRemotely | 19 Nov 23:12 WIB |
-| NEW [Senior Fullstack Developer (React.js / Node.js)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 19 Nov 17:40 WIB |
+| NEW [Senior DevOps Engineer](https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api) | Juakali | Remote | - | Himalayas | 11 Dec 10:58 WIB |
+| NEW [Media Programmer (Audio, Video, Graphics & 3D)](https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api) | micro1 | Remote | $60/hourly-$120/hourly | Himalayas | 11 Dec 10:20 WIB |
+| NEW [Product Security Engineer](https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Level AI | Asia Only | - | WeWorkRemotely | 11 Dec 02:20 WIB |
+| NEW [Information Security Engineer](https://weworkremotely.com/remote-jobs/level-ai-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Level AI | Asia Only | - | WeWorkRemotely | 11 Dec 02:00 WIB |
+| NEW [Senior Site Reliability Engineer](https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Fastly | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:34 WIB |
+| NEW [Senior Privacy Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:34 WIB |
+| NEW [AI Staff Application Security Engineer \| Sweden \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:33 WIB |
+| NEW [AI Staff Application Security Engineer \| Spain \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:33 WIB |
+| NEW [Senior Backend Product Software Engineer](https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:32 WIB |
+| NEW [Staff Software Engineer, App Promotion](https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:31 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Junior Boomi Developer](https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Solvative | Asia Only | - | WeWorkRemotely | 10 Dec 16:20 WIB |
-| NEW [PHP Backend Developer (Laravel) - UKRAINE ONLY](https://himalayas.app/companies/keepgo/jobs/php-backend-developer-laravel?utm_source=api) | Keepgo | Remote | - | Himalayas | 10 Dec 14:17 WIB |
+| NEW [Senior DevOps Engineer](https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api) | Juakali | Remote | - | Himalayas | 11 Dec 10:58 WIB |
+| NEW [Media Programmer (Audio, Video, Graphics & 3D)](https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api) | micro1 | Remote | $60/hourly-$120/hourly | Himalayas | 11 Dec 10:20 WIB |
+| NEW [Product Security Engineer](https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Level AI | Asia Only | - | WeWorkRemotely | 11 Dec 02:20 WIB |
+| NEW [Information Security Engineer](https://weworkremotely.com/remote-jobs/level-ai-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Level AI | Asia Only | - | WeWorkRemotely | 11 Dec 02:00 WIB |
+| NEW [Senior Site Reliability Engineer](https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Fastly | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:34 WIB |
+| NEW [Senior Privacy Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:34 WIB |
+| NEW [AI Staff Application Security Engineer \| Sweden \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:33 WIB |
+| NEW [AI Staff Application Security Engineer \| Spain \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:33 WIB |
+| NEW [Senior Backend Product Software Engineer](https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:32 WIB |
+| NEW [Staff Software Engineer, App Promotion](https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:31 WIB |
+| [Junior Boomi Developer](https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Solvative | Asia Only | - | WeWorkRemotely | 10 Dec 16:20 WIB |
+| [PHP Backend Developer (Laravel) - UKRAINE ONLY](https://himalayas.app/companies/keepgo/jobs/php-backend-developer-laravel?utm_source=api) | Keepgo | Remote | - | Himalayas | 10 Dec 14:17 WIB |
 | [Member of Technical Staff, Vulnerability Researcher](https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-vulnerability-researcher?utm_source=api) | micro1 | Remote | $240k/annual-$400k/annual | Himalayas | 10 Dec 01:57 WIB |
 | [Staff / Senior Data Center Security Engineer](https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:35 WIB |
 | [Staff+ Application Security Engineer](https://weworkremotely.com/remote-jobs/anthropic-staff-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:35 WIB |
@@ -50,7 +63,7 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Software Engineer (Mexico)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 09 Dec 13:02 WIB |
 | [Enterprise Applications Engineer, Zendesk](https://weworkremotely.com/remote-jobs/gitlab-enterprise-applications-engineer-zendesk?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 09 Dec 13:01 WIB |
 | [Associate Backend Engineer](https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 09 Dec 13:01 WIB |
-| NEW [Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799) | Collibra | Asia | - | RemoteOK | 09 Dec 10:40 WIB |
+| [Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799) | Collibra | Asia | - | RemoteOK | 09 Dec 10:40 WIB |
 | [Staff Site Reliability Engineer](https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:34 WIB |
 | [Senior Developer Support Engineer, Object Storage](https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:34 WIB |
 | [Senior/Principal Backend Software Engineer (Decisioning)](https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Upgrade | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:33 WIB |
@@ -85,7 +98,7 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Security Technology Deployment Specialist](https://weworkremotely.com/remote-jobs/anthropic-security-technology-deployment-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:31 WIB |
 | [Partner Solutions Engineer, Ecosystem](https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Stripe | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:31 WIB |
 | [Staff Machine Learning Engineer, Homefeed](https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:30 WIB |
-| NEW [AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)](https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Lunavia | Anywhere in the World | - | WeWorkRemotely | 07 Dec 21:11 WIB |
+| [AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)](https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Lunavia | Anywhere in the World | - | WeWorkRemotely | 07 Dec 21:11 WIB |
 | [AI Video Evaluator](https://himalayas.app/companies/micro1/jobs/ai-video-evaluator?utm_source=api) | micro1 | Remote | $12/hourly-$15/hourly | Himalayas | 07 Dec 19:20 WIB |
 | [Senior Site Reliability Engineer](https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 07 Dec 13:04 WIB |
 | [Senior Frontend Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 07 Dec 13:03 WIB |
@@ -117,16 +130,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Full Stack (Python & React) Developer](https://himalayas.app/companies/hivex/jobs/full-stack-python-react-developer-880151218?utm_source=api) | Hivex | Remote | - | Himalayas | 07 Dec 00:02 WIB |
 | [Senior Security Engineer AI and Cloud](https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681) | SimSpace Corporation | Remote | $110k-$170k | RemoteOK | 06 Dec 23:00 WIB |
 | [Software Engineer](https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680) | BHG Financial | Remote, Florida | - | RemoteOK | 06 Dec 23:00 WIB |
-| [Quality Assurance Engineer (Enterprise Solutions)](https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679) | CFRA Research | Asia | - | RemoteOK | 06 Dec 22:40 WIB |
-| [Data Scientist, Equity Research](https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676) | CFRA Research | Asia | - | RemoteOK | 06 Dec 21:40 WIB |
-| [Data Analyst II](https://jobicy.com/jobs/167731-data-analyst-ii) | Motive | APAC | - | Jobicy | 06 Dec 15:37 WIB |
-| [Machine Learning Engineer II (ROA + LTV ML)](https://weworkremotely.com/remote-jobs/affirm-machine-learning-engineer-ii-roa-ltv-ml?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Anywhere in the World | - | WeWorkRemotely | 06 Dec 13:04 WIB |
-| [Senior DevOps Engineer (IL5 / FedRAMP High)](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Anywhere in the World | - | WeWorkRemotely | 06 Dec 13:04 WIB |
-| [Senior DevOps Engineer, EMEA](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Anywhere in the World | - | WeWorkRemotely | 06 Dec 13:04 WIB |
-| [Research Engineer, Machine Learning (RL Velocity)](https://weworkremotely.com/remote-jobs/anthropic-research-engineer-machine-learning-rl-velocity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 06 Dec 13:04 WIB |
-| [Research Engineer / Scientist, Pre-training](https://weworkremotely.com/remote-jobs/anthropic-research-engineer-scientist-pre-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 06 Dec 13:04 WIB |
-| [Sr. UX Engineer](https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 06 Dec 13:03 WIB |
-| [Senior Data Scientist, Safety](https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-safety?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 06 Dec 13:01 WIB |
 
 ## Filter Aktif
 

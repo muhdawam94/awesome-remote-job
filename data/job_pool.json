@@ -356,27 +356,6 @@
     "title": "Customer Success Engineer, MEA",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
-  "321bfe212f9e2f11": {
-    "company": "Proxify AB",
-    "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Fullstack Developer skilled in React.js and Node.js for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to",
-    "first_seen": "2026-12-10T09:33:32.705719+00:00",
-    "id": "321bfe212f9e2f11",
-    "location": "Anywhere in the World",
-    "posted": "2026-11-19T10:40:24+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Full-Stack Programming",
-      "Full-Time",
-      "JavaScript",
-      "Node.js",
-      "React",
-      "and Full Stack Dev"
-    ],
-    "title": "Senior Fullstack Developer (React.js / Node.js)",
-    "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-  },
   "344c064c422efec9": {
     "company": "Sezzle",
     "excerpt": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seam",
@@ -643,6 +622,23 @@
     "title": "Partner Solutions Engineer, Ecosystem",
     "url": "https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
+  "4dff69a70dcefbf7": {
+    "company": "Level AI",
+    "excerpt": "Headquarters: India, Remote Level AI was founded in 2019 and is a Series C startup headquartered in Mountain View, California. Level AI revolutionizes customer engagement by transforming contact centers into strategic assets. Our AI-native platform leverages advanced technologies",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "4dff69a70dcefbf7",
+    "location": "Asia Only",
+    "posted": "2026-12-10T19:20:19+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Product Security Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
   "5044372f5ecb178d": {
     "company": "SimSpace Corporation",
     "excerpt": "The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security: clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI). The only way to achieve thi",
@@ -706,6 +702,44 @@
     ],
     "title": "Demo Architect, EMEA",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-demo-architect-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
+  },
+  "54280d7351cfdbdd": {
+    "company": "Level AI",
+    "excerpt": "Headquarters: India, Remote Level AI was founded in 2019 and is a Series C startup headquartered in Mountain View, California. Level AI revolutionizes customer engagement by transforming contact centers into strategic assets. Our AI-native platform leverages advanced technologies",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "54280d7351cfdbdd",
+    "location": "Asia Only",
+    "posted": "2026-12-10T19:00:22+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Information Security Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/level-ai-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "571ed07fd2b8301d": {
+    "company": "Juakali",
+    "excerpt": "This is a remote position. Who are we? We are Juakali, a FinTech start-up providing a platform for the microfinance lending market.",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "571ed07fd2b8301d",
+    "location": "Remote",
+    "posted": "2026-12-11T03:58:00+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "DevOps-Engineer",
+      "Cloud-Engineer",
+      "Site-Reliability-Engineer",
+      "Platform-Engineer",
+      "Software-Engineer"
+    ],
+    "title": "Senior DevOps Engineer",
+    "url": "https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api"
   },
   "5a0c51179651a2ce": {
     "company": "Okta",
@@ -1064,6 +1098,23 @@
     "title": "AI Video Evaluator",
     "url": "https://himalayas.app/companies/micro1/jobs/ai-video-evaluator?utm_source=api"
   },
+  "75fd111326271a51": {
+    "company": "Pinterest",
+    "excerpt": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a missi",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "75fd111326271a51",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-10T18:31:24+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Back-End Programming",
+      "Full-Time"
+    ],
+    "title": "Staff Software Engineer, App Promotion",
+    "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
   "775e0ff70ee9d7cb": {
     "company": "Supabase",
     "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
@@ -1097,35 +1148,22 @@
     "title": "Senior Software Engineer - Treasury",
     "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
-  "83127a9f8822d544": {
-    "company": "Lemon.io",
-    "excerpt": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers throug",
-    "first_seen": "2026-12-10T09:33:32.705719+00:00",
-    "id": "83127a9f8822d544",
+  "7f6071ae9f1e78f9": {
+    "company": "Grafana Labs",
+    "excerpt": "Headquarters: Spain (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standa",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "7f6071ae9f1e78f9",
     "location": "Anywhere in the World",
-    "posted": "2026-11-19T16:12:15+00:00",
+    "posted": "2026-12-10T18:33:36+00:00",
     "salary": "",
     "salary_min_usd": null,
     "source": "WeWorkRemotely",
     "tags": [
-      "Full-Stack Programming",
-      "Full-Time",
-      "AWS",
-      "Azure",
-      "Node.js",
-      "Python",
-      "React",
-      "Ruby",
-      "Ruby on Rails",
-      "Engineer",
-      "Senior",
-      "Developer",
-      "Full Stack Dev",
-      "Full Time",
-      "English"
+      "DevOps and Sysadmin",
+      "Full-Time"
     ],
-    "title": "Senior React Full-stack Developer",
-    "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    "title": "AI Staff Application Security Engineer | Spain | Remote",
+    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "8454fac33c6af109": {
     "company": "Anthropic",
@@ -1228,6 +1266,23 @@
     ],
     "title": "Senior Machine Learning Engineer",
     "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+  },
+  "926b1441a9bb6c66": {
+    "company": "Reddit",
+    "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "926b1441a9bb6c66",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-10T18:34:07+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Senior Privacy Engineer, Compliance Engineering",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "942f71a214d838c1": {
     "company": "Keeper Security",
@@ -1471,6 +1526,40 @@
     "title": "Applied AI Architect, Public Sector (GovTech)",
     "url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-govtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
+  "adb56db21ec941f6": {
+    "company": "Fastly",
+    "excerpt": "Headquarters: Australia (Remote) Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ application",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "adb56db21ec941f6",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-10T18:34:35+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "ae6d251e481e81ee": {
+    "company": "Dropbox",
+    "excerpt": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver excep",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "ae6d251e481e81ee",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-10T18:32:28+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Back-End Programming",
+      "Full-Time"
+    ],
+    "title": "Senior Backend Product Software Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
   "b05a3a942351e503": {
     "company": "Anthropic",
     "excerpt": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gro",
@@ -1637,6 +1726,32 @@
     ],
     "title": "Data Analytics Engineer",
     "url": "https://weworkremotely.com/remote-jobs/coinbase-data-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  "c110175d442f37e1": {
+    "company": "micro1",
+    "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Media Programmers to contribute to a project focused on improving advanced AI systems.",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "c110175d442f37e1",
+    "location": "Remote",
+    "posted": "2026-12-11T03:20:34+00:00",
+    "salary": "$60/hourly-$120/hourly",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "Multimedia-Developer",
+      "Multimedia-Software-Engineer",
+      "Media-Software-Engineer",
+      "Multimedia-Engineer",
+      "Media-Systems-Engineer",
+      "Audio-Visual-Programming-Jobs",
+      "Multimedia-Solutions-Developer",
+      "Programmer",
+      "Software-Developer",
+      "Application-Developer"
+    ],
+    "title": "Media Programmer (Audio, Video, Graphics & 3D)",
+    "url": "https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api"
   },
   "c14eb5c24070817d": {
     "company": "Reddit",
@@ -2111,6 +2226,23 @@
     ],
     "title": "Senior Engineer, Security Automation",
     "url": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "f023a01bc402609c": {
+    "company": "Grafana Labs",
+    "excerpt": "Headquarters: Sweden (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open stand",
+    "first_seen": "2026-12-11T05:51:40.033630+00:00",
+    "id": "f023a01bc402609c",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-10T18:33:40+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "AI Staff Application Security Engineer | Sweden | Remote",
+    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "f27c48dc83da13e4": {
     "company": "Reddit",
