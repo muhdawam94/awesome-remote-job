@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 12 Dec 2026 06:25 WIB  
-**Baru:** 4 | **Total match:** 100  
-**Sumber:** remotive (13), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
+**Terakhir update:** 12 Dec 2026 21:45 WIB  
+**Baru:** 1 | **Total match:** 100  
+**Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -15,19 +15,17 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [AI Staff Application Security Engineer \| UK \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:34 WIB |
-| NEW [Senior Software Engineer, Core Service Interfaces](https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
-| NEW [Senior Product Security Engineer](https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
-| NEW [Software Engineer](https://jobicy.com/jobs/168504-software-engineer-19) | Carrot | Anywhere | - | Jobicy | 11 Dec 19:45 WIB |
+| NEW [IT Operations Engineer](https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api) | micro1 | Remote | $200k/annual-$225k/annual | Himalayas | 12 Dec 19:20 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [AI Staff Application Security Engineer \| UK \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:34 WIB |
-| NEW [Senior Software Engineer, Core Service Interfaces](https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
-| NEW [Senior Product Security Engineer](https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
-| NEW [Software Engineer](https://jobicy.com/jobs/168504-software-engineer-19) | Carrot | Anywhere | - | Jobicy | 11 Dec 19:45 WIB |
+| NEW [IT Operations Engineer](https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api) | micro1 | Remote | $200k/annual-$225k/annual | Himalayas | 12 Dec 19:20 WIB |
+| [AI Staff Application Security Engineer \| UK \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:34 WIB |
+| [Senior Software Engineer, Core Service Interfaces](https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
+| [Senior Product Security Engineer](https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
+| [Software Engineer](https://jobicy.com/jobs/168504-software-engineer-19) | Carrot | Anywhere | - | Jobicy | 11 Dec 19:45 WIB |
 | [Senior DevOps Engineer](https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api) | Juakali | Remote | - | Himalayas | 11 Dec 10:58 WIB |
 | [Media Programmer (Audio, Video, Graphics & 3D)](https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api) | micro1 | Remote | $60/hourly-$120/hourly | Himalayas | 11 Dec 10:20 WIB |
 | [Product Security Engineer](https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Level AI | Asia Only | - | WeWorkRemotely | 11 Dec 02:20 WIB |
@@ -123,7 +121,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Federal Platform Engineer](https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:32 WIB |
 | [Security Data Engineer](https://weworkremotely.com/remote-jobs/anthropic-security-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:32 WIB |
 | [Staff Machine Learning Engineer](https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:31 WIB |
-| [Senior Atlassian Cloud Engineer, Jira Service Management](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:31 WIB |
 
 ## Filter Aktif
 

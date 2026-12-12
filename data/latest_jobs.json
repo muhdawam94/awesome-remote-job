@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-11T23:25:41.796207+00:00",
+  "updated": "2026-12-12T14:45:26.366300+00:00",
   "count": 100,
-  "new": 4,
+  "new": 1,
   "jobs": [
+    {
+      "id": "c71a8a7e46cbbb19",
+      "title": "IT Operations Engineer",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-12T12:20:19+00:00",
+      "salary": "$200k/annual-$225k/annual",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Operations",
+        "IT-Operations-Engineer",
+        "IT-Infrastructure-Operations-Engineer",
+        "IT-Operations-Engineering",
+        "Systems-Operations-Engineer",
+        "Operations-Engineer",
+        "Infrastructure-Engineer",
+        "Systems-Engineer"
+      ],
+      "excerpt": "IT Operations Engineer: Job Type: Full-time Location: Remote Job Summary: Join our team as a hands-on IT Operations Engineer, where you'll be pivotal in transforming internal technology operations.",
+      "first_seen": "2026-12-12T14:45:26.366300+00:00"
+    },
     {
       "id": "f8b49db402e0c08a",
       "title": "AI Staff Application Security Engineer | UK | Remote",
@@ -55,20 +79,20 @@
       "first_seen": "2026-12-11T23:25:41.796207+00:00"
     },
     {
-      "id": "6a98c27b046a2760",
-      "title": "Software Engineer",
       "company": "Carrot",
-      "url": "https://jobicy.com/jobs/168504-software-engineer-19",
-      "source": "Jobicy",
+      "excerpt": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health s",
+      "first_seen": "2026-12-11T23:25:41.796207+00:00",
+      "id": "6a98c27b046a2760",
       "location": "Anywhere",
       "posted": "2026-12-11T12:45:46+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health s",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00"
+      "title": "Software Engineer",
+      "url": "https://jobicy.com/jobs/168504-software-engineer-19"
     },
     {
       "company": "Juakali",
@@ -169,21 +193,21 @@
       "first_seen": "2026-12-11T05:51:40.033630+00:00"
     },
     {
-      "id": "926b1441a9bb6c66",
-      "title": "Senior Privacy Engineer, Compliance Engineering",
       "company": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "first_seen": "2026-12-11T05:51:40.033630+00:00",
+      "id": "926b1441a9bb6c66",
       "location": "Anywhere in the World",
       "posted": "2026-12-10T18:34:07+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00"
+      "title": "Senior Privacy Engineer, Compliance Engineering",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "company": "Grafana Labs",
@@ -1720,23 +1744,6 @@
       ],
       "title": "Staff Machine Learning Engineer",
       "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-    },
-    {
-      "company": "Dropbox",
-      "excerpt": "Headquarters: Remote - Poland Role Description As a Senior Atlassian Cloud Engineer at Dropbox, you will design, build, and evolve the platforms that help our employees collaborate and get support. With a focus on Jira Service Management (JSM), you will own solutions that simplif",
-      "first_seen": "2026-12-07T02:32:31.810456+00:00",
-      "id": "d5923208786bd995",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-06T18:31:44+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }
