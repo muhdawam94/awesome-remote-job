@@ -181,6 +181,22 @@
     "title": "Software Engineer",
     "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
   },
+  "1565069b154feecb": {
+    "company": "Supabase",
+    "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+    "first_seen": "2026-12-13T21:29:12.248956+00:00",
+    "id": "1565069b154feecb",
+    "location": "APAC",
+    "posted": "2026-12-13T10:37:21+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Software Engineering"
+    ],
+    "title": "Software Engineer - Spark (APAC)",
+    "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac"
+  },
   "156e149a6c6dedeb": {
     "company": "Sezzle",
     "excerpt": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seam",
@@ -232,6 +248,23 @@
     "title": "Associate Backend Engineer",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
+  "1cda0ff697f1cc0e": {
+    "company": "GitLab",
+    "excerpt": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m",
+    "first_seen": "2026-12-13T21:29:12.248956+00:00",
+    "id": "1cda0ff697f1cc0e",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-13T18:30:48+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Back-End Programming",
+      "Full-Time"
+    ],
+    "title": "Intermediate Backend Engineer, Pipeline Authoring",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
   "1d9aa64d2008e5e6": {
     "company": "Keeper Security",
     "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring an experienced Senior Software Engineer to join our Vault team. In this role, you will help design and build modern, high-performance web and Electron-based desktop applications that secure data for millions of users",
@@ -265,6 +298,23 @@
     ],
     "title": "Senior Machine Learning Systems Engineer, ML Platform",
     "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer-ml-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+  },
+  "286ebf9ed57387d7": {
+    "company": "Upstart",
+    "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
+    "first_seen": "2026-12-13T21:29:12.248956+00:00",
+    "id": "286ebf9ed57387d7",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-13T18:34:53+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Software Engineer, Developer Platform",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "2987ec01732f4ef3": {
     "company": "Anthropic",
@@ -1257,6 +1307,23 @@
     "title": "FinOps Engineer",
     "url": "https://jobicy.com/jobs/159370-finops-engineer"
   },
+  "7e2811bc39c9658d": {
+    "company": "Dropbox",
+    "excerpt": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization, you'll take a leading r",
+    "first_seen": "2026-12-13T21:29:12.248956+00:00",
+    "id": "7e2811bc39c9658d",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-13T18:31:50+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
   "7f5d216749cb25bb": {
     "company": "Mercury",
     "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it sitting idle. The Medici family offered a radical alternative. The",
@@ -1426,6 +1493,23 @@
     ],
     "title": "Senior Privacy Engineer, Compliance Engineering",
     "url": "https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "93b64835e4472174": {
+    "company": "GitLab",
+    "excerpt": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m",
+    "first_seen": "2026-12-13T21:29:12.248956+00:00",
+    "id": "93b64835e4472174",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-13T18:30:48+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Back-End Programming",
+      "Full-Time"
+    ],
+    "title": "Intermediate Backend Engineer, Abuse Engineering",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
   "942f71a214d838c1": {
     "company": "Keeper Security",
@@ -1788,6 +1872,23 @@
     "title": "Senior Software Engineer with Accounting Experience",
     "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
   },
+  "b2e6a0d37ae9c6a1": {
+    "company": "Upstart",
+    "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
+    "first_seen": "2026-12-13T21:29:12.248956+00:00",
+    "id": "b2e6a0d37ae9c6a1",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-13T18:34:43+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Software Engineer, Delivery",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
   "b3564a530403413b": {
     "company": "CFRA Research",
     "excerpt": "Quality Assurance Engineer will be responsible for planning, developing, and executing tests for CFRAâs enterprise solutions software. The responsibilities include designing and implementing tests, debugging, and defining corrective actions. The ideal candidate will be responsi",
@@ -1903,6 +2004,23 @@
     ],
     "title": "Data Analytics Engineer",
     "url": "https://weworkremotely.com/remote-jobs/coinbase-data-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  "bf55046afba255d7": {
+    "company": "Coinbase",
+    "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
+    "first_seen": "2026-12-13T21:29:12.248956+00:00",
+    "id": "bf55046afba255d7",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-13T18:33:50+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "title": "Senior Engineering Manager, AI Foundations",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   "c110175d442f37e1": {
     "company": "micro1",
@@ -2377,6 +2495,23 @@
     "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
     "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
+  "e12f58031d8666dd": {
+    "company": "Pinterest",
+    "excerpt": "Headquarters: New York, NY, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspi",
+    "first_seen": "2026-12-13T21:29:12.248956+00:00",
+    "id": "e12f58031d8666dd",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-13T18:31:35+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "title": "Staff Software Engineer, Infrastructure Data Engineering",
+    "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+  },
   "e60e58fb09a26a3a": {
     "company": "Pinterest",
     "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
@@ -2580,6 +2715,23 @@
     ],
     "title": "AI Staff Application Security Engineer | UK | Remote",
     "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "faa36c0c40cee884": {
+    "company": "Anthropic",
+    "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "first_seen": "2026-12-13T21:29:12.248956+00:00",
+    "id": "faa36c0c40cee884",
+    "location": "Anywhere in the World",
+    "posted": "2026-12-13T18:31:35+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "title": "Staff+ Software Engineer, Deployment",
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "fb3092d5814e3836": {
     "company": "Sezzle",

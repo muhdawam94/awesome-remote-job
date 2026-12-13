@@ -1,56 +1,208 @@
 {
-  "updated": "2026-12-13T05:57:15.276613+00:00",
+  "updated": "2026-12-13T21:29:12.248956+00:00",
   "count": 100,
-  "new": 11,
+  "new": 9,
   "jobs": [
     {
-      "id": "3e91b2e9d1e080eb",
-      "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
+      "id": "286ebf9ed57387d7",
+      "title": "Software Engineer, Developer Platform",
+      "company": "Upstart",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-13T18:34:53+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps and Sysadmin",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+    },
+    {
+      "id": "b2e6a0d37ae9c6a1",
+      "title": "Software Engineer, Delivery",
+      "company": "Upstart",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-13T18:34:43+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps and Sysadmin",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+    },
+    {
+      "id": "bf55046afba255d7",
+      "title": "Senior Engineering Manager, AI Foundations",
+      "company": "Coinbase",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-13T18:33:50+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Product",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+    },
+    {
+      "id": "7e2811bc39c9658d",
+      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+      "company": "Dropbox",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-13T18:31:50+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps and Sysadmin",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization, you'll take a leading r",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+    },
+    {
+      "id": "e12f58031d8666dd",
+      "title": "Staff Software Engineer, Infrastructure Data Engineering",
+      "company": "Pinterest",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-13T18:31:35+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Product",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: New York, NY, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspi",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+    },
+    {
+      "id": "faa36c0c40cee884",
+      "title": "Staff+ Software Engineer, Deployment",
+      "company": "Anthropic",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-13T18:31:35+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps and Sysadmin",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+    },
+    {
+      "id": "1cda0ff697f1cc0e",
+      "title": "Intermediate Backend Engineer, Pipeline Authoring",
+      "company": "GitLab",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-13T18:30:48+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Back-End Programming",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+    },
+    {
+      "id": "93b64835e4472174",
+      "title": "Intermediate Backend Engineer, Abuse Engineering",
+      "company": "GitLab",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-13T18:30:48+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Back-End Programming",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+    },
+    {
+      "id": "1565069b154feecb",
+      "title": "Software Engineer - Spark (APAC)",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-13T10:37:21+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+    },
+    {
       "company": "Mindrift",
-      "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-9030592616?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "3e91b2e9d1e080eb",
       "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
       "posted": "2026-12-13T04:49:00+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "AI-Training-Data-Contributor",
         "AI-Data-Contributor",
         "Data-Collection-Specialist",
         "Freelance-Contributor"
       ],
-      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
+      "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-9030592616?utm_source=api"
     },
     {
-      "id": "02d581712db986bd",
-      "title": "Health Lab Report Documents - Freelance AI Data Contributor",
       "company": "Mindrift",
-      "url": "https://himalayas.app/companies/mindrift/jobs/health-lab-report-documents-freelance-ai-data-contributor-1586372839?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "02d581712db986bd",
       "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
       "posted": "2026-12-13T04:39:56+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Data-Contributor",
         "Data-Annotator",
         "Freelance-Contributor"
       ],
-      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Health Lab Report Documents - Freelance AI Data Contributor",
+      "url": "https://himalayas.app/companies/mindrift/jobs/health-lab-report-documents-freelance-ai-data-contributor-1586372839?utm_source=api"
     },
     {
-      "id": "36004b8c2c2589f3",
-      "title": "Core Systems Engineer",
       "company": "Clera",
-      "url": "https://himalayas.app/companies/clera/jobs/core-systems-engineer?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "About the Role Join an early-stage fintech team building reliable trading infrastructure and an AI-powered operating system for traders.",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "36004b8c2c2589f3",
       "location": "Remote",
       "posted": "2026-12-13T03:20:23+00:00",
       "salary": "$100k/annual-$250k/annual",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Operations",
         "Developer",
@@ -59,43 +211,43 @@
         "Systems-Engineer",
         "Distributed-Systems-Developer"
       ],
-      "excerpt": "About the Role Join an early-stage fintech team building reliable trading infrastructure and an AI-powered operating system for traders.",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Core Systems Engineer",
+      "url": "https://himalayas.app/companies/clera/jobs/core-systems-engineer?utm_source=api"
     },
     {
-      "id": "6d09409d73fa02e5",
-      "title": "Medical Lab Report Holder - Freelance AI Data Contributor",
       "company": "Mindrift",
-      "url": "https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-535443727?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card.",
+      "first_seen": "2026-12-07T02:32:31.810456+00:00",
+      "id": "6d09409d73fa02e5",
       "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom, United States",
       "posted": "2026-12-13T03:18:10+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "AI-Data-Contributor",
         "AI-Data-Annotator",
         "Data-Collection-Specialist"
       ],
-      "excerpt": "What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card.",
-      "first_seen": "2026-12-07T02:32:31.810456+00:00"
+      "title": "Medical Lab Report Holder - Freelance AI Data Contributor",
+      "url": "https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-535443727?utm_source=api"
     },
     {
-      "id": "0868719fb0b699de",
-      "title": "Staff Software Engineer, Edge",
       "company": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Palo Alto, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the insp",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "0868719fb0b699de",
       "location": "Anywhere in the World",
       "posted": "2026-12-12T18:33:54+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Palo Alto, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the insp",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Staff Software Engineer, Edge",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     },
     {
       "id": "2c48c88ca76152bb",
@@ -241,21 +393,21 @@
       "url": "https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api"
     },
     {
-      "id": "f8b49db402e0c08a",
-      "title": "AI Staff Application Security Engineer | UK | Remote",
       "company": "Grafana Labs",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and op",
+      "first_seen": "2026-12-11T23:25:41.796207+00:00",
+      "id": "f8b49db402e0c08a",
       "location": "Anywhere in the World",
       "posted": "2026-12-11T18:34:43+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and op",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00"
+      "title": "AI Staff Application Security Engineer | UK | Remote",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "id": "cc0f1dbd098f5b50",
@@ -275,21 +427,21 @@
       "first_seen": "2026-12-11T23:25:41.796207+00:00"
     },
     {
-      "id": "f15a052ccd317aa5",
-      "title": "Senior Product Security Engineer",
       "company": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "first_seen": "2026-12-11T23:25:41.796207+00:00",
+      "id": "f15a052ccd317aa5",
       "location": "Anywhere in the World",
       "posted": "2026-12-11T18:33:22+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00"
+      "title": "Senior Product Security Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "company": "Carrot",
@@ -1595,157 +1747,6 @@
       ],
       "title": "Senior Frontend Software Engineer, Web Vault",
       "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
-    },
-    {
-      "company": "Pinterest",
-      "excerpt": "Headquarters: San Francisco, CA, US; New York, NY, US; Seattle, WA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "5d39f95413344141",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:03:20+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "All Other Remote",
-        "Full-Time"
-      ],
-      "title": "Staff Machine Learning Engineer, Content Understanding",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-content-understanding?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "company": "Pinterest",
-      "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "e60e58fb09a26a3a",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:03:20+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
-      "title": "Staff Machine Learning Engineer, Ads Lightweight Ranking",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-ads-lightweight-ranking?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-    },
-    {
-      "company": "Dropbox",
-      "excerpt": "Headquarters: Remote - Canada: Select locations Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM and build the shared platform capabilities that support dependable endpoint operations. You will combine hands-on",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "dfd90c4ceb70a920",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:02:53+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Anthropic",
-      "excerpt": "Headquarters: Remote-Friendly, United States; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for societ",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "a2e6e36be51f0c88",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:01:52+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Security Engineer, Offensive Security",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-offensive-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Anthropic",
-      "excerpt": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gro",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "dba2d9a66d54868f",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:01:52+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-rf-and-technical-surveillance-countermeasures?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Affirm",
-      "excerpt": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the role Join Affirm as a Machine Learning Engineering Manager and",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "3cfe51858a23106d",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:01:44+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "All Other Remote",
-        "Full-Time"
-      ],
-      "title": "Manager, Machine Learning Engineering",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "company": "Zscaler",
-      "excerpt": "Headquarters: Remote - USA; Santa Clara, California, USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data l",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "6c8732b8d02d7127",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:01:17+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Principal Site Reliability Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Prime Intellect",
-      "excerpt": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. Our platform, Lab, unifies compute, environments, evaluations, secure sandboxes, high-performance t",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "3701f888f2693550",
-      "location": "APAC, USA",
-      "posted": "2026-12-07T05:06:08+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "title": "Member of Technical Staff - GPU Infrastructure",
-      "url": "https://jobicy.com/jobs/167822-member-of-technical-staff-gpu-infrastructure"
-    },
-    {
-      "company": "Supabase",
-      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "44b26595c87698ad",
-      "location": "Anywhere",
-      "posted": "2026-12-07T04:04:50+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "title": "OrioleDB Deployment Engineer",
-      "url": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer"
     }
   ]
 }
