@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 12 Dec 2026 21:45 WIB  
-**Baru:** 1 | **Total match:** 100  
+**Terakhir update:** 13 Dec 2026 12:57 WIB  
+**Baru:** 11 | **Total match:** 100  
 **Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,13 +15,35 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [IT Operations Engineer](https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api) | micro1 | Remote | $200k/annual-$225k/annual | Himalayas | 12 Dec 19:20 WIB |
+| NEW [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-9030592616?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 13 Dec 11:49 WIB |
+| NEW [Health Lab Report Documents - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/health-lab-report-documents-freelance-ai-data-contributor-1586372839?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 13 Dec 11:39 WIB |
+| NEW [Core Systems Engineer](https://himalayas.app/companies/clera/jobs/core-systems-engineer?utm_source=api) | Clera | Remote | $100k/annual-$250k/annual | Himalayas | 13 Dec 10:20 WIB |
+| NEW [Staff Software Engineer, Edge](https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:33 WIB |
+| NEW [Staff Software Quality Engineer](https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Ping Identity | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:33 WIB |
+| NEW [Staff Software Engineer (TS/SCI)](https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:33 WIB |
+| NEW [Principal Product Manager, Tigris Agent Cloud](https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
+| NEW [Senior Software Engineer, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
+| NEW [Intermediate Backend Engineer](https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
+| NEW [Staff AI Product Manager](https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Lattice | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:31 WIB |
+| NEW [Security Engineer, Infrastructure](https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:30 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [IT Operations Engineer](https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api) | micro1 | Remote | $200k/annual-$225k/annual | Himalayas | 12 Dec 19:20 WIB |
+| NEW [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-9030592616?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 13 Dec 11:49 WIB |
+| NEW [Health Lab Report Documents - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/health-lab-report-documents-freelance-ai-data-contributor-1586372839?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 13 Dec 11:39 WIB |
+| NEW [Core Systems Engineer](https://himalayas.app/companies/clera/jobs/core-systems-engineer?utm_source=api) | Clera | Remote | $100k/annual-$250k/annual | Himalayas | 13 Dec 10:20 WIB |
+| [Medical Lab Report Holder - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-535443727?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom, United States | - | Himalayas | 13 Dec 10:18 WIB |
+| NEW [Staff Software Engineer, Edge](https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:33 WIB |
+| NEW [Staff Software Quality Engineer](https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Ping Identity | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:33 WIB |
+| NEW [Staff Software Engineer (TS/SCI)](https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:33 WIB |
+| NEW [Principal Product Manager, Tigris Agent Cloud](https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
+| NEW [Senior Software Engineer, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
+| NEW [Intermediate Backend Engineer](https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
+| NEW [Staff AI Product Manager](https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Lattice | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:31 WIB |
+| NEW [Security Engineer, Infrastructure](https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:30 WIB |
+| [IT Operations Engineer](https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api) | micro1 | Remote | $200k/annual-$225k/annual | Himalayas | 12 Dec 19:20 WIB |
 | [AI Staff Application Security Engineer \| UK \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:34 WIB |
 | [Senior Software Engineer, Core Service Interfaces](https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
 | [Senior Product Security Engineer](https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
@@ -109,18 +131,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Principal Site Reliability Engineer](https://weworkremotely.com/remote-jobs/zscaler-principal-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Zscaler | Anywhere in the World | - | WeWorkRemotely | 07 Dec 13:01 WIB |
 | [Member of Technical Staff - GPU Infrastructure](https://jobicy.com/jobs/167822-member-of-technical-staff-gpu-infrastructure) | Prime Intellect | APAC, USA | - | Jobicy | 07 Dec 12:06 WIB |
 | [OrioleDB Deployment Engineer](https://jobicy.com/jobs/159380-orioledb-deployment-engineer) | Supabase | Anywhere | - | Jobicy | 07 Dec 11:04 WIB |
-| [SDK Engineer - Python](https://jobicy.com/jobs/159374-sdk-engineer-python) | Supabase | Anywhere | - | Jobicy | 07 Dec 11:04 WIB |
-| [Platform Engineer, Edge & Networking](https://jobicy.com/jobs/159366-platform-engineer-edge-networking) | Supabase | Anywhere | - | Jobicy | 07 Dec 11:04 WIB |
-| [FinOps Engineer](https://jobicy.com/jobs/159370-finops-engineer) | Supabase | Anywhere | - | Jobicy | 07 Dec 11:04 WIB |
-| [Senior Developer Relations, Twitter Brand Rep](https://jobicy.com/jobs/159353-senior-developer-relations-twitter-brand-rep) | Supabase | Anywhere | - | Jobicy | 07 Dec 11:04 WIB |
-| [Tier III Service Desk Engineer](https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045) | Unio Digital | Worldwide | - | Remotive | 07 Dec 08:10 WIB |
-| [Medical Lab Report Holder - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 07 Dec 07:27 WIB |
-| [Senior Forward Deployed Engineer (AI Enablement)](https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:34 WIB |
-| [Senior Security Engineer, Network & Zero Trust](https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-network-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:33 WIB |
-| [Offensive Security Engineer](https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Stripe | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:33 WIB |
-| [Senior Federal Platform Engineer](https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:32 WIB |
-| [Security Data Engineer](https://weworkremotely.com/remote-jobs/anthropic-security-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:32 WIB |
-| [Staff Machine Learning Engineer](https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 07 Dec 01:31 WIB |
 
 ## Filter Aktif
 
