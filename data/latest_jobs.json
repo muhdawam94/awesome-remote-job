@@ -1,8 +1,104 @@
 {
-  "updated": "2026-12-13T21:29:12.248956+00:00",
+  "updated": "2026-12-14T13:59:23.839714+00:00",
   "count": 100,
-  "new": 9,
+  "new": 5,
   "jobs": [
+    {
+      "id": "12977417a531fb4d",
+      "title": "AI Trainer (Physical Sciences)",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-14T13:00:10+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "Chemistry-AI-Trainer",
+        "AI-Chemistry-Trainer",
+        "Technical-AI-Trainer",
+        "AI-Model-Trainer",
+        "AI-Data-Trainer",
+        "AI-Training"
+      ],
+      "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experie",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+    },
+    {
+      "id": "f7c7d69de6ef6aec",
+      "title": "AI Trainer (ML Engineering)",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-14T13:00:10+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "AI-Model-Trainer",
+        "AI-ML-Training",
+        "Freelance-Engineering-AI-Trainer",
+        "AI-Training-Data-Engineer",
+        "Technical-AI-Trainer",
+        "AI-Data-Trainer",
+        "AI-Language-Model-Trainer",
+        "Data-Science",
+        "AI-Training"
+      ],
+      "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+    },
+    {
+      "id": "5d6b685768502d9b",
+      "title": "Network Engineer II - IN (IND - 3rd Shift)",
+      "company": "Rackspace",
+      "url": "https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Asia Only",
+      "posted": "2026-12-14T11:40:29+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Customer Support",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: IND-Work from Home-Remote • Requires working knowledge and experience in own job discipline and broadens capabilities • Continues to build knowledge of the company, processes and customers • Performs a range of assignments related to job discipline • Uses prescribed",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+    },
+    {
+      "id": "9db71259d41784ab",
+      "title": "Software Engineer - AI Tooling Infrastructure",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
+      "source": "Jobicy",
+      "location": "Anywhere",
+      "posted": "2026-12-14T08:26:54+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+    },
+    {
+      "id": "3314918093945c3c",
+      "title": "Software Engineer - Turso",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
+      "source": "Jobicy",
+      "location": "Anywhere",
+      "posted": "2026-12-14T08:26:00+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+    },
     {
       "id": "286ebf9ed57387d7",
       "title": "Software Engineer, Developer Platform",
@@ -140,20 +236,20 @@
       "first_seen": "2026-12-13T21:29:12.248956+00:00"
     },
     {
-      "id": "1565069b154feecb",
-      "title": "Software Engineer - Spark (APAC)",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
-      "source": "Jobicy",
+      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00",
+      "id": "1565069b154feecb",
       "location": "APAC",
       "posted": "2026-12-13T10:37:21+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+      "title": "Software Engineer - Spark (APAC)",
+      "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac"
     },
     {
       "company": "Mindrift",
@@ -393,21 +489,21 @@
       "url": "https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api"
     },
     {
-      "company": "Grafana Labs",
-      "excerpt": "Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and op",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00",
       "id": "f8b49db402e0c08a",
+      "title": "AI Staff Application Security Engineer | UK | Remote",
+      "company": "Grafana Labs",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "posted": "2026-12-11T18:34:43+00:00",
       "salary": "",
       "salary_min_usd": null,
-      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "title": "AI Staff Application Security Engineer | UK | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "excerpt": "Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and op",
+      "first_seen": "2026-12-11T23:25:41.796207+00:00"
     },
     {
       "id": "cc0f1dbd098f5b50",
@@ -1652,101 +1748,6 @@
       ],
       "excerpt": "Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States URL: http://mylunavia.com $2,500 to $3,000 USD/month base + % of ad spend + uncapped bonuses. Full-time, remote. One AI drama hits $100K in ad spend. The editor who made it gets $4,250 in bonuses , on top",
       "first_seen": "2026-12-10T09:33:32.705719+00:00"
-    },
-    {
-      "company": "micro1",
-      "excerpt": "Role Title: AI Video Evaluator Role Type: Contractor with flexible hours Location: Remote micro1 is engaging AI Video Evaluators to contribute to a customer's innovative robotics project.",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "75e8c0d829ec9155",
-      "location": "Remote",
-      "posted": "2026-12-07T12:20:13+00:00",
-      "salary": "$12/hourly-$15/hourly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Data Science",
-        "AI-Video-Evaluator",
-        "Video-Content-Evaluation",
-        "AI-Content-Evaluator",
-        "AI-Evaluator",
-        "Video-AI",
-        "AI-Content-Evaluation",
-        "AI-Quality-Evaluator",
-        "AI-Content-Quality-Evaluator",
-        "AI-ML-Evaluator",
-        "AI-Evaluation",
-        "AI-Safety-Evaluator"
-      ],
-      "title": "AI Video Evaluator",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-video-evaluator?utm_source=api"
-    },
-    {
-      "company": "Sezzle",
-      "excerpt": "Headquarters: Türkiye, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with sea",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "d1fba90de9c16605",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:04:13+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Site Reliability Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "id": "6fc774437aff7088",
-      "title": "Senior Frontend Software Engineer, Consumer Engineering",
-      "company": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:03:41+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Front-End Programming",
-        "Full-Time"
-      ],
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00"
-    },
-    {
-      "company": "Reddit",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "72a0025253c61f06",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:03:41+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Front-End Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Frontend Engineer, Ads Creative",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
-    },
-    {
-      "company": "Keeper Security",
-      "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring an experienced Senior Software Engineer to join our Vault team. In this role, you will help design and build modern, high-performance web and Electron-based desktop applications that secure data for millions of users",
-      "first_seen": "2026-12-07T13:18:06.807959+00:00",
-      "id": "1d9aa64d2008e5e6",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T06:03:20+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Front-End Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Frontend Software Engineer, Web Vault",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
     }
   ]
 }
