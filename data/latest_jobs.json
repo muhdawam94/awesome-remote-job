@@ -1,18 +1,43 @@
 {
-  "updated": "2026-12-14T13:59:23.839714+00:00",
+  "updated": "2026-12-15T11:59:47.385062+00:00",
   "count": 100,
-  "new": 5,
+  "new": 1,
   "jobs": [
     {
-      "id": "12977417a531fb4d",
-      "title": "AI Trainer (Physical Sciences)",
-      "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
+      "id": "098417f39d1b208a",
+      "title": "Launch your own AI product: monthly allowance from day one + profit share",
+      "company": "Arkscale Ventures",
+      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
       "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-15T08:26:40+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Product",
+        "Developer",
+        "AI-Product-Developer",
+        "AI-Product-Development",
+        "AI-Product-Builder",
+        "AI-Powered-Product-Development",
+        "AI-Product-Engineer",
+        "AI-Developer",
+        "AI-Product-Manager",
+        "Product-Engineer"
+      ],
+      "excerpt": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
+      "first_seen": "2026-12-15T11:59:47.385062+00:00"
+    },
+    {
+      "company": "micro1",
+      "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experie",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00",
+      "id": "12977417a531fb4d",
       "location": "Remote",
       "posted": "2026-12-14T13:00:10+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "Chemistry-AI-Trainer",
@@ -22,19 +47,19 @@
         "AI-Data-Trainer",
         "AI-Training"
       ],
-      "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experie",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+      "title": "AI Trainer (Physical Sciences)",
+      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api"
     },
     {
-      "id": "f7c7d69de6ef6aec",
-      "title": "AI Trainer (ML Engineering)",
       "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00",
+      "id": "f7c7d69de6ef6aec",
       "location": "Remote",
       "posted": "2026-12-14T13:00:10+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Model-Trainer",
@@ -47,91 +72,91 @@
         "Data-Science",
         "AI-Training"
       ],
-      "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+      "title": "AI Trainer (ML Engineering)",
+      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api"
     },
     {
-      "id": "5d6b685768502d9b",
-      "title": "Network Engineer II - IN (IND - 3rd Shift)",
       "company": "Rackspace",
-      "url": "https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: IND-Work from Home-Remote • Requires working knowledge and experience in own job discipline and broadens capabilities • Continues to build knowledge of the company, processes and customers • Performs a range of assignments related to job discipline • Uses prescribed",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00",
+      "id": "5d6b685768502d9b",
       "location": "Asia Only",
       "posted": "2026-12-14T11:40:29+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Customer Support",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: IND-Work from Home-Remote • Requires working knowledge and experience in own job discipline and broadens capabilities • Continues to build knowledge of the company, processes and customers • Performs a range of assignments related to job discipline • Uses prescribed",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+      "title": "Network Engineer II - IN (IND - 3rd Shift)",
+      "url": "https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
     },
     {
-      "id": "9db71259d41784ab",
-      "title": "Software Engineer - AI Tooling Infrastructure",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
-      "source": "Jobicy",
+      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00",
+      "id": "9db71259d41784ab",
       "location": "Anywhere",
       "posted": "2026-12-14T08:26:54+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+      "title": "Software Engineer - AI Tooling Infrastructure",
+      "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure"
     },
     {
-      "id": "3314918093945c3c",
-      "title": "Software Engineer - Turso",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
-      "source": "Jobicy",
+      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+      "first_seen": "2026-12-14T13:59:23.839714+00:00",
+      "id": "3314918093945c3c",
       "location": "Anywhere",
       "posted": "2026-12-14T08:26:00+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00"
+      "title": "Software Engineer - Turso",
+      "url": "https://jobicy.com/jobs/168883-software-engineer-turso"
     },
     {
-      "id": "286ebf9ed57387d7",
-      "title": "Software Engineer, Developer Platform",
       "company": "Upstart",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00",
+      "id": "286ebf9ed57387d7",
       "location": "Anywhere in the World",
       "posted": "2026-12-13T18:34:53+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+      "title": "Software Engineer, Developer Platform",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
-      "id": "b2e6a0d37ae9c6a1",
-      "title": "Software Engineer, Delivery",
       "company": "Upstart",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00",
+      "id": "b2e6a0d37ae9c6a1",
       "location": "Anywhere in the World",
       "posted": "2026-12-13T18:34:43+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+      "title": "Software Engineer, Delivery",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "id": "bf55046afba255d7",
@@ -185,21 +210,21 @@
       "first_seen": "2026-12-13T21:29:12.248956+00:00"
     },
     {
-      "id": "faa36c0c40cee884",
-      "title": "Staff+ Software Engineer, Deployment",
       "company": "Anthropic",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00",
+      "id": "faa36c0c40cee884",
       "location": "Anywhere in the World",
       "posted": "2026-12-13T18:31:35+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+      "title": "Staff+ Software Engineer, Deployment",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "id": "1cda0ff697f1cc0e",
@@ -523,21 +548,21 @@
       "first_seen": "2026-12-11T23:25:41.796207+00:00"
     },
     {
-      "company": "Reddit",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00",
       "id": "f15a052ccd317aa5",
+      "title": "Senior Product Security Engineer",
+      "company": "Reddit",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "posted": "2026-12-11T18:33:22+00:00",
       "salary": "",
       "salary_min_usd": null,
-      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "title": "Senior Product Security Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "first_seen": "2026-12-11T23:25:41.796207+00:00"
     },
     {
       "company": "Carrot",
@@ -722,21 +747,21 @@
       "first_seen": "2026-12-11T05:51:40.033630+00:00"
     },
     {
-      "id": "75fd111326271a51",
-      "title": "Staff Software Engineer, App Promotion",
       "company": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a missi",
+      "first_seen": "2026-12-11T05:51:40.033630+00:00",
+      "id": "75fd111326271a51",
       "location": "Anywhere in the World",
       "posted": "2026-12-10T18:31:24+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Back-End Programming",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a missi",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00"
+      "title": "Staff Software Engineer, App Promotion",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
     },
     {
       "company": "Solvative",
@@ -1730,24 +1755,6 @@
       ],
       "title": "Staff Machine Learning Engineer, Homefeed",
       "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "id": "3a17dc53e50be745",
-      "title": "AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)",
-      "company": "Lunavia",
-      "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T14:11:25+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Sales and Marketing",
-        "Full-Time",
-        "Video Editing"
-      ],
-      "excerpt": "Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States URL: http://mylunavia.com $2,500 to $3,000 USD/month base + % of ad spend + uncapped bonuses. Full-time, remote. One AI drama hits $100K in ad spend. The editor who made it gets $4,250 in bonuses , on top",
-      "first_seen": "2026-12-10T09:33:32.705719+00:00"
     }
   ]
 }

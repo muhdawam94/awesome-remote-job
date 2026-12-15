@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 14 Dec 2026 20:59 WIB  
-**Baru:** 5 | **Total match:** 100  
-**Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
+**Terakhir update:** 15 Dec 2026 18:59 WIB  
+**Baru:** 1 | **Total match:** 100  
+**Sumber:** remotive (11), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -15,21 +15,18 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
-| NEW [AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
-| NEW [Network Engineer II - IN (IND - 3rd Shift)](https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Rackspace | Asia Only | - | WeWorkRemotely | 14 Dec 18:40 WIB |
-| NEW [Software Engineer - AI Tooling Infrastructure](https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure) | Supabase | Anywhere | - | Jobicy | 14 Dec 15:26 WIB |
-| NEW [Software Engineer - Turso](https://jobicy.com/jobs/168883-software-engineer-turso) | Supabase | Anywhere | - | Jobicy | 14 Dec 15:26 WIB |
+| NEW [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api) | Arkscale Ventures | Remote | - | Himalayas | 15 Dec 15:26 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
-| NEW [AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
-| NEW [Network Engineer II - IN (IND - 3rd Shift)](https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Rackspace | Asia Only | - | WeWorkRemotely | 14 Dec 18:40 WIB |
-| NEW [Software Engineer - AI Tooling Infrastructure](https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure) | Supabase | Anywhere | - | Jobicy | 14 Dec 15:26 WIB |
-| NEW [Software Engineer - Turso](https://jobicy.com/jobs/168883-software-engineer-turso) | Supabase | Anywhere | - | Jobicy | 14 Dec 15:26 WIB |
+| NEW [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api) | Arkscale Ventures | Remote | - | Himalayas | 15 Dec 15:26 WIB |
+| [AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
+| [AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
+| [Network Engineer II - IN (IND - 3rd Shift)](https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Rackspace | Asia Only | - | WeWorkRemotely | 14 Dec 18:40 WIB |
+| [Software Engineer - AI Tooling Infrastructure](https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure) | Supabase | Anywhere | - | Jobicy | 14 Dec 15:26 WIB |
+| [Software Engineer - Turso](https://jobicy.com/jobs/168883-software-engineer-turso) | Supabase | Anywhere | - | Jobicy | 14 Dec 15:26 WIB |
 | [Software Engineer, Developer Platform](https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:34 WIB |
 | [Software Engineer, Delivery](https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:34 WIB |
 | [Senior Engineering Manager, AI Foundations](https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:33 WIB |
@@ -124,7 +121,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Security Technology Deployment Specialist](https://weworkremotely.com/remote-jobs/anthropic-security-technology-deployment-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:31 WIB |
 | [Partner Solutions Engineer, Ecosystem](https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Stripe | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:31 WIB |
 | [Staff Machine Learning Engineer, Homefeed](https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:30 WIB |
-| [AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)](https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Lunavia | Anywhere in the World | - | WeWorkRemotely | 07 Dec 21:11 WIB |
 
 ## Filter Aktif
 
