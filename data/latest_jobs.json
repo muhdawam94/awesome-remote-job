@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T05:55:36.839297+00:00",
+  "updated": "2026-12-16T17:12:03.208374+00:00",
   "count": 100,
-  "new": 3,
+  "new": 0,
   "jobs": [
     {
-      "id": "e0b0c3f68a02077e",
-      "title": "Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator",
       "company": "Volga Partners",
-      "url": "https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Remote | Project-Based Independent Contractor Compensation: Location-Based Hourly Rates (USD), based on qualifications, experience, and project requirements Help Shape the Future of AI in Legal & Regulatory Intelligence What if your expertise in required Indonesia corporate law,",
+      "first_seen": "2026-12-16T05:55:36.839297+00:00",
+      "id": "e0b0c3f68a02077e",
       "location": "Indonesia",
       "posted": "2026-12-16T03:34:40+00:00",
       "salary": "$18/hourly-$28/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Legal",
         "Legal-Specialist",
@@ -21,19 +21,19 @@
         "Corporate-Counsel",
         "Regulatory-Counsel"
       ],
-      "excerpt": "Remote | Project-Based Independent Contractor Compensation: Location-Based Hourly Rates (USD), based on qualifications, experience, and project requirements Help Shape the Future of AI in Legal & Regulatory Intelligence What if your expertise in required Indonesia corporate law,",
-      "first_seen": "2026-12-16T05:55:36.839297+00:00"
+      "title": "Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator",
+      "url": "https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api"
     },
     {
-      "id": "4580b4b94c28379c",
-      "title": "Senior Software Engineer (Backend)",
       "company": "vCluster Labs",
-      "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "As vCluster Labs’ Senior Software Engineer (Backend), you aren’t just writing code; you are defining the future of tenant isolation.",
+      "first_seen": "2026-12-16T05:55:36.839297+00:00",
+      "id": "4580b4b94c28379c",
       "location": "Remote",
       "posted": "2026-12-16T03:32:16+00:00",
       "salary": "EUR 60k/annual-EUR 125k/annual",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Backend-Engineering",
@@ -49,8 +49,8 @@
         "Developer",
         "Principal-Software-Engineer"
       ],
-      "excerpt": "As vCluster Labs’ Senior Software Engineer (Backend), you aren’t just writing code; you are defining the future of tenant isolation.",
-      "first_seen": "2026-12-16T05:55:36.839297+00:00"
+      "title": "Senior Software Engineer (Backend)",
+      "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api"
     },
     {
       "company": "Arkscale Ventures",
@@ -439,21 +439,21 @@
       "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     },
     {
-      "id": "2c48c88ca76152bb",
-      "title": "Staff Software Quality Engineer",
       "company": "Ping Identity",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: CA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires o",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "2c48c88ca76152bb",
       "location": "Anywhere in the World",
       "posted": "2026-12-12T18:33:29+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: CA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires o",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Staff Software Quality Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "id": "b26bb1dca6594fac",

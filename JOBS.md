@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 16 Dec 2026 12:55 WIB  
-**Baru:** 3 | **Total match:** 100  
-**Sumber:** remotive (11), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
+**Terakhir update:** 17 Dec 2026 00:12 WIB  
+**Baru:** 0 | **Total match:** 100  
+**Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -13,20 +13,16 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 16 Dec 10:34 WIB |
-| NEW [Senior Software Engineer (Backend)](https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api) | vCluster Labs | Remote | EUR 60k/annual-EUR 125k/annual | Himalayas | 16 Dec 10:32 WIB |
-| NEW [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | Remote | $90k-$140k | RemoteOK | 14 Dec 22:17 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 16 Dec 10:34 WIB |
-| NEW [Senior Software Engineer (Backend)](https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api) | vCluster Labs | Remote | EUR 60k/annual-EUR 125k/annual | Himalayas | 16 Dec 10:32 WIB |
+| [Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 16 Dec 10:34 WIB |
+| [Senior Software Engineer (Backend)](https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api) | vCluster Labs | Remote | EUR 60k/annual-EUR 125k/annual | Himalayas | 16 Dec 10:32 WIB |
 | [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api) | Arkscale Ventures | Remote | - | Himalayas | 15 Dec 15:26 WIB |
-| NEW [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | Remote | $90k-$140k | RemoteOK | 14 Dec 22:17 WIB |
+| [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | Remote | $90k-$140k | RemoteOK | 14 Dec 22:17 WIB |
 | [AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
 | [AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
 | [Network Engineer II - IN (IND - 3rd Shift)](https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Rackspace | Asia Only | - | WeWorkRemotely | 14 Dec 18:40 WIB |
