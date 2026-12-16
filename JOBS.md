@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 15 Dec 2026 18:59 WIB  
-**Baru:** 1 | **Total match:** 100  
+**Terakhir update:** 16 Dec 2026 12:55 WIB  
+**Baru:** 3 | **Total match:** 100  
 **Sumber:** remotive (11), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,13 +15,18 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api) | Arkscale Ventures | Remote | - | Himalayas | 15 Dec 15:26 WIB |
+| NEW [Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 16 Dec 10:34 WIB |
+| NEW [Senior Software Engineer (Backend)](https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api) | vCluster Labs | Remote | EUR 60k/annual-EUR 125k/annual | Himalayas | 16 Dec 10:32 WIB |
+| NEW [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | Remote | $90k-$140k | RemoteOK | 14 Dec 22:17 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api) | Arkscale Ventures | Remote | - | Himalayas | 15 Dec 15:26 WIB |
+| NEW [Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 16 Dec 10:34 WIB |
+| NEW [Senior Software Engineer (Backend)](https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api) | vCluster Labs | Remote | EUR 60k/annual-EUR 125k/annual | Himalayas | 16 Dec 10:32 WIB |
+| [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api) | Arkscale Ventures | Remote | - | Himalayas | 15 Dec 15:26 WIB |
+| NEW [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | Remote | $90k-$140k | RemoteOK | 14 Dec 22:17 WIB |
 | [AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
 | [AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
 | [Network Engineer II - IN (IND - 3rd Shift)](https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Rackspace | Asia Only | - | WeWorkRemotely | 14 Dec 18:40 WIB |
@@ -118,9 +123,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Analytics Engineer](https://weworkremotely.com/remote-jobs/twilio-senior-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Twilio | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:33 WIB |
 | [Senior Software Engineer, Identity](https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:31 WIB |
 | [Senior Software Engineer, Home Lending](https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:31 WIB |
-| [Security Technology Deployment Specialist](https://weworkremotely.com/remote-jobs/anthropic-security-technology-deployment-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:31 WIB |
-| [Partner Solutions Engineer, Ecosystem](https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Stripe | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:31 WIB |
-| [Staff Machine Learning Engineer, Homefeed](https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 08 Dec 01:30 WIB |
 
 ## Filter Aktif
 

@@ -1,18 +1,67 @@
 {
-  "updated": "2026-12-15T11:59:47.385062+00:00",
+  "updated": "2026-12-16T05:55:36.839297+00:00",
   "count": 100,
-  "new": 1,
+  "new": 3,
   "jobs": [
     {
-      "id": "098417f39d1b208a",
-      "title": "Launch your own AI product: monthly allowance from day one + profit share",
-      "company": "Arkscale Ventures",
-      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
+      "id": "e0b0c3f68a02077e",
+      "title": "Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "url": "https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api",
       "source": "Himalayas",
+      "location": "Indonesia",
+      "posted": "2026-12-16T03:34:40+00:00",
+      "salary": "$18/hourly-$28/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Legal",
+        "Legal-Specialist",
+        "Regulatory-Legal-Counsel",
+        "Legal-Compliance-Specialist",
+        "Corporate-Counsel",
+        "Regulatory-Counsel"
+      ],
+      "excerpt": "Remote | Project-Based Independent Contractor Compensation: Location-Based Hourly Rates (USD), based on qualifications, experience, and project requirements Help Shape the Future of AI in Legal & Regulatory Intelligence What if your expertise in required Indonesia corporate law,",
+      "first_seen": "2026-12-16T05:55:36.839297+00:00"
+    },
+    {
+      "id": "4580b4b94c28379c",
+      "title": "Senior Software Engineer (Backend)",
+      "company": "vCluster Labs",
+      "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-16T03:32:16+00:00",
+      "salary": "EUR 60k/annual-EUR 125k/annual",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Backend-Engineering",
+        "Backend-Development",
+        "Backend-Engineer-(Java-Kotlin)",
+        "Java-Backend-Engineer",
+        "Java-Backend-Developer",
+        "Ruby-Backend-Engineer",
+        "Backend-Developer-(Java-Spring-AWS)",
+        "Backend-Engineer-(Fintech)",
+        "Backend-Engineer",
+        "Software-Engineer",
+        "Developer",
+        "Principal-Software-Engineer"
+      ],
+      "excerpt": "As vCluster Labs’ Senior Software Engineer (Backend), you aren’t just writing code; you are defining the future of tenant isolation.",
+      "first_seen": "2026-12-16T05:55:36.839297+00:00"
+    },
+    {
+      "company": "Arkscale Ventures",
+      "excerpt": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
+      "first_seen": "2026-12-15T11:59:47.385062+00:00",
+      "id": "098417f39d1b208a",
       "location": "Remote",
       "posted": "2026-12-15T08:26:40+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Product",
         "Developer",
@@ -25,8 +74,27 @@
         "AI-Product-Manager",
         "Product-Engineer"
       ],
-      "excerpt": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
-      "first_seen": "2026-12-15T11:59:47.385062+00:00"
+      "title": "Launch your own AI product: monthly allowance from day one + profit share",
+      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api"
+    },
+    {
+      "id": "af902a242fb26bed",
+      "title": "Platform Engineer",
+      "company": "Kagi",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+      "source": "RemoteOK",
+      "location": "Remote",
+      "posted": "2026-12-14T15:17:14+00:00",
+      "salary": "$90k-$140k",
+      "salary_min_usd": 90000.0,
+      "tags": [
+        "dev",
+        "engineer",
+        "programming",
+        "api"
+      ],
+      "excerpt": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our produc",
+      "first_seen": "2026-12-16T05:55:36.839297+00:00"
     },
     {
       "company": "micro1",
@@ -548,21 +616,21 @@
       "first_seen": "2026-12-11T23:25:41.796207+00:00"
     },
     {
-      "id": "f15a052ccd317aa5",
-      "title": "Senior Product Security Engineer",
       "company": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "first_seen": "2026-12-11T23:25:41.796207+00:00",
+      "id": "f15a052ccd317aa5",
       "location": "Anywhere in the World",
       "posted": "2026-12-11T18:33:22+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00"
+      "title": "Senior Product Security Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "company": "Carrot",
@@ -1160,20 +1228,20 @@
       "url": "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
     },
     {
-      "id": "cdd3900d453eccfa",
-      "title": "Staff Customer Engineer",
       "company": "Collibra",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
-      "source": "RemoteOK",
+      "excerpt": "Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that",
+      "first_seen": "2026-12-10T09:33:32.705719+00:00",
+      "id": "cdd3900d453eccfa",
       "location": "Asia",
       "posted": "2026-12-09T03:40:24+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "RemoteOK",
       "tags": [
         "programming"
       ],
-      "excerpt": "Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that",
-      "first_seen": "2026-12-10T09:33:32.705719+00:00"
+      "title": "Staff Customer Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799"
     },
     {
       "company": "Okta",
@@ -1704,57 +1772,6 @@
       ],
       "title": "Senior Software Engineer, Home Lending",
       "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-    },
-    {
-      "company": "Anthropic",
-      "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "ff13f224f8ec403f",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:31:33+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
-      "title": "Security Technology Deployment Specialist",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-security-technology-deployment-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-    },
-    {
-      "company": "Stripe",
-      "excerpt": "Headquarters: US-NYC; US-SF; US-Chicago; US-Atlanta; US-Seattle; US-Remote Please note - for candidates living within 35 miles of a Stripe office (San Francisco, Seattle, New York, Chicago or Georgia) we operate a hybrid work policy where 50% office attendance per month is expect",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "4de7de088de1f183",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:31:27+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
-      "title": "Partner Solutions Engineer, Ecosystem",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-    },
-    {
-      "company": "Pinterest",
-      "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "474fd117a8d447da",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:30:50+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "All Other Remote",
-        "Full-Time"
-      ],
-      "title": "Staff Machine Learning Engineer, Homefeed",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
     }
   ]
 }
