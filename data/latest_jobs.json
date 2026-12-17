@@ -1,8 +1,72 @@
 {
-  "updated": "2026-12-17T00:02:08.936156+00:00",
+  "updated": "2026-12-17T05:48:40.432008+00:00",
   "count": 100,
-  "new": 1,
+  "new": 4,
   "jobs": [
+    {
+      "id": "fef353816e36e175",
+      "title": "Senior Cloud Infrastructure Engineer",
+      "company": "Tala",
+      "url": "https://jobicy.com/jobs/162556-senior-cloud-infrastructure-engineer",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-17T02:42:34+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "excerpt": "About Tala Tala is the AI-native credit infrastructure that connects global capital to the global majority. We combine proprietary risk intelligence with an expanding network of capital and distribution partners to power credit access at scale. To date, Tala has distributed more",
+      "first_seen": "2026-12-17T05:48:40.432008+00:00"
+    },
+    {
+      "id": "a1ff067c15173339",
+      "title": "Senior AI Creative Innovator (Paid Ads)",
+      "company": "OKX",
+      "url": "https://jobicy.com/jobs/153286-senior-ai-creative-innovator-paid-ads",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-17T02:41:35+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Creative & Design"
+      ],
+      "excerpt": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions of access to crypto trading and decentralized crypto applications",
+      "first_seen": "2026-12-17T05:48:40.432008+00:00"
+    },
+    {
+      "id": "41479c37c8906bbd",
+      "title": "Ubuntu Linux Kernel Test Engineer",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer",
+      "source": "Jobicy",
+      "location": "APAC, China",
+      "posted": "2026-12-17T02:41:25+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "QA & Testing"
+      ],
+      "excerpt": "Ubuntu is the most widely used Linux distribution in the world, delivering kernels across a vast matrix of versions, architectures, and configurations – with up to 15 years of security and maintenance commitments for Long Term Support (LTS) releases. Ensuring the quality and reli",
+      "first_seen": "2026-12-17T05:48:40.432008+00:00"
+    },
+    {
+      "id": "189dcac46ac23725",
+      "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-17T02:41:23+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Technical Support"
+      ],
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
+      "first_seen": "2026-12-17T05:48:40.432008+00:00"
+    },
     {
       "id": "aa932ed6e2f9a7c1",
       "title": "Senior Software Engineer",
@@ -1715,74 +1779,6 @@
       ],
       "title": "Manager, Machine Learning Engineering, Checkout",
       "url": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering-checkout?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "company": "Twilio",
-      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "ef99f9b9d4f356eb",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:33:12+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Engineer, Security Automation",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Keeper Security",
-      "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Linux Systems Engineer to join our Privileged Access Management team and help build secure endpoint privilege management capabilities for Linux environments. This is a 100% remote position, with an opportunit",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "a3e582d96471ee02",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:33:11+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Linux Engineer, Privileged Access",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-linux-engineer-privileged-access?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Twilio",
-      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "40a8937be0780c00",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:33:00+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "All Other Remote",
-        "Full-Time"
-      ],
-      "title": "Senior Analytics Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "company": "Upstart",
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "f311f53775b61bdb",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:31:38+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer, Identity",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }
