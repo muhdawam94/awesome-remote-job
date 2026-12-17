@@ -1,8 +1,36 @@
 {
-  "updated": "2026-12-16T17:12:03.208374+00:00",
+  "updated": "2026-12-17T00:02:08.936156+00:00",
   "count": 100,
-  "new": 0,
+  "new": 1,
   "jobs": [
+    {
+      "id": "aa932ed6e2f9a7c1",
+      "title": "Senior Software Engineer",
+      "company": "Collaboration.Ai",
+      "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-16T18:35:56+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Back-End Programming",
+        "Full-Time",
+        "Docker",
+        "GraphQL",
+        "Java",
+        "PostgreSQL",
+        "Python",
+        "Large Language Models (LLMs)",
+        "Kubernetes",
+        "Kotlin",
+        "Kafka",
+        "Spring Boot",
+        "and REST APIs"
+      ],
+      "excerpt": "Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to acceler",
+      "first_seen": "2026-12-17T00:02:08.936156+00:00"
+    },
     {
       "company": "Volga Partners",
       "excerpt": "Remote | Project-Based Independent Contractor Compensation: Location-Based Hourly Rates (USD), based on qualifications, experience, and project requirements Help Shape the Future of AI in Legal & Regulatory Intelligence What if your expertise in required Indonesia corporate law,",
@@ -1755,23 +1783,6 @@
       ],
       "title": "Senior Software Engineer, Identity",
       "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Upstart",
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "071f6303be55f034",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:31:33+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer, Home Lending",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     }
   ]
 }
