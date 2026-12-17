@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T05:48:40.432008+00:00",
+  "updated": "2026-12-17T12:58:51.707862+00:00",
   "count": 100,
-  "new": 4,
+  "new": 0,
   "jobs": [
     {
       "id": "fef353816e36e175",
@@ -36,36 +36,36 @@
       "first_seen": "2026-12-17T05:48:40.432008+00:00"
     },
     {
-      "id": "41479c37c8906bbd",
-      "title": "Ubuntu Linux Kernel Test Engineer",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer",
-      "source": "Jobicy",
+      "excerpt": "Ubuntu is the most widely used Linux distribution in the world, delivering kernels across a vast matrix of versions, architectures, and configurations – with up to 15 years of security and maintenance commitments for Long Term Support (LTS) releases. Ensuring the quality and reli",
+      "first_seen": "2026-12-17T05:48:40.432008+00:00",
+      "id": "41479c37c8906bbd",
       "location": "APAC, China",
       "posted": "2026-12-17T02:41:25+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "QA & Testing"
       ],
-      "excerpt": "Ubuntu is the most widely used Linux distribution in the world, delivering kernels across a vast matrix of versions, architectures, and configurations – with up to 15 years of security and maintenance commitments for Long Term Support (LTS) releases. Ensuring the quality and reli",
-      "first_seen": "2026-12-17T05:48:40.432008+00:00"
+      "title": "Ubuntu Linux Kernel Test Engineer",
+      "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer"
     },
     {
-      "id": "189dcac46ac23725",
-      "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
-      "source": "Jobicy",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
+      "first_seen": "2026-12-17T05:48:40.432008+00:00",
+      "id": "189dcac46ac23725",
       "location": "APAC",
       "posted": "2026-12-17T02:41:23+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Technical Support"
       ],
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
-      "first_seen": "2026-12-17T05:48:40.432008+00:00"
+      "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
+      "url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore"
     },
     {
       "id": "aa932ed6e2f9a7c1",
