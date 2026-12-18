@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-17T19:44:23.922009+00:00",
+  "updated": "2026-12-18T00:32:02.320479+00:00",
   "count": 100,
   "new": 1,
   "jobs": [
+    {
+      "id": "8fb793ca889f62a0",
+      "title": "Indonesian Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "url": "https://himalayas.app/companies/volga-partners/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "source": "Himalayas",
+      "location": "Indonesia",
+      "posted": "2026-12-17T22:30:04+00:00",
+      "salary": "$18/hourly-$28/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Finance",
+        "Accounting-Audit-and-Tax-Professional",
+        "Tax-Specialist",
+        "Accounting-Specialist",
+        "Auditor",
+        "Tax-Accountant"
+      ],
+      "excerpt": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming",
+      "first_seen": "2026-12-18T00:32:02.320479+00:00"
+    },
     {
       "id": "cb08fcafed6f447f",
       "title": "AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses",
@@ -1763,23 +1784,6 @@
       ],
       "title": "Senior Corporate Enterprise Platform Engineer, Windows",
       "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Reddit",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "91ca2200b73580f2",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:33:12+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Machine Learning Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   ]
 }
