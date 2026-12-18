@@ -1,18 +1,85 @@
 {
-  "updated": "2026-12-18T09:31:59.891156+00:00",
+  "updated": "2026-12-18T17:42:41.518498+00:00",
   "count": 100,
-  "new": 5,
+  "new": 3,
   "jobs": [
     {
-      "id": "94bdae056c2e87ba",
-      "title": "German Voice Actor - AI Trainer",
+      "id": "b905248a661ba25f",
+      "title": "Detective & Police Officers - Freelance AI Trainer Project",
       "company": "Invisible Technologies",
-      "url": "https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api",
+      "url": "https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api",
       "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-18T16:57:38+00:00",
+      "salary": "$6/hourly-$65/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "Law-Enforcement",
+        "Police-Officer",
+        "Detective",
+        "Criminal-Investigation",
+        "AI-Training",
+        "Public-Safety"
+      ],
+      "excerpt": "Are you a current or former law enforcement professional interested in helping shape the future of AI?",
+      "first_seen": "2026-12-18T17:42:41.518498+00:00"
+    },
+    {
+      "id": "d4aeadd398873073",
+      "title": "Road Inspector / Civil Engineer – Freelance AI Trainer Project",
+      "company": "Invisible Technologies",
+      "url": "https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-18T16:57:07+00:00",
+      "salary": "$6/hourly-$20/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "Civil-Engineering",
+        "Transportation-Engineering",
+        "Roadway-Inspection",
+        "Pavement-Engineering",
+        "Data-Annotation",
+        "AI-Training"
+      ],
+      "excerpt": "Are you a pavement professional or roadway inspector with hands-on experience conducting or interpreting Pavement Condition Index (PCI) surveys?",
+      "first_seen": "2026-12-18T17:42:41.518498+00:00"
+    },
+    {
+      "id": "2ec7dcf4aa5e0109",
+      "title": "Engineering Manager, AI Platforms",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-18T16:34:37+00:00",
+      "salary": "$300k/annual-$450k/annual",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "AI-Engineering-Manager",
+        "Platform-Engineering-Manager",
+        "AI-ML-Engineering-Manager",
+        "AI-ML-Infrastructure-Engineering-Manager",
+        "Engineering-Manager",
+        "Software-Engineering-Manager",
+        "Platform-Engineer"
+      ],
+      "excerpt": "Job Title: Engineering Manager, AI Platforms Job Type: Full-time Location: Remote The Role Join our team as an Engineering Manager, AI Platforms and play a pivotal role in shaping the future of distributed AI expertise.",
+      "first_seen": "2026-12-18T17:42:41.518498+00:00"
+    },
+    {
+      "company": "Invisible Technologies",
+      "excerpt": "Are you an experienced German voice actor eager to shape the future of AI?",
+      "first_seen": "2026-12-18T09:31:59.891156+00:00",
+      "id": "94bdae056c2e87ba",
       "location": "Remote",
       "posted": "2026-12-18T07:05:27+00:00",
       "salary": "$6/hourly-$65/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "Voice-Acting",
@@ -21,19 +88,19 @@
         "Linguistics",
         "Entertainment"
       ],
-      "excerpt": "Are you an experienced German voice actor eager to shape the future of AI?",
-      "first_seen": "2026-12-18T09:31:59.891156+00:00"
+      "title": "German Voice Actor - AI Trainer",
+      "url": "https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api"
     },
     {
-      "id": "3c6ee28fcbb0cc05",
-      "title": "Senior Software Engineer (Node.js/Python)",
       "company": "Opinov8",
-      "url": "https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "PROJECT OVERVIEW Our client builds some of the world's most powerful electric motorcycles — championship-winning bikes engineered to outperform traditional combustion engines.",
+      "first_seen": "2026-12-18T09:31:59.891156+00:00",
+      "id": "3c6ee28fcbb0cc05",
       "location": "Remote",
       "posted": "2026-12-18T06:29:14+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Backend-Engineer",
@@ -44,40 +111,40 @@
         "Python-Engineer",
         "Python-Software-Engineer"
       ],
-      "excerpt": "PROJECT OVERVIEW Our client builds some of the world's most powerful electric motorcycles — championship-winning bikes engineered to outperform traditional combustion engines.",
-      "first_seen": "2026-12-18T09:31:59.891156+00:00"
+      "title": "Senior Software Engineer (Node.js/Python)",
+      "url": "https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api"
     },
     {
-      "id": "fe996648d72d7bef",
-      "title": "Platform Engineer - Compute",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
-      "source": "Jobicy",
+      "excerpt": "About the Role We are seeking a platform engineer to join our Compute team. This team owns the critical systems that power project provisioning, scaling, and the compute that our users rely on every day. You’ll work on the core platform that ensures Supabase can seamlessly scalea",
+      "first_seen": "2026-12-18T09:31:59.891156+00:00",
+      "id": "fe996648d72d7bef",
       "location": "Anywhere",
       "posted": "2026-12-18T02:30:41+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "excerpt": "About the Role We are seeking a platform engineer to join our Compute team. This team owns the critical systems that power project provisioning, scaling, and the compute that our users rely on every day. You’ll work on the core platform that ensures Supabase can seamlessly scalea",
-      "first_seen": "2026-12-18T09:31:59.891156+00:00"
+      "title": "Platform Engineer - Compute",
+      "url": "https://jobicy.com/jobs/162979-platform-engineer-compute"
     },
     {
-      "id": "55c426394da997ce",
-      "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
       "company": "Udacity",
-      "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones",
-      "source": "Jobicy",
+      "excerpt": "About Us Udacity is now an Accenture company, and exciting things are happening! We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical tr",
+      "first_seen": "2026-12-18T09:31:59.891156+00:00",
+      "id": "55c426394da997ce",
       "location": "APAC, EMEA, Canada, Europe, USA",
       "posted": "2026-12-18T02:29:19+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Education & E-learning"
       ],
-      "excerpt": "About Us Udacity is now an Accenture company, and exciting things are happening! We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical tr",
-      "first_seen": "2026-12-18T09:31:59.891156+00:00"
+      "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
+      "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones"
     },
     {
       "company": "Volga Partners",
@@ -747,21 +814,21 @@
       "first_seen": "2026-12-13T05:57:15.276613+00:00"
     },
     {
-      "id": "8f02e3e792525a10",
-      "title": "Staff AI Product Manager",
       "company": "Lattice",
-      "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - U.S. This is Product at Lattice People + AI is the new way to work, and Lattice's Product team builds the platform that connects people performance to business outcomes for thousands of companies. Our mission is to make work meaningful. Right now, a small t",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "8f02e3e792525a10",
       "location": "Anywhere in the World",
       "posted": "2026-12-12T18:31:33+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Product",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - U.S. This is Product at Lattice People + AI is the new way to work, and Lattice's Product team builds the platform that connects people performance to business outcomes for thousands of companies. Our mission is to make work meaningful. Right now, a small t",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Staff AI Product Manager",
+      "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     },
     {
       "id": "d46c810b6df7c5a6",
@@ -1737,57 +1804,6 @@
       ],
       "title": "Architect, Software Engineering",
       "url": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-    },
-    {
-      "company": "Glean",
-      "excerpt": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "c2914680aa9b1d02",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:03:44+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Customer Support",
-        "Full-Time"
-      ],
-      "title": "Strategic Solutions Engineer, East",
-      "url": "https://weworkremotely.com/remote-jobs/glean-strategic-solutions-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-    },
-    {
-      "company": "Reddit",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "5f9a2a70fec900b5",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:03:23+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Machine Learning Engineer, Ads ML Efficiency",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-    },
-    {
-      "company": "Reddit",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "c14eb5c24070817d",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:03:22+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-forecasting-scenarios?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   ]
 }

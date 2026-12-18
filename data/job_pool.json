@@ -472,6 +472,29 @@
     "title": "Senior Android Engineer, Android Platform",
     "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-engineer-android-platform?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
   },
+  "2ec7dcf4aa5e0109": {
+    "company": "micro1",
+    "excerpt": "Job Title: Engineering Manager, AI Platforms Job Type: Full-time Location: Remote The Role Join our team as an Engineering Manager, AI Platforms and play a pivotal role in shaping the future of distributed AI expertise.",
+    "first_seen": "2026-12-18T17:42:41.518498+00:00",
+    "id": "2ec7dcf4aa5e0109",
+    "location": "Remote",
+    "posted": "2026-12-18T16:34:37+00:00",
+    "salary": "$300k/annual-$450k/annual",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "AI-Engineering-Manager",
+      "Platform-Engineering-Manager",
+      "AI-ML-Engineering-Manager",
+      "AI-ML-Infrastructure-Engineering-Manager",
+      "Engineering-Manager",
+      "Software-Engineering-Manager",
+      "Platform-Engineer"
+    ],
+    "title": "Engineering Manager, AI Platforms",
+    "url": "https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api"
+  },
   "30221cafb0641bb7": {
     "company": "Supabase",
     "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
@@ -2254,6 +2277,28 @@
     "title": "Intermediate Backend Engineer",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
+  "b905248a661ba25f": {
+    "company": "Invisible Technologies",
+    "excerpt": "Are you a current or former law enforcement professional interested in helping shape the future of AI?",
+    "first_seen": "2026-12-18T17:42:41.518498+00:00",
+    "id": "b905248a661ba25f",
+    "location": "Remote",
+    "posted": "2026-12-18T16:57:38+00:00",
+    "salary": "$6/hourly-$65/hourly",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "Law-Enforcement",
+      "Police-Officer",
+      "Detective",
+      "Criminal-Investigation",
+      "AI-Training",
+      "Public-Safety"
+    ],
+    "title": "Detective & Police Officers - Freelance AI Trainer Project",
+    "url": "https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api"
+  },
   "b987c55e20cc8bd8": {
     "company": "Grafana Labs",
     "excerpt": "Headquarters: United States (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and ope",
@@ -2692,6 +2737,28 @@
     ],
     "title": "Security Engineer, Infrastructure",
     "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "d4aeadd398873073": {
+    "company": "Invisible Technologies",
+    "excerpt": "Are you a pavement professional or roadway inspector with hands-on experience conducting or interpreting Pavement Condition Index (PCI) surveys?",
+    "first_seen": "2026-12-18T17:42:41.518498+00:00",
+    "id": "d4aeadd398873073",
+    "location": "Remote",
+    "posted": "2026-12-18T16:57:07+00:00",
+    "salary": "$6/hourly-$20/hourly",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "Civil-Engineering",
+      "Transportation-Engineering",
+      "Roadway-Inspection",
+      "Pavement-Engineering",
+      "Data-Annotation",
+      "AI-Training"
+    ],
+    "title": "Road Inspector / Civil Engineer – Freelance AI Trainer Project",
+    "url": "https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api"
   },
   "d4ec07340866e52c": {
     "company": "Reddit",

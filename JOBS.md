@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 18 Dec 2026 16:31 WIB  
-**Baru:** 5 | **Total match:** 100  
-**Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
+**Terakhir update:** 19 Dec 2026 00:42 WIB  
+**Baru:** 3 | **Total match:** 100  
+**Sumber:** remotive (13), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -15,23 +15,24 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [German Voice Actor - AI Trainer](https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 14:05 WIB |
-| NEW [Senior Software Engineer (Node.js/Python)](https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api) | Opinov8 | Remote | - | Himalayas | 18 Dec 13:29 WIB |
-| NEW [Platform Engineer - Compute](https://jobicy.com/jobs/162979-platform-engineer-compute) | Supabase | Anywhere | - | Jobicy | 18 Dec 09:30 WIB |
-| NEW [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones) | Udacity | APAC, EMEA, Canada, Europe, USA | - | Jobicy | 18 Dec 09:29 WIB |
-| NEW [Senior Software Engineer (UI/UX)](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082) | FinStrat Management | Asia | - | RemoteOK | 17 Dec 12:20 WIB |
+| NEW [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
+| NEW [Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$20/hourly | Himalayas | 18 Dec 23:57 WIB |
+| NEW [Engineering Manager, AI Platforms](https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api) | micro1 | Remote | $300k/annual-$450k/annual | Himalayas | 18 Dec 23:34 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [German Voice Actor - AI Trainer](https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 14:05 WIB |
-| NEW [Senior Software Engineer (Node.js/Python)](https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api) | Opinov8 | Remote | - | Himalayas | 18 Dec 13:29 WIB |
-| NEW [Platform Engineer - Compute](https://jobicy.com/jobs/162979-platform-engineer-compute) | Supabase | Anywhere | - | Jobicy | 18 Dec 09:30 WIB |
-| NEW [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones) | Udacity | APAC, EMEA, Canada, Europe, USA | - | Jobicy | 18 Dec 09:29 WIB |
+| NEW [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
+| NEW [Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$20/hourly | Himalayas | 18 Dec 23:57 WIB |
+| NEW [Engineering Manager, AI Platforms](https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api) | micro1 | Remote | $300k/annual-$450k/annual | Himalayas | 18 Dec 23:34 WIB |
+| [German Voice Actor - AI Trainer](https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 14:05 WIB |
+| [Senior Software Engineer (Node.js/Python)](https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api) | Opinov8 | Remote | - | Himalayas | 18 Dec 13:29 WIB |
+| [Platform Engineer - Compute](https://jobicy.com/jobs/162979-platform-engineer-compute) | Supabase | Anywhere | - | Jobicy | 18 Dec 09:30 WIB |
+| [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones) | Udacity | APAC, EMEA, Canada, Europe, USA | - | Jobicy | 18 Dec 09:29 WIB |
 | [Indonesian Language \| Tax, Accounting & Auditing Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 18 Dec 05:30 WIB |
 | [AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses](https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Lunavia | Anywhere in the World | - | WeWorkRemotely | 17 Dec 21:02 WIB |
-| NEW [Senior Software Engineer (UI/UX)](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082) | FinStrat Management | Asia | - | RemoteOK | 17 Dec 12:20 WIB |
+| [Senior Software Engineer (UI/UX)](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082) | FinStrat Management | Asia | - | RemoteOK | 17 Dec 12:20 WIB |
 | [Senior Cloud Infrastructure Engineer](https://jobicy.com/jobs/162556-senior-cloud-infrastructure-engineer) | Tala | APAC | - | Jobicy | 17 Dec 09:42 WIB |
 | [Senior AI Creative Innovator (Paid Ads)](https://jobicy.com/jobs/153286-senior-ai-creative-innovator-paid-ads) | OKX | APAC | - | Jobicy | 17 Dec 09:41 WIB |
 | [Ubuntu Linux Kernel Test Engineer](https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer) | Canonical | APAC, China | - | Jobicy | 17 Dec 09:41 WIB |
@@ -122,9 +123,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Software Engineer (Chile)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:04 WIB |
 | [Manager, RevOps Business Automation (AI Workflows & GTM Systems)](https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Twilio | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:03 WIB |
 | [Architect, Software Engineering](https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Twilio | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:03 WIB |
-| [Strategic Solutions Engineer, East](https://weworkremotely.com/remote-jobs/glean-strategic-solutions-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Glean | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:03 WIB |
-| [Senior Machine Learning Engineer, Ads ML Efficiency](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:03 WIB |
-| [Senior Machine Learning Engineer, Ads Forecasting & Scenarios](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-forecasting-scenarios?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:03 WIB |
 
 ## Filter Aktif
 
