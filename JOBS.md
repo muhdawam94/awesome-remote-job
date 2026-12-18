@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 19 Dec 2026 00:42 WIB  
-**Baru:** 3 | **Total match:** 100  
+**Terakhir update:** 19 Dec 2026 04:57 WIB  
+**Baru:** 1 | **Total match:** 100  
 **Sumber:** remotive (13), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,17 +15,16 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
-| NEW [Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$20/hourly | Himalayas | 18 Dec 23:57 WIB |
-| NEW [Engineering Manager, AI Platforms](https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api) | micro1 | Remote | $300k/annual-$450k/annual | Himalayas | 18 Dec 23:34 WIB |
+| NEW [Entry-Level Remote Job - Generative AI Content Reviewer](https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api) | Rise Data Labs | Remote | - | Himalayas | 19 Dec 02:31 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
-| NEW [Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$20/hourly | Himalayas | 18 Dec 23:57 WIB |
-| NEW [Engineering Manager, AI Platforms](https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api) | micro1 | Remote | $300k/annual-$450k/annual | Himalayas | 18 Dec 23:34 WIB |
+| NEW [Entry-Level Remote Job - Generative AI Content Reviewer](https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api) | Rise Data Labs | Remote | - | Himalayas | 19 Dec 02:31 WIB |
+| [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
+| [Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$20/hourly | Himalayas | 18 Dec 23:57 WIB |
+| [Engineering Manager, AI Platforms](https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api) | micro1 | Remote | $300k/annual-$450k/annual | Himalayas | 18 Dec 23:34 WIB |
 | [German Voice Actor - AI Trainer](https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 14:05 WIB |
 | [Senior Software Engineer (Node.js/Python)](https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api) | Opinov8 | Remote | - | Himalayas | 18 Dec 13:29 WIB |
 | [Platform Engineer - Compute](https://jobicy.com/jobs/162979-platform-engineer-compute) | Supabase | Anywhere | - | Jobicy | 18 Dec 09:30 WIB |
@@ -122,7 +121,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Software Engineer (Colombia)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:04 WIB |
 | [Senior Software Engineer (Chile)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:04 WIB |
 | [Manager, RevOps Business Automation (AI Workflows & GTM Systems)](https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Twilio | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:03 WIB |
-| [Architect, Software Engineering](https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Twilio | Anywhere in the World | - | WeWorkRemotely | 08 Dec 13:03 WIB |
 
 ## Filter Aktif
 

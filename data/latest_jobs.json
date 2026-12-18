@@ -1,18 +1,39 @@
 {
-  "updated": "2026-12-18T17:42:41.518498+00:00",
+  "updated": "2026-12-18T21:57:10.782040+00:00",
   "count": 100,
-  "new": 3,
+  "new": 1,
   "jobs": [
     {
-      "id": "b905248a661ba25f",
-      "title": "Detective & Police Officers - Freelance AI Trainer Project",
-      "company": "Invisible Technologies",
-      "url": "https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api",
+      "id": "6142780538641378",
+      "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
+      "company": "Rise Data Labs",
+      "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
       "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-18T19:31:53+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "AI-Training-Data-Reviewer",
+        "Image-Evaluation",
+        "Data-Annotator",
+        "Content-Reviewer",
+        "AI-Quality-Assurance-Specialist"
+      ],
+      "excerpt": "About this opportunity. About Rise Data Labs Rise Data Labs builds high-fidelity data services to power AI systems.",
+      "first_seen": "2026-12-18T21:57:10.782040+00:00"
+    },
+    {
+      "company": "Invisible Technologies",
+      "excerpt": "Are you a current or former law enforcement professional interested in helping shape the future of AI?",
+      "first_seen": "2026-12-18T17:42:41.518498+00:00",
+      "id": "b905248a661ba25f",
       "location": "Remote",
       "posted": "2026-12-18T16:57:38+00:00",
       "salary": "$6/hourly-$65/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "Law-Enforcement",
@@ -22,19 +43,19 @@
         "AI-Training",
         "Public-Safety"
       ],
-      "excerpt": "Are you a current or former law enforcement professional interested in helping shape the future of AI?",
-      "first_seen": "2026-12-18T17:42:41.518498+00:00"
+      "title": "Detective & Police Officers - Freelance AI Trainer Project",
+      "url": "https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api"
     },
     {
-      "id": "d4aeadd398873073",
-      "title": "Road Inspector / Civil Engineer – Freelance AI Trainer Project",
       "company": "Invisible Technologies",
-      "url": "https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Are you a pavement professional or roadway inspector with hands-on experience conducting or interpreting Pavement Condition Index (PCI) surveys?",
+      "first_seen": "2026-12-18T17:42:41.518498+00:00",
+      "id": "d4aeadd398873073",
       "location": "Remote",
       "posted": "2026-12-18T16:57:07+00:00",
       "salary": "$6/hourly-$20/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "Civil-Engineering",
@@ -44,19 +65,19 @@
         "Data-Annotation",
         "AI-Training"
       ],
-      "excerpt": "Are you a pavement professional or roadway inspector with hands-on experience conducting or interpreting Pavement Condition Index (PCI) surveys?",
-      "first_seen": "2026-12-18T17:42:41.518498+00:00"
+      "title": "Road Inspector / Civil Engineer – Freelance AI Trainer Project",
+      "url": "https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api"
     },
     {
-      "id": "2ec7dcf4aa5e0109",
-      "title": "Engineering Manager, AI Platforms",
       "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Job Title: Engineering Manager, AI Platforms Job Type: Full-time Location: Remote The Role Join our team as an Engineering Manager, AI Platforms and play a pivotal role in shaping the future of distributed AI expertise.",
+      "first_seen": "2026-12-18T17:42:41.518498+00:00",
+      "id": "2ec7dcf4aa5e0109",
       "location": "Remote",
       "posted": "2026-12-18T16:34:37+00:00",
       "salary": "$300k/annual-$450k/annual",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "AI-Engineering-Manager",
@@ -67,8 +88,8 @@
         "Software-Engineering-Manager",
         "Platform-Engineer"
       ],
-      "excerpt": "Job Title: Engineering Manager, AI Platforms Job Type: Full-time Location: Remote The Role Join our team as an Engineering Manager, AI Platforms and play a pivotal role in shaping the future of distributed AI expertise.",
-      "first_seen": "2026-12-18T17:42:41.518498+00:00"
+      "title": "Engineering Manager, AI Platforms",
+      "url": "https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api"
     },
     {
       "company": "Invisible Technologies",
@@ -763,38 +784,38 @@
       "first_seen": "2026-12-13T05:57:15.276613+00:00"
     },
     {
-      "id": "43d3f241ac6f0119",
-      "title": "Principal Product Manager, Tigris Agent Cloud",
       "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already u",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "43d3f241ac6f0119",
       "location": "Anywhere in the World",
       "posted": "2026-12-12T18:32:21+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Product",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already u",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Principal Product Manager, Tigris Agent Cloud",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     },
     {
-      "id": "d1cc749be55eff2a",
-      "title": "Senior Software Engineer, Ads",
       "company": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "d1cc749be55eff2a",
       "location": "Anywhere in the World",
       "posted": "2026-12-12T18:32:14+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Senior Software Engineer, Ads",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "id": "b7eb278c4d45df89",
@@ -831,21 +852,21 @@
       "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     },
     {
-      "id": "d46c810b6df7c5a6",
-      "title": "Security Engineer, Infrastructure",
       "company": "Coinbase",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "d46c810b6df7c5a6",
       "location": "Anywhere in the World",
       "posted": "2026-12-12T18:30:53+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Security Engineer, Infrastructure",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "company": "micro1",
@@ -1787,23 +1808,6 @@
       ],
       "title": "Manager, RevOps Business Automation (AI Workflows & GTM Systems)",
       "url": "https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-    },
-    {
-      "company": "Twilio",
-      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "9506b6fdf30a91cb",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:03:51+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "title": "Architect, Software Engineering",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   ]
 }
