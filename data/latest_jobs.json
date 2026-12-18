@@ -1,18 +1,94 @@
 {
-  "updated": "2026-12-18T00:32:02.320479+00:00",
+  "updated": "2026-12-18T09:31:59.891156+00:00",
   "count": 100,
-  "new": 1,
+  "new": 5,
   "jobs": [
     {
-      "id": "8fb793ca889f62a0",
-      "title": "Indonesian Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
-      "company": "Volga Partners",
-      "url": "https://himalayas.app/companies/volga-partners/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "id": "94bdae056c2e87ba",
+      "title": "German Voice Actor - AI Trainer",
+      "company": "Invisible Technologies",
+      "url": "https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api",
       "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-18T07:05:27+00:00",
+      "salary": "$6/hourly-$65/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "Voice-Acting",
+        "AI-Training",
+        "Data-Annotation",
+        "Linguistics",
+        "Entertainment"
+      ],
+      "excerpt": "Are you an experienced German voice actor eager to shape the future of AI?",
+      "first_seen": "2026-12-18T09:31:59.891156+00:00"
+    },
+    {
+      "id": "3c6ee28fcbb0cc05",
+      "title": "Senior Software Engineer (Node.js/Python)",
+      "company": "Opinov8",
+      "url": "https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-18T06:29:14+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Backend-Engineer",
+        "Software-Engineer",
+        "NodeJS-Developer",
+        "Python-Developer",
+        "Node.Js-Engineer",
+        "Python-Engineer",
+        "Python-Software-Engineer"
+      ],
+      "excerpt": "PROJECT OVERVIEW Our client builds some of the world's most powerful electric motorcycles — championship-winning bikes engineered to outperform traditional combustion engines.",
+      "first_seen": "2026-12-18T09:31:59.891156+00:00"
+    },
+    {
+      "id": "fe996648d72d7bef",
+      "title": "Platform Engineer - Compute",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+      "source": "Jobicy",
+      "location": "Anywhere",
+      "posted": "2026-12-18T02:30:41+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "excerpt": "About the Role We are seeking a platform engineer to join our Compute team. This team owns the critical systems that power project provisioning, scaling, and the compute that our users rely on every day. You’ll work on the core platform that ensures Supabase can seamlessly scalea",
+      "first_seen": "2026-12-18T09:31:59.891156+00:00"
+    },
+    {
+      "id": "55c426394da997ce",
+      "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
+      "company": "Udacity",
+      "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones",
+      "source": "Jobicy",
+      "location": "APAC, EMEA, Canada, Europe, USA",
+      "posted": "2026-12-18T02:29:19+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Education & E-learning"
+      ],
+      "excerpt": "About Us Udacity is now an Accenture company, and exciting things are happening! We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical tr",
+      "first_seen": "2026-12-18T09:31:59.891156+00:00"
+    },
+    {
+      "company": "Volga Partners",
+      "excerpt": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming",
+      "first_seen": "2026-12-18T00:32:02.320479+00:00",
+      "id": "8fb793ca889f62a0",
       "location": "Indonesia",
       "posted": "2026-12-17T22:30:04+00:00",
       "salary": "$18/hourly-$28/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Finance",
         "Accounting-Audit-and-Tax-Professional",
@@ -21,8 +97,8 @@
         "Auditor",
         "Tax-Accountant"
       ],
-      "excerpt": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming",
-      "first_seen": "2026-12-18T00:32:02.320479+00:00"
+      "title": "Indonesian Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "url": "https://himalayas.app/companies/volga-partners/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api"
     },
     {
       "id": "cb08fcafed6f447f",
@@ -41,6 +117,22 @@
       ],
       "excerpt": "Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States URL: http://mylunavia.com AI Short Dramas | Direct Response Scripts | Meta Ads | Full-Time or Part-Time For every $1M your ads spend, you earn $10,000 to $30,000. AI dramas are where we're putting our spen",
       "first_seen": "2026-12-17T19:44:23.922009+00:00"
+    },
+    {
+      "id": "82ab4708ffc6c7e5",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+      "source": "RemoteOK",
+      "location": "Asia",
+      "posted": "2026-12-17T05:20:06+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "design"
+      ],
+      "excerpt": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed t",
+      "first_seen": "2026-12-18T09:31:59.891156+00:00"
     },
     {
       "company": "Tala",
@@ -1696,94 +1788,6 @@
       ],
       "title": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
       "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-forecasting-scenarios?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-    },
-    {
-      "company": "Coinbase",
-      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "8610e59f414e2cf6",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:03:09+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Security Engineer, Corporate Security",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-corporate-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Аrctic7",
-      "excerpt": "About the project We’re working on a software router used by Fortune 500 companies, focused on high-speed VPN connections and enhanced security across various platforms.",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "6de999f781da406e",
-      "location": "Remote",
-      "posted": "2026-12-08T01:19:51+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Developer",
-        "Software-Architect",
-        "Network-Software-Engineer",
-        "Systems-Software-Engineer",
-        "Network-OS-Engineer"
-      ],
-      "title": "⚪️ Software Architect — Network Router OS (Unix)",
-      "url": "https://himalayas.app/companies/rctic7/jobs/software-architect-network-router-os-unix?utm_source=api"
-    },
-    {
-      "company": "Sezzle",
-      "excerpt": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seam",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "35531836ee7da768",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:34:27+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer (Brazil)",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-    },
-    {
-      "company": "Sezzle",
-      "excerpt": "Headquarters: Argentina, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with s",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "fb3092d5814e3836",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:34:22+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer (Argentina)",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-    },
-    {
-      "company": "Dropbox",
-      "excerpt": "Headquarters: Remote - US: Select locations Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will own and improve Dropbox’s Windows endpoint platform. You will bring deep Windows and Intune expertise, make patching and application delivery more",
-      "first_seen": "2026-12-08T04:22:38.191652+00:00",
-      "id": "3dbfe1c57e72b23e",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-07T18:34:21+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }

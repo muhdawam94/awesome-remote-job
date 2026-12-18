@@ -659,6 +659,29 @@
     "title": "Platform Engineer, Edge & Networking",
     "url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking"
   },
+  "3c6ee28fcbb0cc05": {
+    "company": "Opinov8",
+    "excerpt": "PROJECT OVERVIEW Our client builds some of the world's most powerful electric motorcycles — championship-winning bikes engineered to outperform traditional combustion engines.",
+    "first_seen": "2026-12-18T09:31:59.891156+00:00",
+    "id": "3c6ee28fcbb0cc05",
+    "location": "Remote",
+    "posted": "2026-12-18T06:29:14+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "Backend-Engineer",
+      "Software-Engineer",
+      "NodeJS-Developer",
+      "Python-Developer",
+      "Node.Js-Engineer",
+      "Python-Engineer",
+      "Python-Software-Engineer"
+    ],
+    "title": "Senior Software Engineer (Node.js/Python)",
+    "url": "https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api"
+  },
   "3cfe51858a23106d": {
     "company": "Affirm",
     "excerpt": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the role Join Affirm as a Machine Learning Engineering Manager and",
@@ -1002,6 +1025,22 @@
     ],
     "title": "Information Security Engineer",
     "url": "https://weworkremotely.com/remote-jobs/level-ai-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "55c426394da997ce": {
+    "company": "Udacity",
+    "excerpt": "About Us Udacity is now an Accenture company, and exciting things are happening! We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical tr",
+    "first_seen": "2026-12-18T09:31:59.891156+00:00",
+    "id": "55c426394da997ce",
+    "location": "APAC, EMEA, Canada, Europe, USA",
+    "posted": "2026-12-18T02:29:19+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Education & E-learning"
+    ],
+    "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
+    "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones"
   },
   "571ed07fd2b8301d": {
     "company": "Juakali",
@@ -1498,6 +1537,22 @@
     "title": "AI Staff Application Security Engineer | Spain | Remote",
     "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
+  "82ab4708ffc6c7e5": {
+    "company": "FinStrat Management",
+    "excerpt": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed t",
+    "first_seen": "2026-12-18T09:31:59.891156+00:00",
+    "id": "82ab4708ffc6c7e5",
+    "location": "Asia",
+    "posted": "2026-12-17T05:20:06+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "RemoteOK",
+    "tags": [
+      "design"
+    ],
+    "title": "Senior Software Engineer (UI/UX)",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082"
+  },
   "8454fac33c6af109": {
     "company": "Anthropic",
     "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
@@ -1705,6 +1760,27 @@
     ],
     "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
     "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+  },
+  "94bdae056c2e87ba": {
+    "company": "Invisible Technologies",
+    "excerpt": "Are you an experienced German voice actor eager to shape the future of AI?",
+    "first_seen": "2026-12-18T09:31:59.891156+00:00",
+    "id": "94bdae056c2e87ba",
+    "location": "Remote",
+    "posted": "2026-12-18T07:05:27+00:00",
+    "salary": "$6/hourly-$65/hourly",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "Voice-Acting",
+      "AI-Training",
+      "Data-Annotation",
+      "Linguistics",
+      "Entertainment"
+    ],
+    "title": "German Voice Actor - AI Trainer",
+    "url": "https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api"
   },
   "9506b6fdf30a91cb": {
     "company": "Twilio",
@@ -3087,6 +3163,22 @@
     ],
     "title": "Senior Program Engineer, IT Services & Cloud Operations",
     "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  "fe996648d72d7bef": {
+    "company": "Supabase",
+    "excerpt": "About the Role We are seeking a platform engineer to join our Compute team. This team owns the critical systems that power project provisioning, scaling, and the compute that our users rely on every day. You’ll work on the core platform that ensures Supabase can seamlessly scalea",
+    "first_seen": "2026-12-18T09:31:59.891156+00:00",
+    "id": "fe996648d72d7bef",
+    "location": "Anywhere",
+    "posted": "2026-12-18T02:30:41+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "DevOps & Infrastructure"
+    ],
+    "title": "Platform Engineer - Compute",
+    "url": "https://jobicy.com/jobs/162979-platform-engineer-compute"
   },
   "fef353816e36e175": {
     "company": "Tala",
