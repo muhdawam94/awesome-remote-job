@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 19 Dec 2026 19:00 WIB  
-**Baru:** 2 | **Total match:** 100  
+**Terakhir update:** 20 Dec 2026 00:00 WIB  
+**Baru:** 0 | **Total match:** 100  
 **Sumber:** remotive (13), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,17 +13,15 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Backend Engineer](https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api) | micro1 | Remote | $60/hourly-$110/hourly | Himalayas | 19 Dec 12:20 WIB |
-| NEW [Senior Solutions Architect, APJ](https://jobicy.com/jobs/163151-senior-solutions-architect-apj) | Temporal Technologies | APAC | - | Jobicy | 19 Dec 09:49 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Backend Engineer](https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api) | micro1 | Remote | $60/hourly-$110/hourly | Himalayas | 19 Dec 12:20 WIB |
-| NEW [Senior Solutions Architect, APJ](https://jobicy.com/jobs/163151-senior-solutions-architect-apj) | Temporal Technologies | APAC | - | Jobicy | 19 Dec 09:49 WIB |
+| [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 19 Dec 20:44 WIB |
+| [Backend Engineer](https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api) | micro1 | Remote | $60/hourly-$110/hourly | Himalayas | 19 Dec 12:20 WIB |
+| [Senior Solutions Architect, APJ](https://jobicy.com/jobs/163151-senior-solutions-architect-apj) | Temporal Technologies | APAC | - | Jobicy | 19 Dec 09:49 WIB |
 | [Entry-Level Remote Job - Generative AI Content Reviewer](https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api) | Rise Data Labs | Remote | - | Himalayas | 19 Dec 02:31 WIB |
 | [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
 | [Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$20/hourly | Himalayas | 18 Dec 23:57 WIB |
@@ -59,7 +57,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Intermediate Backend Engineer, Pipeline Authoring](https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:30 WIB |
 | [Intermediate Backend Engineer, Abuse Engineering](https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:30 WIB |
 | [Software Engineer - Spark (APAC)](https://jobicy.com/jobs/168723-software-engineer-spark-apac) | Supabase | APAC | - | Jobicy | 13 Dec 17:37 WIB |
-| [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-9030592616?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 13 Dec 11:49 WIB |
 | [Health Lab Report Documents - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/health-lab-report-documents-freelance-ai-data-contributor-1586372839?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 13 Dec 11:39 WIB |
 | [Core Systems Engineer](https://himalayas.app/companies/clera/jobs/core-systems-engineer?utm_source=api) | Clera | Remote | $100k/annual-$250k/annual | Himalayas | 13 Dec 10:20 WIB |
 | [Medical Lab Report Holder - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-535443727?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom, United States | - | Himalayas | 13 Dec 10:18 WIB |

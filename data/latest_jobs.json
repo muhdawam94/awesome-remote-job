@@ -1,18 +1,36 @@
 {
-  "updated": "2026-12-19T12:00:00.667650+00:00",
+  "updated": "2026-12-19T17:00:37.827488+00:00",
   "count": 100,
-  "new": 2,
+  "new": 0,
   "jobs": [
     {
-      "id": "8a99d5ee4baf84ac",
-      "title": "Backend Engineer",
-      "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api",
+      "id": "3e91b2e9d1e080eb",
+      "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
+      "company": "Mindrift",
+      "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api",
       "source": "Himalayas",
+      "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
+      "posted": "2026-12-19T13:44:27+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "AI-Data-Contributor",
+        "Data-Contributor",
+        "Medical-Data-Contributor"
+      ],
+      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+    },
+    {
+      "company": "micro1",
+      "excerpt": "Job Title: Backend Engineer Job Type: Contractor Location: Remote Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems.",
+      "first_seen": "2026-12-19T12:00:00.667650+00:00",
+      "id": "8a99d5ee4baf84ac",
       "location": "Remote",
       "posted": "2026-12-19T05:20:30+00:00",
       "salary": "$60/hourly-$110/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Backend-Engineer",
@@ -28,24 +46,24 @@
         "Software-Engineer",
         "Platform-Engineer"
       ],
-      "excerpt": "Job Title: Backend Engineer Job Type: Contractor Location: Remote Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems.",
-      "first_seen": "2026-12-19T12:00:00.667650+00:00"
+      "title": "Backend Engineer",
+      "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api"
     },
     {
-      "id": "d0e7b5d7f6587833",
-      "title": "Senior Solutions Architect, APJ",
       "company": "Temporal Technologies",
-      "url": "https://jobicy.com/jobs/163151-senior-solutions-architect-apj",
-      "source": "Jobicy",
+      "excerpt": "Role Summary The Senior Solutions Architect is Temporal's primary customer-facing technical leader within Singapore, focusing on the APJ region. In this crucial role, you’ll work directly with prospects and customers, guiding them in understanding the suitability of their applica",
+      "first_seen": "2026-12-19T12:00:00.667650+00:00",
+      "id": "d0e7b5d7f6587833",
       "location": "APAC",
       "posted": "2026-12-19T02:49:55+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Sales"
       ],
-      "excerpt": "Role Summary The Senior Solutions Architect is Temporal's primary customer-facing technical leader within Singapore, focusing on the APJ region. In this crucial role, you’ll work directly with prospects and customers, guiding them in understanding the suitability of their applica",
-      "first_seen": "2026-12-19T12:00:00.667650+00:00"
+      "title": "Senior Solutions Architect, APJ",
+      "url": "https://jobicy.com/jobs/163151-senior-solutions-architect-apj"
     },
     {
       "company": "Rise Data Labs",
@@ -622,21 +640,21 @@
       "first_seen": "2026-12-13T21:29:12.248956+00:00"
     },
     {
-      "id": "7e2811bc39c9658d",
-      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
       "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization, you'll take a leading r",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00",
+      "id": "7e2811bc39c9658d",
       "location": "Anywhere in the World",
       "posted": "2026-12-13T18:31:50+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization, you'll take a leading r",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "id": "e12f58031d8666dd",
@@ -721,25 +739,6 @@
       ],
       "title": "Software Engineer - Spark (APAC)",
       "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac"
-    },
-    {
-      "company": "Mindrift",
-      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00",
-      "id": "3e91b2e9d1e080eb",
-      "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
-      "posted": "2026-12-13T04:49:00+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "AI-Training-Data-Contributor",
-        "AI-Data-Contributor",
-        "Data-Collection-Specialist",
-        "Freelance-Contributor"
-      ],
-      "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
-      "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-9030592616?utm_source=api"
     },
     {
       "company": "Mindrift",
