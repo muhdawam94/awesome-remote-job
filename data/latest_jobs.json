@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T21:57:10.782040+00:00",
+  "updated": "2026-12-19T05:07:17.291474+00:00",
   "count": 100,
   "new": 1,
   "jobs": [
     {
-      "id": "6142780538641378",
-      "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
       "company": "Rise Data Labs",
-      "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "About this opportunity. About Rise Data Labs Rise Data Labs builds high-fidelity data services to power AI systems.",
+      "first_seen": "2026-12-18T21:57:10.782040+00:00",
+      "id": "6142780538641378",
       "location": "Remote",
       "posted": "2026-12-18T19:31:53+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Training-Data-Reviewer",
@@ -21,8 +21,8 @@
         "Content-Reviewer",
         "AI-Quality-Assurance-Specialist"
       ],
-      "excerpt": "About this opportunity. About Rise Data Labs Rise Data Labs builds high-fidelity data services to power AI systems.",
-      "first_seen": "2026-12-18T21:57:10.782040+00:00"
+      "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
+      "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api"
     },
     {
       "company": "Invisible Technologies",
@@ -166,6 +166,29 @@
       ],
       "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
       "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones"
+    },
+    {
+      "id": "b184a886a0330a64",
+      "title": "Senior Software Engineer AI Enablement",
+      "company": "NinjaOne",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "source": "RemoteOK",
+      "location": "Remote",
+      "posted": "2026-12-18T00:00:40+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "dev",
+        "design",
+        "customer support",
+        "exec",
+        "senior",
+        "ops",
+        "engineer",
+        "digital nomad"
+      ],
+      "excerpt": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and",
+      "first_seen": "2026-12-19T05:07:17.291474+00:00"
     },
     {
       "company": "Volga Partners",
@@ -1791,23 +1814,6 @@
       ],
       "title": "Senior Software Engineer (Chile)",
       "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-    },
-    {
-      "company": "Twilio",
-      "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experi",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "46de1ea506ec1ba9",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:03:56+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
-      "title": "Manager, RevOps Business Automation (AI Workflows & GTM Systems)",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     }
   ]
 }
