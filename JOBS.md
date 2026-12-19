@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 20 Dec 2026 04:14 WIB  
-**Baru:** 1 | **Total match:** 100  
+**Terakhir update:** 20 Dec 2026 06:53 WIB  
+**Baru:** 0 | **Total match:** 100  
 **Sumber:** remotive (13), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,15 +13,13 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Python Coding AI Trainer](https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Code4AI | Anywhere in the World | - | WeWorkRemotely | 20 Dec 02:09 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Python Coding AI Trainer](https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Code4AI | Anywhere in the World | - | WeWorkRemotely | 20 Dec 02:09 WIB |
+| [Python Coding AI Trainer](https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Code4AI | Anywhere in the World | - | WeWorkRemotely | 20 Dec 02:09 WIB |
 | [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 19 Dec 20:44 WIB |
 | [Backend Engineer](https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api) | micro1 | Remote | $60/hourly-$110/hourly | Himalayas | 19 Dec 12:20 WIB |
 | [Senior Solutions Architect, APJ](https://jobicy.com/jobs/163151-senior-solutions-architect-apj) | Temporal Technologies | APAC | - | Jobicy | 19 Dec 09:49 WIB |
