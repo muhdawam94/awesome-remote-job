@@ -1,8 +1,52 @@
 {
-  "updated": "2026-12-19T05:07:17.291474+00:00",
+  "updated": "2026-12-19T12:00:00.667650+00:00",
   "count": 100,
-  "new": 1,
+  "new": 2,
   "jobs": [
+    {
+      "id": "8a99d5ee4baf84ac",
+      "title": "Backend Engineer",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-19T05:20:30+00:00",
+      "salary": "$60/hourly-$110/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Backend-Engineer",
+        "Backend-Engineering",
+        "Backend-Infrastructure-Engineer",
+        "Backend-Systems-Engineer",
+        "Backend-Services-Engineer",
+        "Product-Backend-Engineer",
+        "Backend-Platform-Engineer",
+        "Backend-Design-Engineer",
+        "Backend-Database-Engineer",
+        "Cloud-Backend-Engineer",
+        "Software-Engineer",
+        "Platform-Engineer"
+      ],
+      "excerpt": "Job Title: Backend Engineer Job Type: Contractor Location: Remote Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems.",
+      "first_seen": "2026-12-19T12:00:00.667650+00:00"
+    },
+    {
+      "id": "d0e7b5d7f6587833",
+      "title": "Senior Solutions Architect, APJ",
+      "company": "Temporal Technologies",
+      "url": "https://jobicy.com/jobs/163151-senior-solutions-architect-apj",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-19T02:49:55+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Sales"
+      ],
+      "excerpt": "Role Summary The Senior Solutions Architect is Temporal's primary customer-facing technical leader within Singapore, focusing on the APJ region. In this crucial role, you’ll work directly with prospects and customers, guiding them in understanding the suitability of their applica",
+      "first_seen": "2026-12-19T12:00:00.667650+00:00"
+    },
     {
       "company": "Rise Data Labs",
       "excerpt": "About this opportunity. About Rise Data Labs Rise Data Labs builds high-fidelity data services to power AI systems.",
@@ -412,23 +456,23 @@
       "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api"
     },
     {
-      "id": "af902a242fb26bed",
-      "title": "Platform Engineer",
       "company": "Kagi",
-      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
-      "source": "RemoteOK",
+      "excerpt": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our produc",
+      "first_seen": "2026-12-16T05:55:36.839297+00:00",
+      "id": "af902a242fb26bed",
       "location": "Remote",
       "posted": "2026-12-14T15:17:14+00:00",
       "salary": "$90k-$140k",
       "salary_min_usd": 90000.0,
+      "source": "RemoteOK",
       "tags": [
         "dev",
         "engineer",
         "programming",
         "api"
       ],
-      "excerpt": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our produc",
-      "first_seen": "2026-12-16T05:55:36.839297+00:00"
+      "title": "Platform Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937"
     },
     {
       "company": "micro1",
@@ -807,21 +851,21 @@
       "first_seen": "2026-12-13T05:57:15.276613+00:00"
     },
     {
-      "company": "Dropbox",
-      "excerpt": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already u",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00",
       "id": "43d3f241ac6f0119",
+      "title": "Principal Product Manager, Tigris Agent Cloud",
+      "company": "Dropbox",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "posted": "2026-12-12T18:32:21+00:00",
       "salary": "",
       "salary_min_usd": null,
-      "source": "WeWorkRemotely",
       "tags": [
         "Product",
         "Full-Time"
       ],
-      "title": "Principal Product Manager, Tigris Agent Cloud",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+      "excerpt": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already u",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00"
     },
     {
       "company": "Reddit",
@@ -1780,40 +1824,6 @@
       ],
       "title": "Applied AI Architect, Public Sector (GovTech)",
       "url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-govtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-    },
-    {
-      "company": "Sezzle",
-      "excerpt": "Headquarters: Colombia, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with se",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "a37f237b5d0c3729",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:04:20+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer (Colombia)",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-    },
-    {
-      "company": "Sezzle",
-      "excerpt": "Headquarters: Chile, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seaml",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "6a54bd271a082389",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:04:09+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer (Chile)",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
     }
   ]
 }

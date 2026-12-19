@@ -1665,6 +1665,34 @@
     "title": "Software Engineer - Product",
     "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
+  "8a99d5ee4baf84ac": {
+    "company": "micro1",
+    "excerpt": "Job Title: Backend Engineer Job Type: Contractor Location: Remote Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems.",
+    "first_seen": "2026-12-19T12:00:00.667650+00:00",
+    "id": "8a99d5ee4baf84ac",
+    "location": "Remote",
+    "posted": "2026-12-19T05:20:30+00:00",
+    "salary": "$60/hourly-$110/hourly",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "Backend-Engineer",
+      "Backend-Engineering",
+      "Backend-Infrastructure-Engineer",
+      "Backend-Systems-Engineer",
+      "Backend-Services-Engineer",
+      "Product-Backend-Engineer",
+      "Backend-Platform-Engineer",
+      "Backend-Design-Engineer",
+      "Backend-Database-Engineer",
+      "Cloud-Backend-Engineer",
+      "Software-Engineer",
+      "Platform-Engineer"
+    ],
+    "title": "Backend Engineer",
+    "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api"
+  },
   "8b644667bc0ab1d6": {
     "company": "Anthropic",
     "excerpt": "Headquarters: Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial f",
@@ -2680,6 +2708,22 @@
     ],
     "title": "Sr. UX Engineer",
     "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
+  },
+  "d0e7b5d7f6587833": {
+    "company": "Temporal Technologies",
+    "excerpt": "Role Summary The Senior Solutions Architect is Temporal's primary customer-facing technical leader within Singapore, focusing on the APJ region. In this crucial role, you’ll work directly with prospects and customers, guiding them in understanding the suitability of their applica",
+    "first_seen": "2026-12-19T12:00:00.667650+00:00",
+    "id": "d0e7b5d7f6587833",
+    "location": "APAC",
+    "posted": "2026-12-19T02:49:55+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Sales"
+    ],
+    "title": "Senior Solutions Architect, APJ",
+    "url": "https://jobicy.com/jobs/163151-senior-solutions-architect-apj"
   },
   "d1cc749be55eff2a": {
     "company": "Reddit",
