@@ -1,25 +1,42 @@
 {
-  "updated": "2026-12-19T17:00:37.827488+00:00",
+  "updated": "2026-12-19T21:14:46.665368+00:00",
   "count": 100,
-  "new": 0,
+  "new": 1,
   "jobs": [
     {
-      "id": "3e91b2e9d1e080eb",
-      "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
+      "id": "54394f3354641606",
+      "title": "Python Coding AI Trainer",
+      "company": "Code4AI",
+      "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-19T19:09:12+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "All Other Remote",
+        "Contract"
+      ],
+      "excerpt": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates",
+      "first_seen": "2026-12-19T21:14:46.665368+00:00"
+    },
+    {
       "company": "Mindrift",
-      "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "3e91b2e9d1e080eb",
       "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
       "posted": "2026-12-19T13:44:27+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "AI-Data-Contributor",
         "Data-Contributor",
         "Medical-Data-Contributor"
       ],
-      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
+      "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api"
     },
     {
       "company": "micro1",
@@ -1806,23 +1823,6 @@
       ],
       "title": "Applied AI Architect, Public Sector (State & Local Government)",
       "url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-state-local-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-    },
-    {
-      "company": "Anthropic",
-      "excerpt": "Headquarters: Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and f",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "ad8e6f11a4e0822a",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:04:39+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Customer Support",
-        "Full-Time"
-      ],
-      "title": "Applied AI Architect, Public Sector (GovTech)",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-govtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
     }
   ]
 }
