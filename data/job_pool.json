@@ -126,6 +126,28 @@
     "title": "Data Analyst II",
     "url": "https://jobicy.com/jobs/167731-data-analyst-ii"
   },
+  "0e3285cc7cce7e6f": {
+    "company": "Wego Pte Ltd",
+    "excerpt": "We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go.",
+    "first_seen": "2026-12-20T17:19:01.162625+00:00",
+    "id": "0e3285cc7cce7e6f",
+    "location": "Indonesia",
+    "posted": "2026-12-20T16:35:40+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "Developer",
+      "Data-Engineer",
+      "Platform-Engineer",
+      "Data-Platform-Engineer",
+      "AI-Platform-Engineer",
+      "DevOps-Engineer"
+    ],
+    "title": "Data & AI Platform Engineer",
+    "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api"
+  },
   "0fa6ca59483fdda5": {
     "company": "Maven Clinic",
     "excerpt": "Headquarters: New York, New York, United States; San Francisco, CA; Remote, US; Seattle, Washington, United States Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company p",
@@ -1285,6 +1307,26 @@
     "title": "Senior .NET Developer",
     "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
+  "64eb94a3b602a0d6": {
+    "company": "Wego Pte Ltd",
+    "excerpt": "About WegoPro WegoPro is the business travel platform built for modern companies.",
+    "first_seen": "2026-12-20T17:19:01.162625+00:00",
+    "id": "64eb94a3b602a0d6",
+    "location": "Indonesia",
+    "posted": "2026-12-20T16:33:20+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "Frontend-Engineer",
+      "Web-Developer",
+      "Front-End-Developer",
+      "UI-Engineer"
+    ],
+    "title": "Senior Frontend Engineer",
+    "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api"
+  },
   "6508115c0aae7f62": {
     "company": "Unio Digital",
     "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S",
@@ -1964,6 +2006,27 @@
     ],
     "title": "Full Stack (Python & React) Developer",
     "url": "https://himalayas.app/companies/hivex/jobs/full-stack-python-react-developer-880151218?utm_source=api"
+  },
+  "9d79b99590a13c97": {
+    "company": "Wego Pte Ltd",
+    "excerpt": "We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go.",
+    "first_seen": "2026-12-20T17:19:01.162625+00:00",
+    "id": "9d79b99590a13c97",
+    "location": "Indonesia",
+    "posted": "2026-12-20T16:41:42+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "Data-Scientist",
+      "Applied-Statistician",
+      "Quantitative-Researcher",
+      "Pricing-Data-Scientist",
+      "Experimentation-Scientist"
+    ],
+    "title": "Data Scientist",
+    "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api"
   },
   "9db71259d41784ab": {
     "company": "Supabase",

@@ -1,8 +1,71 @@
 {
-  "updated": "2026-12-20T12:09:40.269090+00:00",
+  "updated": "2026-12-20T17:19:01.162625+00:00",
   "count": 100,
-  "new": 2,
+  "new": 3,
   "jobs": [
+    {
+      "id": "9d79b99590a13c97",
+      "title": "Data Scientist",
+      "company": "Wego Pte Ltd",
+      "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api",
+      "source": "Himalayas",
+      "location": "Indonesia",
+      "posted": "2026-12-20T16:41:42+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "Data-Scientist",
+        "Applied-Statistician",
+        "Quantitative-Researcher",
+        "Pricing-Data-Scientist",
+        "Experimentation-Scientist"
+      ],
+      "excerpt": "We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go.",
+      "first_seen": "2026-12-20T17:19:01.162625+00:00"
+    },
+    {
+      "id": "0e3285cc7cce7e6f",
+      "title": "Data & AI Platform Engineer",
+      "company": "Wego Pte Ltd",
+      "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Indonesia",
+      "posted": "2026-12-20T16:35:40+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Data-Engineer",
+        "Platform-Engineer",
+        "Data-Platform-Engineer",
+        "AI-Platform-Engineer",
+        "DevOps-Engineer"
+      ],
+      "excerpt": "We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go.",
+      "first_seen": "2026-12-20T17:19:01.162625+00:00"
+    },
+    {
+      "id": "64eb94a3b602a0d6",
+      "title": "Senior Frontend Engineer",
+      "company": "Wego Pte Ltd",
+      "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Indonesia",
+      "posted": "2026-12-20T16:33:20+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Frontend-Engineer",
+        "Web-Developer",
+        "Front-End-Developer",
+        "UI-Engineer"
+      ],
+      "excerpt": "About WegoPro WegoPro is the business travel platform built for modern companies.",
+      "first_seen": "2026-12-20T17:19:01.162625+00:00"
+    },
     {
       "company": "Xperteez Technology",
       "excerpt": "Role Title: Software Engineer Role Type: Contract (~15 hrs a week) Location: Global, Fullyremote Time per task: 5 hours for trainers and 1.",
@@ -1789,57 +1852,6 @@
       ],
       "title": "Senior Android Engineer, Android Platform",
       "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-engineer-android-platform?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "company": "Reddit",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-09T05:42:35.254577+00:00",
-      "id": "40980d857e42862f",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T18:33:48+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
-      "title": "Senior Machine Learning Manager, Video Ranking",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-manager-video-ranking?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-    },
-    {
-      "company": "GitLab",
-      "excerpt": "Headquarters: Remote, KSA GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 mill",
-      "first_seen": "2026-12-09T05:42:35.254577+00:00",
-      "id": "306d22576741ba2e",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T18:33:26+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Customer Support",
-        "Full-Time"
-      ],
-      "title": "Customer Success Engineer, MEA",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-    },
-    {
-      "company": "Coinbase",
-      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
-      "first_seen": "2026-12-09T05:42:35.254577+00:00",
-      "id": "11787db0bf0bc25a",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T18:33:03+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "title": "Senior Data Scientist, Platform",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   ]
 }
