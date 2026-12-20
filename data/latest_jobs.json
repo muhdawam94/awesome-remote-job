@@ -1,8 +1,47 @@
 {
-  "updated": "2026-12-19T23:53:10.039500+00:00",
+  "updated": "2026-12-20T04:56:01.730037+00:00",
   "count": 100,
-  "new": 0,
+  "new": 2,
   "jobs": [
+    {
+      "id": "aa597d085b5e143b",
+      "title": "Software Engineer | Global, Remote - Contract",
+      "company": "Xperteez Technology",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-20T02:12:29+00:00",
+      "salary": "$50/hourly-$100/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Software-Engineer",
+        "Software-Developer",
+        "Backend-Engineer"
+      ],
+      "excerpt": "Role Title: Software Engineer Role Type: Contract (~15 hrs a week) Location: Global, Fullyremote Time per task: 5 hours for trainers and 1.",
+      "first_seen": "2026-12-20T04:56:01.730037+00:00"
+    },
+    {
+      "id": "82e98ed2129ac7c5",
+      "title": "AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd",
+      "company": "Elvoro",
+      "url": "https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-20T02:12:28+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "AI-Application-Developer",
+        "Software-Developer",
+        "Full-Stack-Developer",
+        "Integration-Developer"
+      ],
+      "excerpt": "AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd Engagement: One-time freelance / fixed project-based contract Location: Remote, Global Compensation: To be agreed About & Mission Elvoro is a founder-led AI social media marketing and advertising company.",
+      "first_seen": "2026-12-20T04:56:01.730037+00:00"
+    },
     {
       "id": "54394f3354641606",
       "title": "Python Coding AI Trainer",
@@ -1789,40 +1828,6 @@
       ],
       "title": "Senior Software Engineer - Treasury",
       "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-    },
-    {
-      "company": "Keeper Security",
-      "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Program Engineer to lead complex, cross-functional initiatives across IT services, cloud infrastructure and compliance. This role is ideal for a technically deep engineering leader who excels at driving execu",
-      "first_seen": "2026-12-09T05:42:35.254577+00:00",
-      "id": "fe90431a4a4a329f",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T18:32:16+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Program Engineer, IT Services & Cloud Operations",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Anthropic",
-      "excerpt": "Headquarters: Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial f",
-      "first_seen": "2026-12-08T18:19:16.398319+00:00",
-      "id": "8b644667bc0ab1d6",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T06:04:39+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Customer Support",
-        "Full-Time"
-      ],
-      "title": "Applied AI Architect, Public Sector (State & Local Government)",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-state-local-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
     }
   ]
 }
