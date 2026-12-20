@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 20 Dec 2026 11:56 WIB  
+**Terakhir update:** 20 Dec 2026 19:09 WIB  
 **Baru:** 2 | **Total match:** 100  
-**Sumber:** remotive (13), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
+**Sumber:** remotive (14), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -15,20 +15,22 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Software Engineer \| Global, Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract?utm_source=api) | Xperteez Technology | Remote | $50/hourly-$100/hourly | Himalayas | 20 Dec 09:12 WIB |
-| NEW [AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd](https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api) | Elvoro | Remote | - | Himalayas | 20 Dec 09:12 WIB |
+| NEW [Azure Cloud Engineer I](https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280) | Rackspace | Asia | - | RemoteOK | 19 Dec 18:20 WIB |
+| NEW [Senior React Full-stack Developer](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138) | Lemon.io | USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) | - | Remotive | 19 Dec 00:17 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Software Engineer \| Global, Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract?utm_source=api) | Xperteez Technology | Remote | $50/hourly-$100/hourly | Himalayas | 20 Dec 09:12 WIB |
-| NEW [AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd](https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api) | Elvoro | Remote | - | Himalayas | 20 Dec 09:12 WIB |
+| [Software Engineer \| Global, Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract?utm_source=api) | Xperteez Technology | Remote | $50/hourly-$100/hourly | Himalayas | 20 Dec 09:12 WIB |
+| [AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd](https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api) | Elvoro | Remote | - | Himalayas | 20 Dec 09:12 WIB |
 | [Python Coding AI Trainer](https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Code4AI | Anywhere in the World | - | WeWorkRemotely | 20 Dec 02:09 WIB |
 | [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 19 Dec 20:44 WIB |
+| NEW [Azure Cloud Engineer I](https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280) | Rackspace | Asia | - | RemoteOK | 19 Dec 18:20 WIB |
 | [Backend Engineer](https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api) | micro1 | Remote | $60/hourly-$110/hourly | Himalayas | 19 Dec 12:20 WIB |
 | [Senior Solutions Architect, APJ](https://jobicy.com/jobs/163151-senior-solutions-architect-apj) | Temporal Technologies | APAC | - | Jobicy | 19 Dec 09:49 WIB |
 | [Entry-Level Remote Job - Generative AI Content Reviewer](https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api) | Rise Data Labs | Remote | - | Himalayas | 19 Dec 02:31 WIB |
+| NEW [Senior React Full-stack Developer](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138) | Lemon.io | USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) | - | Remotive | 19 Dec 00:17 WIB |
 | [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
 | [Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$20/hourly | Himalayas | 18 Dec 23:57 WIB |
 | [Engineering Manager, AI Platforms](https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api) | micro1 | Remote | $300k/annual-$450k/annual | Himalayas | 18 Dec 23:34 WIB |
@@ -120,8 +122,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Machine Learning Manager, Video Ranking](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-manager-video-ranking?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:33 WIB |
 | [Customer Success Engineer, MEA](https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:33 WIB |
 | [Senior Data Scientist, Platform](https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:33 WIB |
-| [Senior Backend Engineer - Databases - Analytics \| Canada \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:32 WIB |
-| [Senior Software Engineer - Treasury](https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:32 WIB |
 
 ## Filter Aktif
 

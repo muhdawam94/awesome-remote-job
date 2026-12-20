@@ -277,6 +277,22 @@
     "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
     "url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore"
   },
+  "19b9fa06926dc515": {
+    "company": "Rackspace",
+    "excerpt": "Job Summary: We are seeking a resource with 2-3 yearsâ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure . The candidate will support day-to-day infrastructure management, incident resolution, patching, backups, and mo",
+    "first_seen": "2026-12-20T12:09:40.269090+00:00",
+    "id": "19b9fa06926dc515",
+    "location": "Asia",
+    "posted": "2026-12-19T11:20:07+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "RemoteOK",
+    "tags": [
+      "devops"
+    ],
+    "title": "Azure Cloud Engineer I",
+    "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280"
+  },
   "1a24fd9ebfe41fab": {
     "company": "Keeper Security",
     "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Federal Platform Engineer to support the deployment, operation, and sustainment of Keeper solutions across U.S. Government environments, including IL5, IL6, and classified networks. This is a 100% remote posi",
@@ -3339,6 +3355,36 @@
     ],
     "title": "Senior Software Engineer (Argentina)",
     "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
+  "fcd9544d2e8782bd": {
+    "company": "Lemon.io",
+    "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on you",
+    "first_seen": "2026-12-20T12:09:40.269090+00:00",
+    "id": "fcd9544d2e8782bd",
+    "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+    "posted": "2026-12-18T17:17:18+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Remotive",
+    "tags": [
+      ".Net",
+      "android",
+      "AWS",
+      "C++",
+      "fullstack",
+      "golang",
+      "ios",
+      "java",
+      "magento",
+      "node.js",
+      "php",
+      "python",
+      "react",
+      "react js",
+      "ruby/rails"
+    ],
+    "title": "Senior React Full-stack Developer",
+    "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138"
   },
   "fd45b5d8984761f9": {
     "company": "Tailscale",
