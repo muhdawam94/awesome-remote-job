@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-20T17:19:01.162625+00:00",
+  "updated": "2026-12-20T21:34:17.586679+00:00",
   "count": 100,
-  "new": 3,
+  "new": 0,
   "jobs": [
     {
-      "id": "9d79b99590a13c97",
-      "title": "Data Scientist",
       "company": "Wego Pte Ltd",
-      "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go.",
+      "first_seen": "2026-12-20T17:19:01.162625+00:00",
+      "id": "9d79b99590a13c97",
       "location": "Indonesia",
       "posted": "2026-12-20T16:41:42+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "Data-Scientist",
@@ -21,19 +21,19 @@
         "Pricing-Data-Scientist",
         "Experimentation-Scientist"
       ],
-      "excerpt": "We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go.",
-      "first_seen": "2026-12-20T17:19:01.162625+00:00"
+      "title": "Data Scientist",
+      "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api"
     },
     {
-      "id": "0e3285cc7cce7e6f",
-      "title": "Data & AI Platform Engineer",
       "company": "Wego Pte Ltd",
-      "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go.",
+      "first_seen": "2026-12-20T17:19:01.162625+00:00",
+      "id": "0e3285cc7cce7e6f",
       "location": "Indonesia",
       "posted": "2026-12-20T16:35:40+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "Developer",
@@ -43,19 +43,19 @@
         "AI-Platform-Engineer",
         "DevOps-Engineer"
       ],
-      "excerpt": "We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go.",
-      "first_seen": "2026-12-20T17:19:01.162625+00:00"
+      "title": "Data & AI Platform Engineer",
+      "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api"
     },
     {
-      "id": "64eb94a3b602a0d6",
-      "title": "Senior Frontend Engineer",
       "company": "Wego Pte Ltd",
-      "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "About WegoPro WegoPro is the business travel platform built for modern companies.",
+      "first_seen": "2026-12-20T17:19:01.162625+00:00",
+      "id": "64eb94a3b602a0d6",
       "location": "Indonesia",
       "posted": "2026-12-20T16:33:20+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Frontend-Engineer",
@@ -63,8 +63,8 @@
         "Front-End-Developer",
         "UI-Engineer"
       ],
-      "excerpt": "About WegoPro WegoPro is the business travel platform built for modern companies.",
-      "first_seen": "2026-12-20T17:19:01.162625+00:00"
+      "title": "Senior Frontend Engineer",
+      "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api"
     },
     {
       "company": "Xperteez Technology",

@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 21 Dec 2026 00:19 WIB  
-**Baru:** 3 | **Total match:** 100  
+**Terakhir update:** 21 Dec 2026 04:34 WIB  
+**Baru:** 0 | **Total match:** 100  
 **Sumber:** remotive (14), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,19 +13,15 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Data Scientist](https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:41 WIB |
-| NEW [Data & AI Platform Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:35 WIB |
-| NEW [Senior Frontend Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:33 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Data Scientist](https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:41 WIB |
-| NEW [Data & AI Platform Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:35 WIB |
-| NEW [Senior Frontend Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:33 WIB |
+| [Data Scientist](https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:41 WIB |
+| [Data & AI Platform Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:35 WIB |
+| [Senior Frontend Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:33 WIB |
 | [Software Engineer \| Global, Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract?utm_source=api) | Xperteez Technology | Remote | $50/hourly-$100/hourly | Himalayas | 20 Dec 09:12 WIB |
 | [AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd](https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api) | Elvoro | Remote | - | Himalayas | 20 Dec 09:12 WIB |
 | [Python Coding AI Trainer](https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Code4AI | Anywhere in the World | - | WeWorkRemotely | 20 Dec 02:09 WIB |
