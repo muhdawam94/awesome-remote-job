@@ -1,18 +1,55 @@
 {
-  "updated": "2026-12-21T05:35:05.611066+00:00",
+  "updated": "2026-12-21T15:11:12.046280+00:00",
   "count": 100,
-  "new": 3,
+  "new": 2,
   "jobs": [
     {
-      "id": "392f0427b4d50147",
-      "title": "Senior Backend Engineer, Real-time Data",
-      "company": "Clera",
-      "url": "https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api",
+      "id": "f3a598459f8ee4ae",
+      "title": "Product Security Engineer - Junior+",
+      "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+      "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
       "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-21T14:47:06+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Product-Security-Engineer",
+        "Application-Security-Engineer",
+        "Security-Engineer",
+        "Mobile-Security-Engineer"
+      ],
+      "excerpt": "We are looking for a Product Security Engineer to join our Product Security team.",
+      "first_seen": "2026-12-21T15:11:12.046280+00:00"
+    },
+    {
+      "id": "a63a3aeb46251746",
+      "title": "Network Security Architect - IN",
+      "company": "Rackspace",
+      "url": "https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Asia Only",
+      "posted": "2026-12-21T14:20:13+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Customer Support",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: IND-Work from Home-Remote Job Summary : We are seeking a Network Security Architect to join our team. This role requires a seasoned veteran in the network and security space who can seamlessly navigate traditional hardware, software-defined networking, and advanced",
+      "first_seen": "2026-12-21T15:11:12.046280+00:00"
+    },
+    {
+      "company": "Clera",
+      "excerpt": "About the Role Join an early-stage fintech team building trading technology designed to make sophisticated trading more accessible.",
+      "first_seen": "2026-12-21T05:35:05.611066+00:00",
+      "id": "392f0427b4d50147",
       "location": "Remote",
       "posted": "2026-12-21T03:39:23+00:00",
       "salary": "$120k/annual-$120k/annual",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Data Science",
@@ -25,40 +62,40 @@
         "Backend-Development",
         "Data-Platform-Engineer"
       ],
-      "excerpt": "About the Role Join an early-stage fintech team building trading technology designed to make sophisticated trading more accessible.",
-      "first_seen": "2026-12-21T05:35:05.611066+00:00"
+      "title": "Senior Backend Engineer, Real-time Data",
+      "url": "https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api"
     },
     {
-      "id": "15a0e5a9c633e7a2",
-      "title": "Android Engineer (APAC Remote)",
       "company": "Binance",
-      "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote",
-      "source": "Jobicy",
+      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, dee",
+      "first_seen": "2026-12-21T05:35:05.611066+00:00",
+      "id": "15a0e5a9c633e7a2",
       "location": "APAC",
       "posted": "2026-12-21T01:11:03+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, dee",
-      "first_seen": "2026-12-21T05:35:05.611066+00:00"
+      "title": "Android Engineer (APAC Remote)",
+      "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote"
     },
     {
-      "id": "6fc7459b79680ad7",
-      "title": "Developer Support Engineer",
       "company": "RevenueCat",
-      "url": "https://jobicy.com/jobs/163453-developer-support-engineer-2",
-      "source": "Jobicy",
+      "excerpt": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in a",
+      "first_seen": "2026-12-21T05:35:05.611066+00:00",
+      "id": "6fc7459b79680ad7",
       "location": "APAC, EMEA, LATAM, Canada, USA",
       "posted": "2026-12-21T01:09:21+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Technical Support"
       ],
-      "excerpt": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in a",
-      "first_seen": "2026-12-21T05:35:05.611066+00:00"
+      "title": "Developer Support Engineer",
+      "url": "https://jobicy.com/jobs/163453-developer-support-engineer-2"
     },
     {
       "company": "Wego Pte Ltd",
@@ -879,21 +916,21 @@
       "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
-      "id": "e12f58031d8666dd",
-      "title": "Staff Software Engineer, Infrastructure Data Engineering",
       "company": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: New York, NY, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspi",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00",
+      "id": "e12f58031d8666dd",
       "location": "Anywhere in the World",
       "posted": "2026-12-13T18:31:35+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Product",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: New York, NY, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspi",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+      "title": "Staff Software Engineer, Infrastructure Data Engineering",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     },
     {
       "company": "Anthropic",
@@ -1072,21 +1109,21 @@
       "first_seen": "2026-12-13T05:57:15.276613+00:00"
     },
     {
-      "id": "43d3f241ac6f0119",
-      "title": "Principal Product Manager, Tigris Agent Cloud",
       "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already u",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00",
+      "id": "43d3f241ac6f0119",
       "location": "Anywhere in the World",
       "posted": "2026-12-12T18:32:21+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Product",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already u",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+      "title": "Principal Product Manager, Tigris Agent Cloud",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     },
     {
       "company": "Reddit",
@@ -1825,39 +1862,6 @@
       ],
       "title": "Associate Backend Engineer",
       "url": "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-    },
-    {
-      "company": "Collibra",
-      "excerpt": "Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that",
-      "first_seen": "2026-12-10T09:33:32.705719+00:00",
-      "id": "cdd3900d453eccfa",
-      "location": "Asia",
-      "posted": "2026-12-09T03:40:24+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "title": "Staff Customer Engineer",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799"
-    },
-    {
-      "company": "Okta",
-      "excerpt": "Headquarters: Maryland Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless d",
-      "first_seen": "2026-12-09T05:42:35.254577+00:00",
-      "id": "5a0c51179651a2ce",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T18:34:33+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Staff Site Reliability Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }

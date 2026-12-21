@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 21 Dec 2026 12:35 WIB  
-**Baru:** 3 | **Total match:** 100  
-**Sumber:** remotive (14), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
+**Terakhir update:** 21 Dec 2026 22:11 WIB  
+**Baru:** 2 | **Total match:** 100  
+**Sumber:** remotive (13), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -15,17 +15,18 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Senior Backend Engineer, Real-time Data](https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api) | Clera | Remote | $120k/annual-$120k/annual | Himalayas | 21 Dec 10:39 WIB |
-| NEW [Android Engineer (APAC Remote)](https://jobicy.com/jobs/163534-android-engineer-apac-remote) | Binance | APAC | - | Jobicy | 21 Dec 08:11 WIB |
-| NEW [Developer Support Engineer](https://jobicy.com/jobs/163453-developer-support-engineer-2) | RevenueCat | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 21 Dec 08:09 WIB |
+| NEW [Product Security Engineer - Junior+](https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api) | Banco Plata, S.A., Institución de Banca Múltiple | Remote | - | Himalayas | 21 Dec 21:47 WIB |
+| NEW [Network Security Architect - IN](https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Rackspace | Asia Only | - | WeWorkRemotely | 21 Dec 21:20 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Senior Backend Engineer, Real-time Data](https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api) | Clera | Remote | $120k/annual-$120k/annual | Himalayas | 21 Dec 10:39 WIB |
-| NEW [Android Engineer (APAC Remote)](https://jobicy.com/jobs/163534-android-engineer-apac-remote) | Binance | APAC | - | Jobicy | 21 Dec 08:11 WIB |
-| NEW [Developer Support Engineer](https://jobicy.com/jobs/163453-developer-support-engineer-2) | RevenueCat | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 21 Dec 08:09 WIB |
+| NEW [Product Security Engineer - Junior+](https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api) | Banco Plata, S.A., Institución de Banca Múltiple | Remote | - | Himalayas | 21 Dec 21:47 WIB |
+| NEW [Network Security Architect - IN](https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Rackspace | Asia Only | - | WeWorkRemotely | 21 Dec 21:20 WIB |
+| [Senior Backend Engineer, Real-time Data](https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api) | Clera | Remote | $120k/annual-$120k/annual | Himalayas | 21 Dec 10:39 WIB |
+| [Android Engineer (APAC Remote)](https://jobicy.com/jobs/163534-android-engineer-apac-remote) | Binance | APAC | - | Jobicy | 21 Dec 08:11 WIB |
+| [Developer Support Engineer](https://jobicy.com/jobs/163453-developer-support-engineer-2) | RevenueCat | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 21 Dec 08:09 WIB |
 | [Data Scientist](https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:41 WIB |
 | [Data & AI Platform Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:35 WIB |
 | [Senior Frontend Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:33 WIB |
@@ -121,8 +122,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Software Engineer (Mexico)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 09 Dec 13:02 WIB |
 | [Enterprise Applications Engineer, Zendesk](https://weworkremotely.com/remote-jobs/gitlab-enterprise-applications-engineer-zendesk?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 09 Dec 13:01 WIB |
 | [Associate Backend Engineer](https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 09 Dec 13:01 WIB |
-| [Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799) | Collibra | Asia | - | RemoteOK | 09 Dec 10:40 WIB |
-| [Staff Site Reliability Engineer](https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:34 WIB |
 
 ## Filter Aktif
 
