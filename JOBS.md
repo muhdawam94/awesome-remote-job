@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 21 Dec 2026 04:34 WIB  
-**Baru:** 0 | **Total match:** 100  
+**Terakhir update:** 21 Dec 2026 12:35 WIB  
+**Baru:** 3 | **Total match:** 100  
 **Sumber:** remotive (14), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,12 +13,19 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-Belum ada lowongan baru pada pengecekan ini.
+| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
+| --- | --- | --- | --- | --- | --- |
+| NEW [Senior Backend Engineer, Real-time Data](https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api) | Clera | Remote | $120k/annual-$120k/annual | Himalayas | 21 Dec 10:39 WIB |
+| NEW [Android Engineer (APAC Remote)](https://jobicy.com/jobs/163534-android-engineer-apac-remote) | Binance | APAC | - | Jobicy | 21 Dec 08:11 WIB |
+| NEW [Developer Support Engineer](https://jobicy.com/jobs/163453-developer-support-engineer-2) | RevenueCat | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 21 Dec 08:09 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| NEW [Senior Backend Engineer, Real-time Data](https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api) | Clera | Remote | $120k/annual-$120k/annual | Himalayas | 21 Dec 10:39 WIB |
+| NEW [Android Engineer (APAC Remote)](https://jobicy.com/jobs/163534-android-engineer-apac-remote) | Binance | APAC | - | Jobicy | 21 Dec 08:11 WIB |
+| NEW [Developer Support Engineer](https://jobicy.com/jobs/163453-developer-support-engineer-2) | RevenueCat | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 21 Dec 08:09 WIB |
 | [Data Scientist](https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:41 WIB |
 | [Data & AI Platform Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:35 WIB |
 | [Senior Frontend Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:33 WIB |
@@ -116,9 +123,6 @@ Belum ada lowongan baru pada pengecekan ini.
 | [Associate Backend Engineer](https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 09 Dec 13:01 WIB |
 | [Staff Customer Engineer](https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799) | Collibra | Asia | - | RemoteOK | 09 Dec 10:40 WIB |
 | [Staff Site Reliability Engineer](https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:34 WIB |
-| [Senior Developer Support Engineer, Object Storage](https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:34 WIB |
-| [Senior/Principal Backend Software Engineer (Decisioning)](https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Upgrade | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:33 WIB |
-| [Senior Android Engineer, Android Platform](https://weworkremotely.com/remote-jobs/reddit-senior-android-engineer-android-platform?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 09 Dec 01:33 WIB |
 
 ## Filter Aktif
 

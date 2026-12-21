@@ -1,8 +1,65 @@
 {
-  "updated": "2026-12-20T21:34:17.586679+00:00",
+  "updated": "2026-12-21T05:35:05.611066+00:00",
   "count": 100,
-  "new": 0,
+  "new": 3,
   "jobs": [
+    {
+      "id": "392f0427b4d50147",
+      "title": "Senior Backend Engineer, Real-time Data",
+      "company": "Clera",
+      "url": "https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-21T03:39:23+00:00",
+      "salary": "$120k/annual-$120k/annual",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Backend-Engineering",
+        "Backend-Engineer-(Java-Kotlin)",
+        "Backend-Data-Engineer",
+        "Backend-Engineer-Database-Systems",
+        "Backend-Engineer",
+        "Java-Backend-Engineer",
+        "Backend-Development",
+        "Data-Platform-Engineer"
+      ],
+      "excerpt": "About the Role Join an early-stage fintech team building trading technology designed to make sophisticated trading more accessible.",
+      "first_seen": "2026-12-21T05:35:05.611066+00:00"
+    },
+    {
+      "id": "15a0e5a9c633e7a2",
+      "title": "Android Engineer (APAC Remote)",
+      "company": "Binance",
+      "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-21T01:11:03+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, dee",
+      "first_seen": "2026-12-21T05:35:05.611066+00:00"
+    },
+    {
+      "id": "6fc7459b79680ad7",
+      "title": "Developer Support Engineer",
+      "company": "RevenueCat",
+      "url": "https://jobicy.com/jobs/163453-developer-support-engineer-2",
+      "source": "Jobicy",
+      "location": "APAC, EMEA, LATAM, Canada, USA",
+      "posted": "2026-12-21T01:09:21+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Technical Support"
+      ],
+      "excerpt": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in a",
+      "first_seen": "2026-12-21T05:35:05.611066+00:00"
+    },
     {
       "company": "Wego Pte Ltd",
       "excerpt": "We’re on a mission to help people discover the real value of travel — to inspire, to give more reasons, to make it easy — for you to go.",
@@ -1801,57 +1858,6 @@
       ],
       "title": "Staff Site Reliability Engineer",
       "url": "https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Dropbox",
-      "excerpt": "Headquarters: Remote - Canada: Select locations Role Description As a Senior Developer Support Engineer within Dropbox’s CXS Support & Enablement Engineering organization, you will help developers and infrastructure teams resolve technical issues with the object storage their app",
-      "first_seen": "2026-12-09T05:42:35.254577+00:00",
-      "id": "98eb5af9a10d13e1",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T18:34:10+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Customer Support",
-        "Full-Time"
-      ],
-      "title": "Senior Developer Support Engineer, Object Storage",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-    },
-    {
-      "company": "Upgrade",
-      "excerpt": "Headquarters: Canada (Remote) Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in consumer credit. With a relentless focus on improving our customers",
-      "first_seen": "2026-12-09T05:42:35.254577+00:00",
-      "id": "2a51adae3d28bc5d",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T18:33:48+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "title": "Senior/Principal Backend Software Engineer (Decisioning)",
-      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-    },
-    {
-      "company": "Reddit",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-09T05:42:35.254577+00:00",
-      "id": "2c8cf9c78259e7f4",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-08T18:33:48+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "All Other Remote",
-        "Full-Time"
-      ],
-      "title": "Senior Android Engineer, Android Platform",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-engineer-android-platform?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
     }
   ]
 }

@@ -283,6 +283,22 @@
     "title": "Senior Payments Engineer — Acquiring & Payment Processing",
     "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
+  "15a0e5a9c633e7a2": {
+    "company": "Binance",
+    "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, dee",
+    "first_seen": "2026-12-21T05:35:05.611066+00:00",
+    "id": "15a0e5a9c633e7a2",
+    "location": "APAC",
+    "posted": "2026-12-21T01:11:03+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Software Engineering"
+    ],
+    "title": "Android Engineer (APAC Remote)",
+    "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote"
+  },
   "189dcac46ac23725": {
     "company": "Canonical",
     "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
@@ -685,6 +701,31 @@
     ],
     "title": "Member of Technical Staff - GPU Infrastructure",
     "url": "https://jobicy.com/jobs/167822-member-of-technical-staff-gpu-infrastructure"
+  },
+  "392f0427b4d50147": {
+    "company": "Clera",
+    "excerpt": "About the Role Join an early-stage fintech team building trading technology designed to make sophisticated trading more accessible.",
+    "first_seen": "2026-12-21T05:35:05.611066+00:00",
+    "id": "392f0427b4d50147",
+    "location": "Remote",
+    "posted": "2026-12-21T03:39:23+00:00",
+    "salary": "$120k/annual-$120k/annual",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "Data Science",
+      "Backend-Engineering",
+      "Backend-Engineer-(Java-Kotlin)",
+      "Backend-Data-Engineer",
+      "Backend-Engineer-Database-Systems",
+      "Backend-Engineer",
+      "Java-Backend-Engineer",
+      "Backend-Development",
+      "Data-Platform-Engineer"
+    ],
+    "title": "Senior Backend Engineer, Real-time Data",
+    "url": "https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api"
   },
   "3a17dc53e50be745": {
     "company": "Lunavia",
@@ -1509,6 +1550,22 @@
     ],
     "title": "Senior Software Engineer, Privacy",
     "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-privacy?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  "6fc7459b79680ad7": {
+    "company": "RevenueCat",
+    "excerpt": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in a",
+    "first_seen": "2026-12-21T05:35:05.611066+00:00",
+    "id": "6fc7459b79680ad7",
+    "location": "APAC, EMEA, LATAM, Canada, USA",
+    "posted": "2026-12-21T01:09:21+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Technical Support"
+    ],
+    "title": "Developer Support Engineer",
+    "url": "https://jobicy.com/jobs/163453-developer-support-engineer-2"
   },
   "6fc774437aff7088": {
     "company": "Reddit",
