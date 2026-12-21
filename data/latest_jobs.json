@@ -1,18 +1,45 @@
 {
-  "updated": "2026-12-21T15:11:12.046280+00:00",
+  "updated": "2026-12-21T22:37:38.167563+00:00",
   "count": 100,
-  "new": 2,
+  "new": 1,
   "jobs": [
     {
-      "id": "f3a598459f8ee4ae",
-      "title": "Product Security Engineer - Junior+",
-      "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-      "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
+      "id": "a8fde2eb94f18219",
+      "title": "AI Operations Engineer",
+      "company": "BukuWarung",
+      "url": "https://himalayas.app/companies/bukuwarung/jobs/ai-operations-engineer?utm_source=api",
       "source": "Himalayas",
+      "location": "Indonesia",
+      "posted": "2026-12-21T19:32:28+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "AIOps-Engineer",
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "MLOps-Engineer",
+        "Machine-Learning-Platform-Engineer",
+        "AI-ML-Operations-Engineer",
+        "AI-ML-Ops-Engineer",
+        "ML-Operations-Engineer",
+        "Machine-Learning-Operations-Engineer",
+        "Operations-AI-Engineer",
+        "AI-Operations-Engineering"
+      ],
+      "excerpt": "About BukuWarung BukuWarung’s vision is to empower 60mn MSMEs in Indonesia to become financially aware and enable them to manage and grow their business using our technology platform from bookkeeping and digital payments to AI-driven merchant operations.",
+      "first_seen": "2026-12-21T22:37:38.167563+00:00"
+    },
+    {
+      "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+      "excerpt": "We are looking for a Product Security Engineer to join our Product Security team.",
+      "first_seen": "2026-12-21T15:11:12.046280+00:00",
+      "id": "f3a598459f8ee4ae",
       "location": "Remote",
       "posted": "2026-12-21T14:47:06+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Product-Security-Engineer",
@@ -20,8 +47,8 @@
         "Security-Engineer",
         "Mobile-Security-Engineer"
       ],
-      "excerpt": "We are looking for a Product Security Engineer to join our Product Security team.",
-      "first_seen": "2026-12-21T15:11:12.046280+00:00"
+      "title": "Product Security Engineer - Junior+",
+      "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api"
     },
     {
       "id": "a63a3aeb46251746",
@@ -882,21 +909,21 @@
       "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
-      "id": "bf55046afba255d7",
-      "title": "Senior Engineering Manager, AI Foundations",
       "company": "Coinbase",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
+      "first_seen": "2026-12-13T21:29:12.248956+00:00",
+      "id": "bf55046afba255d7",
       "location": "Anywhere in the World",
       "posted": "2026-12-13T18:33:50+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Product",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00"
+      "title": "Senior Engineering Manager, AI Foundations",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     },
     {
       "company": "Dropbox",
@@ -1845,23 +1872,6 @@
       ],
       "title": "Enterprise Applications Engineer, Zendesk",
       "url": "https://weworkremotely.com/remote-jobs/gitlab-enterprise-applications-engineer-zendesk?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-    },
-    {
-      "company": "GitLab",
-      "excerpt": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More t",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "1a38a98571beaccf",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T06:01:44+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "title": "Associate Backend Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
     }
   ]
 }
