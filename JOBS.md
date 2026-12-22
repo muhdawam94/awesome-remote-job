@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 22 Dec 2026 13:41 WIB  
-**Baru:** 8 | **Total match:** 100  
+**Terakhir update:** 22 Dec 2026 23:43 WIB  
+**Baru:** 1 | **Total match:** 100  
 **Sumber:** remotive (13), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,34 +15,28 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Frontend Engineer](https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
-| NEW [Full Stack Developer](https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
-| NEW [Software Developer](https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
-| NEW [Senior PHP Developer, AI-assisted (part-time contract)](https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | NetworkTigers, Inc. | Anywhere in the World | - | WeWorkRemotely | 22 Dec 11:09 WIB |
-| NEW [Database Support Engineer (Japanese Speaking)](https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking) | Supabase | APAC | - | Jobicy | 22 Dec 09:38 WIB |
-| NEW [Associate Linux Support Engineer](https://jobicy.com/jobs/151014-associate-linux-support-engineer) | Canonical | Anywhere | - | Jobicy | 22 Dec 09:36 WIB |
-| NEW [Software Engineer - Secure Container Images](https://jobicy.com/jobs/150994-software-engineer-secure-container-images) | Canonical | Anywhere | - | Jobicy | 22 Dec 09:36 WIB |
-| NEW [Sr. Machine Learning Scientist (R14403)](https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344) | Oportun | Asia | - | RemoteOK | 21 Dec 07:20 WIB |
+| NEW [Solutions Architect Lead, Japan](https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Vercel | Asia Only | - | WeWorkRemotely | 22 Dec 14:20 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Frontend Engineer](https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
-| NEW [Full Stack Developer](https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
-| NEW [Software Developer](https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
+| NEW [Solutions Architect Lead, Japan](https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Vercel | Asia Only | - | WeWorkRemotely | 22 Dec 14:20 WIB |
+| [Full Stack Developer](https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
+| [Frontend Engineer](https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
+| [Software Developer](https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
 | [Backend Engineer](https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
-| NEW [Senior PHP Developer, AI-assisted (part-time contract)](https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | NetworkTigers, Inc. | Anywhere in the World | - | WeWorkRemotely | 22 Dec 11:09 WIB |
-| NEW [Database Support Engineer (Japanese Speaking)](https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking) | Supabase | APAC | - | Jobicy | 22 Dec 09:38 WIB |
-| NEW [Associate Linux Support Engineer](https://jobicy.com/jobs/151014-associate-linux-support-engineer) | Canonical | Anywhere | - | Jobicy | 22 Dec 09:36 WIB |
-| NEW [Software Engineer - Secure Container Images](https://jobicy.com/jobs/150994-software-engineer-secure-container-images) | Canonical | Anywhere | - | Jobicy | 22 Dec 09:36 WIB |
+| [Senior PHP Developer, AI-assisted (part-time contract)](https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | NetworkTigers, Inc. | Anywhere in the World | - | WeWorkRemotely | 22 Dec 11:09 WIB |
+| [Database Support Engineer (Japanese Speaking)](https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking) | Supabase | APAC | - | Jobicy | 22 Dec 09:38 WIB |
+| [Associate Linux Support Engineer](https://jobicy.com/jobs/151014-associate-linux-support-engineer) | Canonical | Anywhere | - | Jobicy | 22 Dec 09:36 WIB |
+| [Software Engineer - Secure Container Images](https://jobicy.com/jobs/150994-software-engineer-secure-container-images) | Canonical | Anywhere | - | Jobicy | 22 Dec 09:36 WIB |
 | [AI Operations Engineer](https://himalayas.app/companies/bukuwarung/jobs/ai-operations-engineer?utm_source=api) | BukuWarung | Indonesia | - | Himalayas | 22 Dec 02:32 WIB |
 | [Product Security Engineer - Junior+](https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api) | Banco Plata, S.A., Institución de Banca Múltiple | Remote | - | Himalayas | 21 Dec 21:47 WIB |
 | [Network Security Architect - IN](https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Rackspace | Asia Only | - | WeWorkRemotely | 21 Dec 21:20 WIB |
 | [Senior Backend Engineer, Real-time Data](https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api) | Clera | Remote | $120k/annual-$120k/annual | Himalayas | 21 Dec 10:39 WIB |
 | [Android Engineer (APAC Remote)](https://jobicy.com/jobs/163534-android-engineer-apac-remote) | Binance | APAC | - | Jobicy | 21 Dec 08:11 WIB |
 | [Developer Support Engineer](https://jobicy.com/jobs/163453-developer-support-engineer-2) | RevenueCat | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 21 Dec 08:09 WIB |
-| NEW [Sr. Machine Learning Scientist (R14403)](https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344) | Oportun | Asia | - | RemoteOK | 21 Dec 07:20 WIB |
+| [Sr. Machine Learning Scientist (R14403)](https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344) | Oportun | Asia | - | RemoteOK | 21 Dec 07:20 WIB |
 | [Data Scientist](https://himalayas.app/companies/wego-pte-ltd/jobs/data-scientist?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:41 WIB |
 | [Data & AI Platform Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:35 WIB |
 | [Senior Frontend Engineer](https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api) | Wego Pte Ltd | Indonesia | - | Himalayas | 20 Dec 23:33 WIB |
@@ -127,7 +121,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Data Analytics Engineer](https://weworkremotely.com/remote-jobs/coinbase-data-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:31 WIB |
 | [AI Staff Application Security Engineer \| Ireland \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:31 WIB |
 | [AI Staff Application Security Engineer \| Germany \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:31 WIB |
-| [Security Software Engineer](https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Tailscale | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:31 WIB |
 
 ## Filter Aktif
 

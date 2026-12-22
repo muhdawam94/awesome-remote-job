@@ -1,44 +1,35 @@
 {
-  "updated": "2026-12-22T06:41:55.851931+00:00",
+  "updated": "2026-12-22T16:43:50.205715+00:00",
   "count": 100,
-  "new": 8,
+  "new": 1,
   "jobs": [
     {
-      "id": "306dea28b25494fa",
-      "title": "Frontend Engineer",
-      "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api",
-      "source": "Himalayas",
-      "location": "Remote",
-      "posted": "2026-12-22T05:20:14+00:00",
-      "salary": "$65/hourly-$120/hourly",
+      "id": "51116ae075263f60",
+      "title": "Solutions Architect Lead, Japan",
+      "company": "Vercel",
+      "url": "https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Asia Only",
+      "posted": "2026-12-22T07:20:08+00:00",
+      "salary": "",
       "salary_min_usd": null,
       "tags": [
-        "Developer",
-        "Frontend-Engineer",
-        "Web-Frontend-Engineer",
-        "Front-End-Software-Engineer",
-        "Software-Engineer-Frontend",
-        "Frontend-Web-Software-Engineer",
-        "React-Frontend-Engineer",
-        "Front-End-Developer",
-        "Frontend-Full-Stack-Engineer",
-        "Frontend-Engineer-(Angular)",
-        "React-Developer"
+        "DevOps and Sysadmin",
+        "Full-Time"
       ],
-      "excerpt": "Job Title: Frontend Engineer Job Type: Contract Location: Remote micro1 is engaging skilled Frontend Engineers to support a customer's innovative AI research project.",
-      "first_seen": "2026-12-22T06:41:55.851931+00:00"
+      "excerpt": "Headquarters: Remote - Japan About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're",
+      "first_seen": "2026-12-22T16:43:50.205715+00:00"
     },
     {
-      "id": "06a225d78ad0629e",
-      "title": "Full Stack Developer",
       "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Job Title: Full Stack Developer Job Type: Contractor Location: Remote micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project.",
+      "first_seen": "2026-12-22T06:41:55.851931+00:00",
+      "id": "06a225d78ad0629e",
       "location": "Remote",
       "posted": "2026-12-22T05:20:14+00:00",
       "salary": "$65/hourly-$120/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Full-Stack-Developer",
@@ -52,19 +43,45 @@
         "Full-Stack-Developer-(JavaScript-PHP)",
         "Developer"
       ],
-      "excerpt": "Job Title: Full Stack Developer Job Type: Contractor Location: Remote micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project.",
-      "first_seen": "2026-12-22T06:41:55.851931+00:00"
+      "title": "Full Stack Developer",
+      "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api"
     },
     {
-      "id": "3d54f40beb8732b0",
-      "title": "Software Developer",
       "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Job Title: Frontend Engineer Job Type: Contract Location: Remote micro1 is engaging skilled Frontend Engineers to support a customer's innovative AI research project.",
+      "first_seen": "2026-12-22T06:41:55.851931+00:00",
+      "id": "306dea28b25494fa",
       "location": "Remote",
       "posted": "2026-12-22T05:20:14+00:00",
       "salary": "$65/hourly-$120/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
+      "tags": [
+        "Developer",
+        "Frontend-Engineer",
+        "Web-Frontend-Engineer",
+        "Front-End-Software-Engineer",
+        "Software-Engineer-Frontend",
+        "Frontend-Web-Software-Engineer",
+        "React-Frontend-Engineer",
+        "Front-End-Developer",
+        "Frontend-Full-Stack-Engineer",
+        "Frontend-Engineer-(Angular)",
+        "React-Developer"
+      ],
+      "title": "Frontend Engineer",
+      "url": "https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api"
+    },
+    {
+      "company": "micro1",
+      "excerpt": "Job Title: Software Developer Job Type: Contract Location: Remote micro1 is engaging skilled Software Developers to support a customer's innovative AI research project.",
+      "first_seen": "2026-12-22T06:41:55.851931+00:00",
+      "id": "3d54f40beb8732b0",
+      "location": "Remote",
+      "posted": "2026-12-22T05:20:14+00:00",
+      "salary": "$65/hourly-$120/hourly",
+      "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Software-Developer",
@@ -78,19 +95,19 @@
         ".NET-Software-Developer",
         "Developer"
       ],
-      "excerpt": "Job Title: Software Developer Job Type: Contract Location: Remote micro1 is engaging skilled Software Developers to support a customer's innovative AI research project.",
-      "first_seen": "2026-12-22T06:41:55.851931+00:00"
+      "title": "Software Developer",
+      "url": "https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api"
     },
     {
-      "id": "8a99d5ee4baf84ac",
-      "title": "Backend Engineer",
       "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Job Title: Backend Engineer Job Type: Contract Location: Remote micro1 is engaging skilled Backend Engineers to support a customer's innovative AI research project.",
+      "first_seen": "2026-12-19T12:00:00.667650+00:00",
+      "id": "8a99d5ee4baf84ac",
       "location": "Remote",
       "posted": "2026-12-22T05:20:13+00:00",
       "salary": "$65/hourly-$120/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Backend-Engineer",
@@ -106,8 +123,8 @@
         "Software-Engineer",
         "Platform-Engineer"
       ],
-      "excerpt": "Job Title: Backend Engineer Job Type: Contract Location: Remote micro1 is engaging skilled Backend Engineers to support a customer's innovative AI research project.",
-      "first_seen": "2026-12-19T12:00:00.667650+00:00"
+      "title": "Backend Engineer",
+      "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251?utm_source=api"
     },
     {
       "id": "a551c24b11cf35f3",
@@ -130,52 +147,52 @@
       "first_seen": "2026-12-22T06:41:55.851931+00:00"
     },
     {
-      "id": "f2111091fbe72fab",
-      "title": "Database Support Engineer (Japanese Speaking)",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
-      "source": "Jobicy",
+      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+      "first_seen": "2026-12-22T06:41:55.851931+00:00",
+      "id": "f2111091fbe72fab",
       "location": "APAC",
       "posted": "2026-12-22T02:38:00+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Technical Support"
       ],
-      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-      "first_seen": "2026-12-22T06:41:55.851931+00:00"
+      "title": "Database Support Engineer (Japanese Speaking)",
+      "url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking"
     },
     {
-      "id": "18644be1a2572e1b",
-      "title": "Associate Linux Support Engineer",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
-      "source": "Jobicy",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
+      "first_seen": "2026-12-22T06:41:55.851931+00:00",
+      "id": "18644be1a2572e1b",
       "location": "Anywhere",
       "posted": "2026-12-22T02:36:47+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Technical Support"
       ],
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
-      "first_seen": "2026-12-22T06:41:55.851931+00:00"
+      "title": "Associate Linux Support Engineer",
+      "url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer"
     },
     {
-      "id": "7ef7d208895539fc",
-      "title": "Software Engineer - Secure Container Images",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
-      "source": "Jobicy",
+      "excerpt": "With more than 10 billion pulls, Canonical's container images are trusted by developers worldwide to build and run software securely and at scale. That trust rests on our commitment to hardened, production-ready images.We are advancing the state of the art with a new generation o",
+      "first_seen": "2026-12-22T06:41:55.851931+00:00",
+      "id": "7ef7d208895539fc",
       "location": "Anywhere",
       "posted": "2026-12-22T02:36:45+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "With more than 10 billion pulls, Canonical's container images are trusted by developers worldwide to build and run software securely and at scale. That trust rests on our commitment to hardened, production-ready images.We are advancing the state of the art with a new generation o",
-      "first_seen": "2026-12-22T06:41:55.851931+00:00"
+      "title": "Software Engineer - Secure Container Images",
+      "url": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images"
     },
     {
       "company": "BukuWarung",
@@ -225,21 +242,21 @@
       "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api"
     },
     {
-      "id": "a63a3aeb46251746",
-      "title": "Network Security Architect - IN",
       "company": "Rackspace",
-      "url": "https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: IND-Work from Home-Remote Job Summary : We are seeking a Network Security Architect to join our team. This role requires a seasoned veteran in the network and security space who can seamlessly navigate traditional hardware, software-defined networking, and advanced",
+      "first_seen": "2026-12-21T15:11:12.046280+00:00",
+      "id": "a63a3aeb46251746",
       "location": "Asia Only",
       "posted": "2026-12-21T14:20:13+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "Customer Support",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: IND-Work from Home-Remote Job Summary : We are seeking a Network Security Architect to join our team. This role requires a seasoned veteran in the network and security space who can seamlessly navigate traditional hardware, software-defined networking, and advanced",
-      "first_seen": "2026-12-21T15:11:12.046280+00:00"
+      "title": "Network Security Architect - IN",
+      "url": "https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
     },
     {
       "company": "Clera",
@@ -1881,23 +1898,6 @@
       ],
       "title": "AI Staff Application Security Engineer | Germany | Remote",
       "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Tailscale",
-      "excerpt": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% o",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "fd45b5d8984761f9",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T18:31:26+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "title": "Security Software Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   ]
 }
