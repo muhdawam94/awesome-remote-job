@@ -1,8 +1,58 @@
 {
-  "updated": "2026-12-22T16:43:50.205715+00:00",
+  "updated": "2026-12-22T23:03:11.611112+00:00",
   "count": 100,
   "new": 1,
   "jobs": [
+    {
+      "id": "c1707c56c89f3f29",
+      "title": "Senior Mechanical Design Engineer - Consumer Hardware",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-22T20:30:04+00:00",
+      "salary": "$90/hourly-$155/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Hardware Engineer",
+        "Mechanical-Design-Engineer",
+        "Mechanical-Engineer",
+        "Mechanical-Product-Engineer",
+        "Design-Engineer"
+      ],
+      "excerpt": "Role Title: Senior Mechanical Design Engineer - Consumer Hardware Role Type: Contractor Location: Fully remote Opportunity Snapshot Pay: $90 -$155/hour Duration: Initial phase of 20 part packages; production phase to follow Location: Fully remote, no geographic restrictions You'l",
+      "first_seen": "2026-12-22T23:03:11.611112+00:00"
+    },
+    {
+      "id": "83127a9f8822d544",
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-22T18:58:07+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "AWS",
+        "Azure",
+        "CRM",
+        "Java",
+        "Node.js",
+        "Python",
+        "React",
+        "Engineer",
+        "Developer",
+        "Full Stack Dev",
+        "Full Time",
+        "English",
+        "GCP"
+      ],
+      "excerpt": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hi",
+      "first_seen": "2026-12-22T23:03:11.611112+00:00"
+    },
     {
       "id": "51116ae075263f60",
       "title": "Solutions Architect Lead, Japan",
@@ -522,36 +572,6 @@
       "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api"
     },
     {
-      "id": "fcd9544d2e8782bd",
-      "title": "Senior React Full-stack Developer",
-      "company": "Lemon.io",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "source": "Remotive",
-      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-      "posted": "2026-12-18T17:17:18+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        ".Net",
-        "android",
-        "AWS",
-        "C++",
-        "fullstack",
-        "golang",
-        "ios",
-        "java",
-        "magento",
-        "node.js",
-        "php",
-        "python",
-        "react",
-        "react js",
-        "ruby/rails"
-      ],
-      "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on you",
-      "first_seen": "2026-12-20T12:09:40.269090+00:00"
-    },
-    {
       "company": "Invisible Technologies",
       "excerpt": "Are you a current or former law enforcement professional interested in helping shape the future of AI?",
       "first_seen": "2026-12-18T17:42:41.518498+00:00",
@@ -695,15 +715,15 @@
       "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones"
     },
     {
-      "id": "b184a886a0330a64",
-      "title": "Senior Software Engineer AI Enablement",
       "company": "NinjaOne",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
-      "source": "RemoteOK",
+      "excerpt": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and",
+      "first_seen": "2026-12-19T05:07:17.291474+00:00",
+      "id": "b184a886a0330a64",
       "location": "Remote",
       "posted": "2026-12-18T00:00:40+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "RemoteOK",
       "tags": [
         "dev",
         "design",
@@ -714,8 +734,8 @@
         "engineer",
         "digital nomad"
       ],
-      "excerpt": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and",
-      "first_seen": "2026-12-19T05:07:17.291474+00:00"
+      "title": "Senior Software Engineer AI Enablement",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116"
     },
     {
       "company": "Volga Partners",
@@ -1881,23 +1901,6 @@
       ],
       "title": "AI Staff Application Security Engineer | Ireland | Remote",
       "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Grafana Labs",
-      "excerpt": "Headquarters: Germany (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open stan",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "cd22ab8febcff89d",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T18:31:36+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "AI Staff Application Security Engineer | Germany | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }

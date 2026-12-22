@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 22 Dec 2026 23:43 WIB  
+**Terakhir update:** 23 Dec 2026 06:03 WIB  
 **Baru:** 1 | **Total match:** 100  
-**Sumber:** remotive (13), remoteok (99), jobicy (100), himalayas (200), weworkremotely (100)
+**Sumber:** remotive (13), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -15,13 +15,15 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Solutions Architect Lead, Japan](https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Vercel | Asia Only | - | WeWorkRemotely | 22 Dec 14:20 WIB |
+| NEW [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 23 Dec 03:30 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Solutions Architect Lead, Japan](https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Vercel | Asia Only | - | WeWorkRemotely | 22 Dec 14:20 WIB |
+| NEW [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 23 Dec 03:30 WIB |
+| [Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Lemon.io | Anywhere in the World | - | WeWorkRemotely | 23 Dec 01:58 WIB |
+| [Solutions Architect Lead, Japan](https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Vercel | Asia Only | - | WeWorkRemotely | 22 Dec 14:20 WIB |
 | [Full Stack Developer](https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
 | [Frontend Engineer](https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
 | [Software Developer](https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
@@ -47,7 +49,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Azure Cloud Engineer I](https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280) | Rackspace | Asia | - | RemoteOK | 19 Dec 18:20 WIB |
 | [Senior Solutions Architect, APJ](https://jobicy.com/jobs/163151-senior-solutions-architect-apj) | Temporal Technologies | APAC | - | Jobicy | 19 Dec 09:49 WIB |
 | [Entry-Level Remote Job - Generative AI Content Reviewer](https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api) | Rise Data Labs | Remote | - | Himalayas | 19 Dec 02:31 WIB |
-| [Senior React Full-stack Developer](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138) | Lemon.io | USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) | - | Remotive | 19 Dec 00:17 WIB |
 | [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
 | [Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$20/hourly | Himalayas | 18 Dec 23:57 WIB |
 | [Engineering Manager, AI Platforms](https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api) | micro1 | Remote | $300k/annual-$450k/annual | Himalayas | 18 Dec 23:34 WIB |
@@ -120,7 +121,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Software Engineer - Product](https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:32 WIB |
 | [Data Analytics Engineer](https://weworkremotely.com/remote-jobs/coinbase-data-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:31 WIB |
 | [AI Staff Application Security Engineer \| Ireland \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:31 WIB |
-| [AI Staff Application Security Engineer \| Germany \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:31 WIB |
 
 ## Filter Aktif
 
