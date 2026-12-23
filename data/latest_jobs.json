@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:57:52.922603+00:00",
+  "updated": "2026-12-23T13:44:22.993571+00:00",
   "count": 100,
   "new": 0,
   "jobs": [
@@ -54,21 +54,21 @@
       "first_seen": "2026-12-22T23:03:11.611112+00:00"
     },
     {
-      "id": "51116ae075263f60",
-      "title": "Solutions Architect Lead, Japan",
       "company": "Vercel",
-      "url": "https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: Remote - Japan About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're",
+      "first_seen": "2026-12-22T16:43:50.205715+00:00",
+      "id": "51116ae075263f60",
       "location": "Asia Only",
       "posted": "2026-12-22T07:20:08+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
       ],
-      "excerpt": "Headquarters: Remote - Japan About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're",
-      "first_seen": "2026-12-22T16:43:50.205715+00:00"
+      "title": "Solutions Architect Lead, Japan",
+      "url": "https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     },
     {
       "company": "micro1",

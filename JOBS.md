@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 23 Dec 2026 12:57 WIB  
+**Terakhir update:** 23 Dec 2026 20:44 WIB  
 **Baru:** 0 | **Total match:** 100  
-**Sumber:** remotive (13), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
+**Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
