@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:39:38.524830+00:00",
+  "updated": "2026-12-24T01:27:17.259647+00:00",
   "count": 100,
   "new": 2,
   "jobs": [
@@ -20,15 +20,15 @@
       "first_seen": "2026-12-23T20:39:38.524830+00:00"
     },
     {
-      "id": "e93569d707a35820",
-      "title": "Native Indonesian Speakers for AI Training",
       "company": "Lifted (an Upwork Company)",
-      "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "The client is not just looking for professional actors.",
+      "first_seen": "2026-12-23T20:39:38.524830+00:00",
+      "id": "e93569d707a35820",
       "location": "Indonesia",
       "posted": "2026-12-23T15:42:22+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Data-Annotator",
@@ -36,8 +36,40 @@
         "Data-Annotator",
         "Audio-Recording-Specialist"
       ],
-      "excerpt": "The client is not just looking for professional actors.",
-      "first_seen": "2026-12-23T20:39:38.524830+00:00"
+      "title": "Native Indonesian Speakers for AI Training",
+      "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api"
+    },
+    {
+      "id": "06da97f3902b2a17",
+      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+      "company": "Broadcom",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+      "source": "RemoteOK",
+      "location": "Asia",
+      "posted": "2026-12-22T23:20:21+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "devops"
+      ],
+      "excerpt": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retenti",
+      "first_seen": "2026-12-24T01:27:17.259647+00:00"
+    },
+    {
+      "id": "b07f382361ce2f1c",
+      "title": "GCP Cloud Administrator",
+      "company": "Rackspace",
+      "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
+      "source": "RemoteOK",
+      "location": "Asia",
+      "posted": "2026-12-22T20:40:21+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "devops"
+      ],
+      "excerpt": "Job Description â GCP Cloud Administrator Role Overview: Responsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization. Key Responsibilities: Manage and maint",
+      "first_seen": "2026-12-24T01:27:17.259647+00:00"
     },
     {
       "company": "micro1",
@@ -1869,40 +1901,6 @@
       ],
       "title": "Senior Software Engineer, Privacy",
       "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-privacy?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "company": "Upstart",
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "5dce6ee29b52d927",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T18:32:45+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "All Other Remote",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer, Marketplace Optimization",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-marketplace-optimization?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "company": "Mercury",
-      "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the t",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "883c62cd3ccf36aa",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T18:32:26+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "title": "Software Engineer - Product",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   ]
 }

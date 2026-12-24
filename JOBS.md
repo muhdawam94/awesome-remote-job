@@ -3,7 +3,7 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 24 Dec 2026 03:39 WIB  
+**Terakhir update:** 24 Dec 2026 08:27 WIB  
 **Baru:** 2 | **Total match:** 100  
 **Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
@@ -15,15 +15,17 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [206840 - Data Architect-Snr](https://jobicy.com/jobs/170902-206840-data-architect-snr) | Orion Innovation | Anywhere | - | Jobicy | 24 Dec 00:31 WIB |
-| NEW [Native Indonesian Speakers for AI Training](https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api) | Lifted (an Upwork Company) | Indonesia | - | Himalayas | 23 Dec 22:42 WIB |
+| NEW [Solutions Engineer Management (India, Bangalore, Remote)](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Broadcom | Asia | - | RemoteOK | 23 Dec 06:20 WIB |
+| NEW [GCP Cloud Administrator](https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429) | Rackspace | Asia | - | RemoteOK | 23 Dec 03:40 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [206840 - Data Architect-Snr](https://jobicy.com/jobs/170902-206840-data-architect-snr) | Orion Innovation | Anywhere | - | Jobicy | 24 Dec 00:31 WIB |
-| NEW [Native Indonesian Speakers for AI Training](https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api) | Lifted (an Upwork Company) | Indonesia | - | Himalayas | 23 Dec 22:42 WIB |
+| [206840 - Data Architect-Snr](https://jobicy.com/jobs/170902-206840-data-architect-snr) | Orion Innovation | Anywhere | - | Jobicy | 24 Dec 00:31 WIB |
+| [Native Indonesian Speakers for AI Training](https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api) | Lifted (an Upwork Company) | Indonesia | - | Himalayas | 23 Dec 22:42 WIB |
+| NEW [Solutions Engineer Management (India, Bangalore, Remote)](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Broadcom | Asia | - | RemoteOK | 23 Dec 06:20 WIB |
+| NEW [GCP Cloud Administrator](https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429) | Rackspace | Asia | - | RemoteOK | 23 Dec 03:40 WIB |
 | [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 23 Dec 03:30 WIB |
 | [Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Lemon.io | Anywhere in the World | - | WeWorkRemotely | 23 Dec 01:58 WIB |
 | [Solutions Architect Lead, Japan](https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Vercel | Asia Only | - | WeWorkRemotely | 22 Dec 14:20 WIB |
@@ -120,8 +122,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Software Engineer with Accounting Experience (Argentina)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:34 WIB |
 | [Senior Software Engineer with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:34 WIB |
 | [Senior Software Engineer, Privacy](https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-privacy?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:32 WIB |
-| [Senior Software Engineer, Marketplace Optimization](https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-marketplace-optimization?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:32 WIB |
-| [Software Engineer - Product](https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:32 WIB |
 
 ## Filter Aktif
 

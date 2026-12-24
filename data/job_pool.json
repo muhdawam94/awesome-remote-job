@@ -61,6 +61,22 @@
     "title": "Full Stack Developer",
     "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api"
   },
+  "06da97f3902b2a17": {
+    "company": "Broadcom",
+    "excerpt": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retenti",
+    "first_seen": "2026-12-24T01:27:17.259647+00:00",
+    "id": "06da97f3902b2a17",
+    "location": "Asia",
+    "posted": "2026-12-22T23:20:21+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "RemoteOK",
+    "tags": [
+      "devops"
+    ],
+    "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438"
+  },
   "071f6303be55f034": {
     "company": "Upstart",
     "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
@@ -2555,6 +2571,22 @@
     ],
     "title": "Security Data Engineer",
     "url": "https://weworkremotely.com/remote-jobs/anthropic-security-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  "b07f382361ce2f1c": {
+    "company": "Rackspace",
+    "excerpt": "Job Description â GCP Cloud Administrator Role Overview: Responsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization. Key Responsibilities: Manage and maint",
+    "first_seen": "2026-12-24T01:27:17.259647+00:00",
+    "id": "b07f382361ce2f1c",
+    "location": "Asia",
+    "posted": "2026-12-22T20:40:21+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "RemoteOK",
+    "tags": [
+      "devops"
+    ],
+    "title": "GCP Cloud Administrator",
+    "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429"
   },
   "b11e5f91ba1934c5": {
     "company": "Grafana Labs",
