@@ -3,7 +3,7 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 24 Dec 2026 08:27 WIB  
+**Terakhir update:** 24 Dec 2026 17:17 WIB  
 **Baru:** 2 | **Total match:** 100  
 **Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
@@ -15,17 +15,20 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Solutions Engineer Management (India, Bangalore, Remote)](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Broadcom | Asia | - | RemoteOK | 23 Dec 06:20 WIB |
-| NEW [GCP Cloud Administrator](https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429) | Rackspace | Asia | - | RemoteOK | 23 Dec 03:40 WIB |
+| NEW [Implementation Engineer - Identity Threat Detection & Response (Remote, IND)](https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453) | CrowdStrike | Asia | - | RemoteOK | 23 Dec 11:40 WIB |
+| NEW [Senior Staff Software Engineer (R14418)](https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447) | Oportun | Asia | - | RemoteOK | 23 Dec 09:40 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api) | Arkscale Ventures | Remote | - | Himalayas | 24 Dec 15:36 WIB |
 | [206840 - Data Architect-Snr](https://jobicy.com/jobs/170902-206840-data-architect-snr) | Orion Innovation | Anywhere | - | Jobicy | 24 Dec 00:31 WIB |
 | [Native Indonesian Speakers for AI Training](https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api) | Lifted (an Upwork Company) | Indonesia | - | Himalayas | 23 Dec 22:42 WIB |
-| NEW [Solutions Engineer Management (India, Bangalore, Remote)](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Broadcom | Asia | - | RemoteOK | 23 Dec 06:20 WIB |
-| NEW [GCP Cloud Administrator](https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429) | Rackspace | Asia | - | RemoteOK | 23 Dec 03:40 WIB |
+| NEW [Implementation Engineer - Identity Threat Detection & Response (Remote, IND)](https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453) | CrowdStrike | Asia | - | RemoteOK | 23 Dec 11:40 WIB |
+| NEW [Senior Staff Software Engineer (R14418)](https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447) | Oportun | Asia | - | RemoteOK | 23 Dec 09:40 WIB |
+| [Solutions Engineer Management (India, Bangalore, Remote)](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Broadcom | Asia | - | RemoteOK | 23 Dec 06:20 WIB |
+| [GCP Cloud Administrator](https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429) | Rackspace | Asia | - | RemoteOK | 23 Dec 03:40 WIB |
 | [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 23 Dec 03:30 WIB |
 | [Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Lemon.io | Anywhere in the World | - | WeWorkRemotely | 23 Dec 01:58 WIB |
 | [Solutions Architect Lead, Japan](https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Vercel | Asia Only | - | WeWorkRemotely | 22 Dec 14:20 WIB |
@@ -72,7 +75,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Software Engineer](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Collaboration.Ai | Anywhere in the World | - | WeWorkRemotely | 17 Dec 01:35 WIB |
 | [Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 16 Dec 10:34 WIB |
 | [Senior Software Engineer (Backend)](https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api) | vCluster Labs | Remote | EUR 60k/annual-EUR 125k/annual | Himalayas | 16 Dec 10:32 WIB |
-| [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api) | Arkscale Ventures | Remote | - | Himalayas | 15 Dec 15:26 WIB |
 | [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | Remote | $90k-$140k | RemoteOK | 14 Dec 22:17 WIB |
 | [AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
 | [AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
@@ -120,8 +122,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Staff / Senior Data Center Security Engineer](https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:35 WIB |
 | [Staff+ Application Security Engineer](https://weworkremotely.com/remote-jobs/anthropic-staff-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:35 WIB |
 | [Senior Software Engineer with Accounting Experience (Argentina)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:34 WIB |
-| [Senior Software Engineer with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:34 WIB |
-| [Senior Software Engineer, Privacy](https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-privacy?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 10 Dec 01:32 WIB |
 
 ## Filter Aktif
 

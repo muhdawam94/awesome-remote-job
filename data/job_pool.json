@@ -111,29 +111,13 @@
     "title": "Staff Software Engineer, Edge",
     "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
-  "0887433d6450823e": {
-    "company": "Freenome",
-    "excerpt": "About this opportunity: In this role, you will design and build reliable, maintainable, scalable architectures that drive our life-saving mission to transform cancer detection. You will join a cross-functional group of scientists and engineers, navigating complex technical challe",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "0887433d6450823e",
-    "location": "Worldwide",
-    "posted": "2026-12-03T05:40:22+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "RemoteOK",
-    "tags": [
-      "programming"
-    ],
-    "title": "Staff Software Engineer",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495"
-  },
   "098417f39d1b208a": {
     "company": "Arkscale Ventures",
     "excerpt": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
     "first_seen": "2026-12-15T11:59:47.385062+00:00",
     "id": "098417f39d1b208a",
     "location": "Remote",
-    "posted": "2026-12-15T08:26:40+00:00",
+    "posted": "2026-12-24T08:36:51+00:00",
     "salary": "",
     "salary_min_usd": null,
     "source": "Himalayas",
@@ -962,6 +946,22 @@
     ],
     "title": "Senior Analytics Engineer",
     "url": "https://weworkremotely.com/remote-jobs/twilio-senior-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  "413479e0a50fe8ac": {
+    "company": "CrowdStrike",
+    "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-",
+    "first_seen": "2026-12-24T10:17:00.444632+00:00",
+    "id": "413479e0a50fe8ac",
+    "location": "Asia",
+    "posted": "2026-12-23T04:40:22+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "RemoteOK",
+    "tags": [
+      "devops"
+    ],
+    "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+    "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453"
   },
   "41479c37c8906bbd": {
     "company": "Canonical",
@@ -2087,6 +2087,22 @@
     ],
     "title": "Senior Machine Learning Engineer",
     "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+  },
+  "91f295861fe3e4e8": {
+    "company": "Oportun",
+    "excerpt": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
+    "first_seen": "2026-12-24T10:17:00.444632+00:00",
+    "id": "91f295861fe3e4e8",
+    "location": "Asia",
+    "posted": "2026-12-23T02:40:22+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "RemoteOK",
+    "tags": [
+      "programming"
+    ],
+    "title": "Senior Staff Software Engineer (R14418)",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447"
   },
   "926b1441a9bb6c66": {
     "company": "Reddit",

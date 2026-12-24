@@ -1,23 +1,48 @@
 {
-  "updated": "2026-12-24T01:27:17.259647+00:00",
+  "updated": "2026-12-24T10:17:00.444632+00:00",
   "count": 100,
   "new": 2,
   "jobs": [
     {
-      "id": "8d3b8b4dede54379",
-      "title": "206840 - Data Architect-Snr",
+      "id": "098417f39d1b208a",
+      "title": "Launch your own AI product: monthly allowance from day one + profit share",
+      "company": "Arkscale Ventures",
+      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-24T08:36:51+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Product",
+        "Developer",
+        "AI-Product-Developer",
+        "AI-Product-Development",
+        "AI-Product-Builder",
+        "AI-Powered-Product-Development",
+        "AI-Product-Engineer",
+        "AI-Developer",
+        "AI-Product-Manager",
+        "Product-Engineer"
+      ],
+      "excerpt": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
+      "first_seen": "2026-12-15T11:59:47.385062+00:00"
+    },
+    {
       "company": "Orion Innovation",
-      "url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
-      "source": "Jobicy",
+      "excerpt": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, an",
+      "first_seen": "2026-12-23T20:39:38.524830+00:00",
+      "id": "8d3b8b4dede54379",
       "location": "Anywhere",
       "posted": "2026-12-23T17:31:14+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Data Science & Analytics"
       ],
-      "excerpt": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, an",
-      "first_seen": "2026-12-23T20:39:38.524830+00:00"
+      "title": "206840 - Data Architect-Snr",
+      "url": "https://jobicy.com/jobs/170902-206840-data-architect-snr"
     },
     {
       "company": "Lifted (an Upwork Company)",
@@ -38,6 +63,38 @@
       ],
       "title": "Native Indonesian Speakers for AI Training",
       "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api"
+    },
+    {
+      "id": "413479e0a50fe8ac",
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+      "company": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+      "source": "RemoteOK",
+      "location": "Asia",
+      "posted": "2026-12-23T04:40:22+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "devops"
+      ],
+      "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-",
+      "first_seen": "2026-12-24T10:17:00.444632+00:00"
+    },
+    {
+      "id": "91f295861fe3e4e8",
+      "title": "Senior Staff Software Engineer (R14418)",
+      "company": "Oportun",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+      "source": "RemoteOK",
+      "location": "Asia",
+      "posted": "2026-12-23T02:40:22+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "programming"
+      ],
+      "excerpt": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
+      "first_seen": "2026-12-24T10:17:00.444632+00:00"
     },
     {
       "id": "06da97f3902b2a17",
@@ -587,20 +644,20 @@
       "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api"
     },
     {
-      "id": "19b9fa06926dc515",
-      "title": "Azure Cloud Engineer I",
       "company": "Rackspace",
-      "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
-      "source": "RemoteOK",
+      "excerpt": "Job Summary: We are seeking a resource with 2-3 yearsâ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure . The candidate will support day-to-day infrastructure management, incident resolution, patching, backups, and mo",
+      "first_seen": "2026-12-20T12:09:40.269090+00:00",
+      "id": "19b9fa06926dc515",
       "location": "Asia",
       "posted": "2026-12-19T11:20:07+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "RemoteOK",
       "tags": [
         "devops"
       ],
-      "excerpt": "Job Summary: We are seeking a resource with 2-3 yearsâ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure . The candidate will support day-to-day infrastructure management, incident resolution, patching, backups, and mo",
-      "first_seen": "2026-12-20T12:09:40.269090+00:00"
+      "title": "Azure Cloud Engineer I",
+      "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280"
     },
     {
       "company": "Temporal Technologies",
@@ -1000,31 +1057,6 @@
       ],
       "title": "Senior Software Engineer (Backend)",
       "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api"
-    },
-    {
-      "company": "Arkscale Ventures",
-      "excerpt": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
-      "first_seen": "2026-12-15T11:59:47.385062+00:00",
-      "id": "098417f39d1b208a",
-      "location": "Remote",
-      "posted": "2026-12-15T08:26:40+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Product",
-        "Developer",
-        "AI-Product-Developer",
-        "AI-Product-Development",
-        "AI-Product-Builder",
-        "AI-Powered-Product-Development",
-        "AI-Product-Engineer",
-        "AI-Developer",
-        "AI-Product-Manager",
-        "Product-Engineer"
-      ],
-      "title": "Launch your own AI product: monthly allowance from day one + profit share",
-      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api"
     },
     {
       "company": "Kagi",
@@ -1867,40 +1899,6 @@
       ],
       "title": "Senior Software Engineer with Accounting Experience (Argentina)",
       "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "company": "Sezzle",
-      "excerpt": "Headquarters: Türkiye, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) Hiring Manager: Matthew Sedlacek About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, bl",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "b28175b03cf0dd69",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T18:34:22+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "All Other Remote",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer with Accounting Experience",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-    },
-    {
-      "company": "Upstart",
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "6f0e66a32d7c2085",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T18:32:59+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "All Other Remote",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer, Privacy",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-privacy?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
     }
   ]
 }
