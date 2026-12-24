@@ -1,18 +1,38 @@
 {
-  "updated": "2026-12-24T10:17:00.444632+00:00",
+  "updated": "2026-12-24T18:43:00.178560+00:00",
   "count": 100,
-  "new": 2,
+  "new": 3,
   "jobs": [
     {
-      "id": "098417f39d1b208a",
-      "title": "Launch your own AI product: monthly allowance from day one + profit share",
-      "company": "Arkscale Ventures",
-      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
+      "id": "50380900a7706d8d",
+      "title": "Software Engineer (Mobile)",
+      "company": "Revercorp Nigeria Ltd",
+      "url": "https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile?utm_source=api",
       "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-24T16:04:42+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Mobile-Software-Engineer",
+        "Android-Developer",
+        "Software-Engineer",
+        "Mobile-Application-Developer"
+      ],
+      "excerpt": "This is a remote position. Cross-Platform • Build and maintain applications using React Native or equivalent frameworks.",
+      "first_seen": "2026-12-24T18:43:00.178560+00:00"
+    },
+    {
+      "company": "Arkscale Ventures",
+      "excerpt": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
+      "first_seen": "2026-12-15T11:59:47.385062+00:00",
+      "id": "098417f39d1b208a",
       "location": "Remote",
       "posted": "2026-12-24T08:36:51+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Product",
         "Developer",
@@ -25,8 +45,8 @@
         "AI-Product-Manager",
         "Product-Engineer"
       ],
-      "excerpt": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
-      "first_seen": "2026-12-15T11:59:47.385062+00:00"
+      "title": "Launch your own AI product: monthly allowance from day one + profit share",
+      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api"
     },
     {
       "company": "Orion Innovation",
@@ -43,6 +63,36 @@
       ],
       "title": "206840 - Data Architect-Snr",
       "url": "https://jobicy.com/jobs/170902-206840-data-architect-snr"
+    },
+    {
+      "id": "bbe06a6c4904b6f0",
+      "title": "IT & Security Lead",
+      "company": "OpsMill",
+      "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
+      "source": "RemoteOK",
+      "location": "Remote",
+      "posted": "2026-12-23T16:00:22+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "infosec",
+        "design",
+        "saas",
+        "education",
+        "technical",
+        "customer support",
+        "dev",
+        "exec",
+        "finance",
+        "cloud",
+        "admin",
+        "ops",
+        "engineer",
+        "part time",
+        "digital nomad"
+      ],
+      "excerpt": "About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the part",
+      "first_seen": "2026-12-24T18:43:00.178560+00:00"
     },
     {
       "company": "Lifted (an Upwork Company)",
@@ -63,6 +113,22 @@
       ],
       "title": "Native Indonesian Speakers for AI Training",
       "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api"
+    },
+    {
+      "id": "ed497783dbb6996d",
+      "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
+      "company": "Syneos Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
+      "source": "RemoteOK",
+      "location": "Asia",
+      "posted": "2026-12-23T14:40:21+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "customer support"
+      ],
+      "excerpt": "Pr Statistical Programmer(SDTM, ADAM, TLF) Syneos HealthÂ® is a leading fully integrated biopharmaceutical solutions organization built to accelerate customer success. We translate unique clinical, medical affairs and commercial insights into outcomes to address modern market rea",
+      "first_seen": "2026-12-24T18:43:00.178560+00:00"
     },
     {
       "id": "413479e0a50fe8ac",
@@ -1848,57 +1914,6 @@
       "tags": [],
       "title": "Member of Technical Staff, Vulnerability Researcher",
       "url": "https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-vulnerability-researcher?utm_source=api"
-    },
-    {
-      "company": "Anthropic",
-      "excerpt": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gro",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "d28cebaaa9af5328",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T18:35:04+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Staff / Senior Data Center Security Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Anthropic",
-      "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "d520448469725aa5",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T18:35:03+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Staff+ Application Security Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Sezzle",
-      "excerpt": "Headquarters: Argentina, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) Hiring Manager: Matthew Sedlacek About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments,",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "d6e1b1d87ced3b3b",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-09T18:34:28+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "All Other Remote",
-        "Full-Time"
-      ],
-      "title": "Senior Software Engineer with Accounting Experience (Argentina)",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
     }
   ]
 }
