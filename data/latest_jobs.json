@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-25T01:18:50.749274+00:00",
+  "updated": "2026-12-25T10:26:31.093161+00:00",
   "count": 100,
-  "new": 6,
+  "new": 1,
   "jobs": [
     {
-      "id": "3fb660845ca17708",
-      "title": "Software Engineer, Weather and Climate (AI Task Creation)",
       "company": "G2i Inc.",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in weather and climate modelling.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00",
+      "id": "3fb660845ca17708",
       "location": "Remote",
       "posted": "2026-12-25T01:00:39+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Data Science",
@@ -24,19 +24,19 @@
         "AI-Engineer",
         "Generative-AI-Engineer"
       ],
-      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in weather and climate modelling.",
-      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+      "title": "Software Engineer, Weather and Climate (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api"
     },
     {
-      "id": "e4f5c405cef6a470",
-      "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
       "company": "G2i Inc.",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in graphics, media and signal processing.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00",
+      "id": "e4f5c405cef6a470",
       "location": "Remote",
       "posted": "2026-12-25T00:45:41+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Data Science",
@@ -48,19 +48,19 @@
         "Computer-Vision-Developer",
         "AI-Engineer"
       ],
-      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in graphics, media and signal processing.",
-      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+      "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api"
     },
     {
-      "id": "de6568e79ad90909",
-      "title": "Software Engineer, Chemistry and Materials Science (AI Task Creation)",
       "company": "G2i Inc.",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in chemistry and materials science.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00",
+      "id": "de6568e79ad90909",
       "location": "Remote",
       "posted": "2026-12-25T00:41:02+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Data Science",
@@ -77,19 +77,19 @@
         "AI-Engineer",
         "Applied-AI-Engineer"
       ],
-      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in chemistry and materials science.",
-      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+      "title": "Software Engineer, Chemistry and Materials Science (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api"
     },
     {
-      "id": "7d85d541c5882f78",
-      "title": "Software Engineer, Embedded Systems (AI Task Creation)",
       "company": "G2i Inc.",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-embedded-systems-ai-task-creation?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in embedded systems.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00",
+      "id": "7d85d541c5882f78",
       "location": "Remote",
       "posted": "2026-12-25T00:23:56+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Hardware Engineer",
         "Developer",
@@ -101,40 +101,40 @@
         "Embedded-Developer",
         "Software-Engineer"
       ],
-      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in embedded systems.",
-      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+      "title": "Software Engineer, Embedded Systems (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-embedded-systems-ai-task-creation?utm_source=api"
     },
     {
-      "id": "48ed960052a23995",
-      "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
-      "source": "Jobicy",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00",
+      "id": "48ed960052a23995",
       "location": "APAC, EMEA",
       "posted": "2026-12-24T19:12:06+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
-      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+      "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+      "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2"
     },
     {
-      "id": "3c0dc17c635c0594",
-      "title": "Support Engineer (APAC)",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/171231-support-engineer-apac-2",
-      "source": "Jobicy",
+      "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00",
+      "id": "3c0dc17c635c0594",
       "location": "APAC",
       "posted": "2026-12-24T17:11:20+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Technical Support"
       ],
-      "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
-      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+      "title": "Support Engineer (APAC)",
+      "url": "https://jobicy.com/jobs/171231-support-engineer-apac-2"
     },
     {
       "company": "Revercorp Nigeria Ltd",
@@ -180,6 +180,22 @@
       ],
       "title": "Launch your own AI product: monthly allowance from day one + profit share",
       "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api"
+    },
+    {
+      "id": "8fa895814ff5c8d5",
+      "title": "AI/ML Engineer",
+      "company": "Solvative",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "source": "RemoteOK",
+      "location": "Asia",
+      "posted": "2026-12-24T08:20:20+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "programming"
+      ],
+      "excerpt": "AI/ML Engineer Company: Solvative Experience: 2â3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2â3 years of experience in developing and implementing production-grade AI/ML solutions. The ideal",
+      "first_seen": "2026-12-25T10:26:31.093161+00:00"
     },
     {
       "company": "Orion Innovation",
@@ -690,20 +706,20 @@
       "url": "https://jobicy.com/jobs/163453-developer-support-engineer-2"
     },
     {
-      "id": "ee3e16bd5fae5f8e",
-      "title": "Sr. Machine Learning Scientist (R14403)",
       "company": "Oportun",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
-      "source": "RemoteOK",
+      "excerpt": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
+      "first_seen": "2026-12-22T06:41:55.851931+00:00",
+      "id": "ee3e16bd5fae5f8e",
       "location": "Asia",
       "posted": "2026-12-21T00:20:07+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "RemoteOK",
       "tags": [
         "programming"
       ],
-      "excerpt": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
-      "first_seen": "2026-12-22T06:41:55.851931+00:00"
+      "title": "Sr. Machine Learning Scientist (R14403)",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344"
     },
     {
       "company": "Wego Pte Ltd",
@@ -1923,23 +1939,6 @@
       ],
       "title": "Senior Privacy Engineer, Compliance Engineering",
       "url": "https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Grafana Labs",
-      "excerpt": "Headquarters: Sweden (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open stand",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00",
-      "id": "f023a01bc402609c",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-10T18:33:40+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "AI Staff Application Security Engineer | Sweden | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }
