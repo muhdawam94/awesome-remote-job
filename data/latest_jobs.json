@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-25T10:26:31.093161+00:00",
+  "updated": "2026-12-25T18:42:17.559530+00:00",
   "count": 100,
   "new": 1,
   "jobs": [
+    {
+      "id": "b3d123190347d0d3",
+      "title": "MLOps Field Engineer",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171516-mlops-field-engineer",
+      "source": "Jobicy",
+      "location": "APAC, EMEA, LATAM, Canada, USA",
+      "posted": "2026-12-25T12:17:35+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+      "first_seen": "2026-12-25T18:42:17.559530+00:00"
+    },
     {
       "company": "G2i Inc.",
       "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in weather and climate modelling.",
@@ -1922,23 +1938,6 @@
       ],
       "title": "Senior Site Reliability Engineer",
       "url": "https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Reddit",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00",
-      "id": "926b1441a9bb6c66",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-10T18:34:07+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Privacy Engineer, Compliance Engineering",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }

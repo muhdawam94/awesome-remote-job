@@ -1128,23 +1128,6 @@
     "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
     "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2"
   },
-  "4b61ef184c847268": {
-    "company": "GitLab",
-    "excerpt": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "4b61ef184c847268",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-04T18:33:26+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-  },
   "4de7de088de1f183": {
     "company": "Stripe",
     "excerpt": "Headquarters: US-NYC; US-SF; US-Chicago; US-Atlanta; US-Seattle; US-Remote Please note - for candidates living within 35 miles of a Stripe office (San Francisco, Seattle, New York, Chicago or Georgia) we operate a hybrid work policy where 50% office attendance per month is expect",
@@ -1474,33 +1457,6 @@
     "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api"
   },
-  "618606cf1e8711de": {
-    "company": "Lemon.io",
-    "excerpt": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers throug",
-    "first_seen": "2026-12-10T09:33:32.705719+00:00",
-    "id": "618606cf1e8711de",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-04T12:49:47+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Full-Stack Programming",
-      "Full-Time",
-      "AngularJS",
-      "React",
-      "Vue.js",
-      "Engineer",
-      "Developer",
-      "Full Stack Dev",
-      "Full Time",
-      "English",
-      "TypeScript",
-      "and Vue.js./Angular"
-    ],
-    "title": "Senior .NET Developer",
-    "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-  },
   "64eb94a3b602a0d6": {
     "company": "Wego Pte Ltd",
     "excerpt": "About WegoPro WegoPro is the business travel platform built for modern companies.",
@@ -1547,23 +1503,6 @@
     ],
     "title": "Tier III Service Desk Engineer",
     "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
-  },
-  "692394e9a12445ef": {
-    "company": "Reddit",
-    "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "692394e9a12445ef",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-04T18:31:55+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Front-End Programming",
-      "Full-Time"
-    ],
-    "title": "Front End Software Engineer, Consumer Engineering",
-    "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
   },
   "6979bd2f56c11040": {
     "company": "Affirm",
@@ -2710,23 +2649,6 @@
     "title": "Senior Software Engineer AI Enablement",
     "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116"
   },
-  "b19cdbecbaa1c692": {
-    "company": "Databricks",
-    "excerpt": "Headquarters: Remote - Brazil; Sao Paulo, Brazil CSQ128R152 About the Team The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to design, build, and producti",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "b19cdbecbaa1c692",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-04T18:31:32+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Front-End Programming",
-      "Full-Time"
-    ],
-    "title": "Forward Deployed Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
-  },
   "b26bb1dca6594fac": {
     "company": "Okta",
     "excerpt": "Headquarters: Maryland Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless d",
@@ -2793,6 +2715,22 @@
     ],
     "title": "Quality Assurance Engineer (Enterprise Solutions)",
     "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679"
+  },
+  "b3d123190347d0d3": {
+    "company": "Canonical",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+    "first_seen": "2026-12-25T18:42:17.559530+00:00",
+    "id": "b3d123190347d0d3",
+    "location": "APAC, EMEA, LATAM, Canada, USA",
+    "posted": "2026-12-25T12:17:35+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "DevOps & Infrastructure"
+    ],
+    "title": "MLOps Field Engineer",
+    "url": "https://jobicy.com/jobs/171516-mlops-field-engineer"
   },
   "b71239be855f378e": {
     "company": "Supabase",
@@ -3083,23 +3021,6 @@
     ],
     "title": "Offensive Security Engineer",
     "url": "https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  "c869fa13d5759afa": {
-    "company": "Stripe",
-    "excerpt": "Headquarters: Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "c869fa13d5759afa",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-04T18:32:18+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "title": "Integration Engineer, Metronome",
-    "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-metronome-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   "cb08fcafed6f447f": {
     "company": "Lunavia",
@@ -3394,23 +3315,6 @@
     "title": "Senior Software Engineer with Accounting Experience (Argentina)",
     "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
   },
-  "dabcc248650a8ca9": {
-    "company": "Wrike",
-    "excerpt": "Headquarters: Cyprus - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "dabcc248650a8ca9",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-04T18:33:07+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "title": "Strategic Client Architect",
-    "url": "https://weworkremotely.com/remote-jobs/wrike-strategic-client-architect-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-  },
   "dba2d9a66d54868f": {
     "company": "Anthropic",
     "excerpt": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gro",
@@ -3655,23 +3559,6 @@
     ],
     "title": "Sr. Machine Learning Scientist (R14403)",
     "url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344"
-  },
-  "ef7c0a1c5121ca12": {
-    "company": "Pinterest",
-    "excerpt": "Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "ef7c0a1c5121ca12",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-04T18:34:01+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "title": "Sr Software Engineer, EPD Ads",
-    "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
   "ef99f9b9d4f356eb": {
     "company": "Twilio",
