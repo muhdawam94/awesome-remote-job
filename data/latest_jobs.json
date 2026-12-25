@@ -1,18 +1,151 @@
 {
-  "updated": "2026-12-24T18:43:00.178560+00:00",
+  "updated": "2026-12-25T01:18:50.749274+00:00",
   "count": 100,
-  "new": 3,
+  "new": 6,
   "jobs": [
     {
-      "id": "50380900a7706d8d",
-      "title": "Software Engineer (Mobile)",
-      "company": "Revercorp Nigeria Ltd",
-      "url": "https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile?utm_source=api",
+      "id": "3fb660845ca17708",
+      "title": "Software Engineer, Weather and Climate (AI Task Creation)",
+      "company": "G2i Inc.",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api",
       "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-25T01:00:39+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Meteorological-Software-Engineering",
+        "Software-AI-Engineer",
+        "AI-ML-Software-Engineer",
+        "Software-Engineer",
+        "Developer",
+        "AI-Engineer",
+        "Generative-AI-Engineer"
+      ],
+      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in weather and climate modelling.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+    },
+    {
+      "id": "e4f5c405cef6a470",
+      "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
+      "company": "G2i Inc.",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-25T00:45:41+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Data Science",
+        "AI-Graphics-Engineer",
+        "AI-and-Creative-Technology-Engineer",
+        "Graphics-AI-Engineer",
+        "Graphics-Software-Engineer",
+        "Software-Engineer",
+        "Computer-Vision-Developer",
+        "AI-Engineer"
+      ],
+      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in graphics, media and signal processing.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+    },
+    {
+      "id": "de6568e79ad90909",
+      "title": "Software Engineer, Chemistry and Materials Science (AI Task Creation)",
+      "company": "G2i Inc.",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-25T00:41:02+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Software-AI-Engineer",
+        "Cheminformatics-Engineer",
+        "Chemistry-AI-Researcher",
+        "AI-ML-Software-Engineer",
+        "Scientific-Software-Engineer",
+        "Computational-Chemistry-Data-Scientist",
+        "Cheminformatics-Scientist",
+        "Software-Engineer",
+        "Developer",
+        "AI-Research-Engineer",
+        "AI-Engineer",
+        "Applied-AI-Engineer"
+      ],
+      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in chemistry and materials science.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+    },
+    {
+      "id": "7d85d541c5882f78",
+      "title": "Software Engineer, Embedded Systems (AI Task Creation)",
+      "company": "G2i Inc.",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-embedded-systems-ai-task-creation?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-25T00:23:56+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Hardware Engineer",
+        "Developer",
+        "Embedded-AI-Engineer",
+        "Embedded-Software-Engineer",
+        "Embedded-Systems-Engineer",
+        "Embedded-Software-Developer",
+        "Embedded-Firmware-Engineer",
+        "Embedded-Developer",
+        "Software-Engineer"
+      ],
+      "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in embedded systems.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+    },
+    {
+      "id": "48ed960052a23995",
+      "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+      "source": "Jobicy",
+      "location": "APAC, EMEA",
+      "posted": "2026-12-24T19:12:06+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+    },
+    {
+      "id": "3c0dc17c635c0594",
+      "title": "Support Engineer (APAC)",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/171231-support-engineer-apac-2",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-24T17:11:20+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Technical Support"
+      ],
+      "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
+      "first_seen": "2026-12-25T01:18:50.749274+00:00"
+    },
+    {
+      "company": "Revercorp Nigeria Ltd",
+      "excerpt": "This is a remote position. Cross-Platform • Build and maintain applications using React Native or equivalent frameworks.",
+      "first_seen": "2026-12-24T18:43:00.178560+00:00",
+      "id": "50380900a7706d8d",
       "location": "Remote",
       "posted": "2026-12-24T16:04:42+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Mobile-Software-Engineer",
@@ -20,8 +153,8 @@
         "Software-Engineer",
         "Mobile-Application-Developer"
       ],
-      "excerpt": "This is a remote position. Cross-Platform • Build and maintain applications using React Native or equivalent frameworks.",
-      "first_seen": "2026-12-24T18:43:00.178560+00:00"
+      "title": "Software Engineer (Mobile)",
+      "url": "https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile?utm_source=api"
     },
     {
       "company": "Arkscale Ventures",
@@ -1807,113 +1940,6 @@
       ],
       "title": "AI Staff Application Security Engineer | Sweden | Remote",
       "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Grafana Labs",
-      "excerpt": "Headquarters: Spain (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standa",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00",
-      "id": "7f6071ae9f1e78f9",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-10T18:33:36+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "AI Staff Application Security Engineer | Spain | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "id": "ae6d251e481e81ee",
-      "title": "Senior Backend Product Software Engineer",
-      "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-10T18:32:28+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "excerpt": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver excep",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00"
-    },
-    {
-      "company": "Pinterest",
-      "excerpt": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a missi",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00",
-      "id": "75fd111326271a51",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-10T18:31:24+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "title": "Staff Software Engineer, App Promotion",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-    },
-    {
-      "company": "Solvative",
-      "excerpt": "Headquarters: Ahmedabad, IN Junior Boomi Developer Location: Remote (India) Development Center: Ahmedabad, Gujarat, India Headquarters: Dallas, USA Employment Type: Full-Time Department: Engineering / Development Experience: 1–2 Years About the Role We are looking for a motivated",
-      "first_seen": "2026-12-10T09:33:32.705719+00:00",
-      "id": "52d8c404e6860ebd",
-      "location": "Asia Only",
-      "posted": "2026-12-10T09:20:19+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "title": "Junior Boomi Developer",
-      "url": "https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-    },
-    {
-      "company": "Keepgo",
-      "excerpt": "Senior PHP Backend Developer (Laravel) Format: Remote (Ukrainian) Structure: Contractor Agreement, full-time (170 hours/month) Keepgo is a global mobile internet provider offering innovative products and solutions built on virtual technologies, primarily eSIM.",
-      "first_seen": "2026-12-10T09:33:32.705719+00:00",
-      "id": "2c485a7afeb46fc6",
-      "location": "Remote",
-      "posted": "2026-12-10T07:17:46+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Developer",
-        "Backend-PHP-Developer",
-        "PHP-Backend-Development",
-        "Backend-Web-Developer",
-        "Backend-API-Developer",
-        "Laravel-Developer",
-        "PHP-Developer",
-        "Backend-Engineer",
-        "Developer",
-        "API-Developer"
-      ],
-      "title": "PHP Backend Developer (Laravel) - UKRAINE ONLY",
-      "url": "https://himalayas.app/companies/keepgo/jobs/php-backend-developer-laravel?utm_source=api"
-    },
-    {
-      "company": "micro1",
-      "excerpt": "Job Title: Member of Technical Staff, Vulnerability Researcher Job Type: Full-time Location: Remote The Role We're building AI systems that push the frontier of what software can do.",
-      "first_seen": "2026-12-09T20:52:36.904473+00:00",
-      "id": "4208d64af473285a",
-      "location": "Remote",
-      "posted": "2026-12-09T18:57:22+00:00",
-      "salary": "$240k/annual-$400k/annual",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [],
-      "title": "Member of Technical Staff, Vulnerability Researcher",
-      "url": "https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-vulnerability-researcher?utm_source=api"
     }
   ]
 }

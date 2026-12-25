@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 25 Dec 2026 01:43 WIB  
-**Baru:** 3 | **Total match:** 100  
+**Terakhir update:** 25 Dec 2026 08:18 WIB  
+**Baru:** 6 | **Total match:** 100  
 **Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,20 +15,29 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Software Engineer (Mobile)](https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile?utm_source=api) | Revercorp Nigeria Ltd | Remote | - | Himalayas | 24 Dec 23:04 WIB |
-| NEW [IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466) | OpsMill | Remote | - | RemoteOK | 23 Dec 23:00 WIB |
-| NEW [Pr Statistical Programmer(SDTM, ADAM, TLF)](https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461) | Syneos Health | Asia | - | RemoteOK | 23 Dec 21:40 WIB |
+| NEW [Software Engineer, Weather and Climate (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 08:00 WIB |
+| NEW [Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 07:45 WIB |
+| NEW [Software Engineer, Chemistry and Materials Science (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 07:41 WIB |
+| NEW [Software Engineer, Embedded Systems (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-embedded-systems-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 07:23 WIB |
+| NEW [C++/Rust Graphics and Windowing System Software Engineer - Mir](https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2) | Canonical | APAC, EMEA | - | Jobicy | 25 Dec 02:12 WIB |
+| NEW [Support Engineer (APAC)](https://jobicy.com/jobs/171231-support-engineer-apac-2) | Supabase | APAC | - | Jobicy | 25 Dec 00:11 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Software Engineer (Mobile)](https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile?utm_source=api) | Revercorp Nigeria Ltd | Remote | - | Himalayas | 24 Dec 23:04 WIB |
+| NEW [Software Engineer, Weather and Climate (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 08:00 WIB |
+| NEW [Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 07:45 WIB |
+| NEW [Software Engineer, Chemistry and Materials Science (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 07:41 WIB |
+| NEW [Software Engineer, Embedded Systems (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-embedded-systems-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 07:23 WIB |
+| NEW [C++/Rust Graphics and Windowing System Software Engineer - Mir](https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2) | Canonical | APAC, EMEA | - | Jobicy | 25 Dec 02:12 WIB |
+| NEW [Support Engineer (APAC)](https://jobicy.com/jobs/171231-support-engineer-apac-2) | Supabase | APAC | - | Jobicy | 25 Dec 00:11 WIB |
+| [Software Engineer (Mobile)](https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile?utm_source=api) | Revercorp Nigeria Ltd | Remote | - | Himalayas | 24 Dec 23:04 WIB |
 | [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api) | Arkscale Ventures | Remote | - | Himalayas | 24 Dec 15:36 WIB |
 | [206840 - Data Architect-Snr](https://jobicy.com/jobs/170902-206840-data-architect-snr) | Orion Innovation | Anywhere | - | Jobicy | 24 Dec 00:31 WIB |
-| NEW [IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466) | OpsMill | Remote | - | RemoteOK | 23 Dec 23:00 WIB |
+| [IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466) | OpsMill | Remote | - | RemoteOK | 23 Dec 23:00 WIB |
 | [Native Indonesian Speakers for AI Training](https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api) | Lifted (an Upwork Company) | Indonesia | - | Himalayas | 23 Dec 22:42 WIB |
-| NEW [Pr Statistical Programmer(SDTM, ADAM, TLF)](https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461) | Syneos Health | Asia | - | RemoteOK | 23 Dec 21:40 WIB |
+| [Pr Statistical Programmer(SDTM, ADAM, TLF)](https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461) | Syneos Health | Asia | - | RemoteOK | 23 Dec 21:40 WIB |
 | [Implementation Engineer - Identity Threat Detection & Response (Remote, IND)](https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453) | CrowdStrike | Asia | - | RemoteOK | 23 Dec 11:40 WIB |
 | [Senior Staff Software Engineer (R14418)](https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447) | Oportun | Asia | - | RemoteOK | 23 Dec 09:40 WIB |
 | [Solutions Engineer Management (India, Bangalore, Remote)](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Broadcom | Asia | - | RemoteOK | 23 Dec 06:20 WIB |
@@ -117,12 +126,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Site Reliability Engineer](https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Fastly | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:34 WIB |
 | [Senior Privacy Engineer, Compliance Engineering](https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:34 WIB |
 | [AI Staff Application Security Engineer \| Sweden \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:33 WIB |
-| [AI Staff Application Security Engineer \| Spain \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:33 WIB |
-| [Senior Backend Product Software Engineer](https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:32 WIB |
-| [Staff Software Engineer, App Promotion](https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:31 WIB |
-| [Junior Boomi Developer](https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Solvative | Asia Only | - | WeWorkRemotely | 10 Dec 16:20 WIB |
-| [PHP Backend Developer (Laravel) - UKRAINE ONLY](https://himalayas.app/companies/keepgo/jobs/php-backend-developer-laravel?utm_source=api) | Keepgo | Remote | - | Himalayas | 10 Dec 14:17 WIB |
-| [Member of Technical Staff, Vulnerability Researcher](https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-vulnerability-researcher?utm_source=api) | micro1 | Remote | $240k/annual-$400k/annual | Himalayas | 10 Dec 01:57 WIB |
 
 ## Filter Aktif
 
