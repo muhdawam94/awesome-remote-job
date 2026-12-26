@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 26 Dec 2026 08:09 WIB  
-**Baru:** 2 | **Total match:** 100  
+**Terakhir update:** 26 Dec 2026 16:54 WIB  
+**Baru:** 0 | **Total match:** 100  
 **Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,17 +13,14 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Data analyst](https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api) | SEARADAR | Remote | - | Himalayas | 26 Dec 07:33 WIB |
-| NEW [Network Engineer](https://jobicy.com/jobs/171579-network-engineer-4) | Nebius | APAC | - | Jobicy | 25 Dec 23:23 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Data analyst](https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api) | SEARADAR | Remote | - | Himalayas | 26 Dec 07:33 WIB |
-| NEW [Network Engineer](https://jobicy.com/jobs/171579-network-engineer-4) | Nebius | APAC | - | Jobicy | 25 Dec 23:23 WIB |
+| [Data analyst](https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api) | SEARADAR | Remote | - | Himalayas | 26 Dec 07:33 WIB |
+| [Network Engineer](https://jobicy.com/jobs/171579-network-engineer-4) | Nebius | APAC | - | Jobicy | 25 Dec 23:23 WIB |
 | [MLOps Field Engineer](https://jobicy.com/jobs/171516-mlops-field-engineer) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 25 Dec 19:17 WIB |
 | [Software Engineer, Weather and Climate (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 08:00 WIB |
 | [Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 07:45 WIB |

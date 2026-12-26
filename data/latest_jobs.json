@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-26T01:09:17.216493+00:00",
+  "updated": "2026-12-26T09:54:11.962457+00:00",
   "count": 100,
-  "new": 2,
+  "new": 0,
   "jobs": [
     {
-      "id": "10b9933651cd8dfd",
-      "title": "Data analyst",
       "company": "SEARADAR",
-      "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Tasks: • Research customer data and develop specific business recommendations • Develop analytical tools for clients, such as dashboards, calculators, etc.",
+      "first_seen": "2026-12-26T01:09:17.216493+00:00",
+      "id": "10b9933651cd8dfd",
       "location": "Remote",
       "posted": "2026-12-26T00:33:32+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "Product",
@@ -21,40 +21,40 @@
         "Product-Analyst",
         "Analytics-Engineer"
       ],
-      "excerpt": "Tasks: • Research customer data and develop specific business recommendations • Develop analytical tools for clients, such as dashboards, calculators, etc.",
-      "first_seen": "2026-12-26T01:09:17.216493+00:00"
+      "title": "Data analyst",
+      "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api"
     },
     {
-      "id": "9a832bb05b789574",
-      "title": "Network Engineer",
       "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171579-network-engineer-4",
-      "source": "Jobicy",
+      "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b",
+      "first_seen": "2026-12-26T01:09:17.216493+00:00",
+      "id": "9a832bb05b789574",
       "location": "APAC",
       "posted": "2026-12-25T16:23:19+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b",
-      "first_seen": "2026-12-26T01:09:17.216493+00:00"
+      "title": "Network Engineer",
+      "url": "https://jobicy.com/jobs/171579-network-engineer-4"
     },
     {
-      "id": "b3d123190347d0d3",
-      "title": "MLOps Field Engineer",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/171516-mlops-field-engineer",
-      "source": "Jobicy",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+      "first_seen": "2026-12-25T18:42:17.559530+00:00",
+      "id": "b3d123190347d0d3",
       "location": "APAC, EMEA, LATAM, Canada, USA",
       "posted": "2026-12-25T12:17:35+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
-      "first_seen": "2026-12-25T18:42:17.559530+00:00"
+      "title": "MLOps Field Engineer",
+      "url": "https://jobicy.com/jobs/171516-mlops-field-engineer"
     },
     {
       "company": "G2i Inc.",
