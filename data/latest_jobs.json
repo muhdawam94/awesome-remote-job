@@ -1,8 +1,45 @@
 {
-  "updated": "2026-12-25T18:42:17.559530+00:00",
+  "updated": "2026-12-26T01:09:17.216493+00:00",
   "count": 100,
-  "new": 1,
+  "new": 2,
   "jobs": [
+    {
+      "id": "10b9933651cd8dfd",
+      "title": "Data analyst",
+      "company": "SEARADAR",
+      "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-26T00:33:32+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "Product",
+        "Data-Analyst",
+        "Business-Intelligence-Analyst",
+        "Product-Analyst",
+        "Analytics-Engineer"
+      ],
+      "excerpt": "Tasks: • Research customer data and develop specific business recommendations • Develop analytical tools for clients, such as dashboards, calculators, etc.",
+      "first_seen": "2026-12-26T01:09:17.216493+00:00"
+    },
+    {
+      "id": "9a832bb05b789574",
+      "title": "Network Engineer",
+      "company": "Nebius",
+      "url": "https://jobicy.com/jobs/171579-network-engineer-4",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-25T16:23:19+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b",
+      "first_seen": "2026-12-26T01:09:17.216493+00:00"
+    },
     {
       "id": "b3d123190347d0d3",
       "title": "MLOps Field Engineer",
@@ -1904,40 +1941,6 @@
       ],
       "title": "Product Security Engineer",
       "url": "https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Level AI",
-      "excerpt": "Headquarters: India, Remote Level AI was founded in 2019 and is a Series C startup headquartered in Mountain View, California. Level AI revolutionizes customer engagement by transforming contact centers into strategic assets. Our AI-native platform leverages advanced technologies",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00",
-      "id": "54280d7351cfdbdd",
-      "location": "Asia Only",
-      "posted": "2026-12-10T19:00:22+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Information Security Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/level-ai-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Fastly",
-      "excerpt": "Headquarters: Australia (Remote) Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ application",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00",
-      "id": "adb56db21ec941f6",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-10T18:34:35+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Site Reliability Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }

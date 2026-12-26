@@ -190,6 +190,27 @@
     "title": "Data Scientist, Equity Research",
     "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676"
   },
+  "10b9933651cd8dfd": {
+    "company": "SEARADAR",
+    "excerpt": "Tasks: • Research customer data and develop specific business recommendations • Develop analytical tools for clients, such as dashboards, calculators, etc.",
+    "first_seen": "2026-12-26T01:09:17.216493+00:00",
+    "id": "10b9933651cd8dfd",
+    "location": "Remote",
+    "posted": "2026-12-26T00:33:32+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "Product",
+      "Data-Analyst",
+      "Business-Intelligence-Analyst",
+      "Product-Analyst",
+      "Analytics-Engineer"
+    ],
+    "title": "Data analyst",
+    "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api"
+  },
   "11787db0bf0bc25a": {
     "company": "Coinbase",
     "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
@@ -2214,6 +2235,22 @@
     ],
     "title": "Senior Developer Support Engineer, Object Storage",
     "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
+  "9a832bb05b789574": {
+    "company": "Nebius",
+    "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b",
+    "first_seen": "2026-12-26T01:09:17.216493+00:00",
+    "id": "9a832bb05b789574",
+    "location": "APAC",
+    "posted": "2026-12-25T16:23:19+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "DevOps & Infrastructure"
+    ],
+    "title": "Network Engineer",
+    "url": "https://jobicy.com/jobs/171579-network-engineer-4"
   },
   "9c089c5119a46c53": {
     "company": "Hivex",

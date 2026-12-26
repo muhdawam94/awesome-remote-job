@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 26 Dec 2026 01:42 WIB  
-**Baru:** 1 | **Total match:** 100  
+**Terakhir update:** 26 Dec 2026 08:09 WIB  
+**Baru:** 2 | **Total match:** 100  
 **Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,13 +15,16 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [MLOps Field Engineer](https://jobicy.com/jobs/171516-mlops-field-engineer) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 25 Dec 19:17 WIB |
+| NEW [Data analyst](https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api) | SEARADAR | Remote | - | Himalayas | 26 Dec 07:33 WIB |
+| NEW [Network Engineer](https://jobicy.com/jobs/171579-network-engineer-4) | Nebius | APAC | - | Jobicy | 25 Dec 23:23 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [MLOps Field Engineer](https://jobicy.com/jobs/171516-mlops-field-engineer) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 25 Dec 19:17 WIB |
+| NEW [Data analyst](https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api) | SEARADAR | Remote | - | Himalayas | 26 Dec 07:33 WIB |
+| NEW [Network Engineer](https://jobicy.com/jobs/171579-network-engineer-4) | Nebius | APAC | - | Jobicy | 25 Dec 23:23 WIB |
+| [MLOps Field Engineer](https://jobicy.com/jobs/171516-mlops-field-engineer) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 25 Dec 19:17 WIB |
 | [Software Engineer, Weather and Climate (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 08:00 WIB |
 | [Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 07:45 WIB |
 | [Software Engineer, Chemistry and Materials Science (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 07:41 WIB |
@@ -119,8 +122,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior DevOps Engineer](https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api) | Juakali | Remote | - | Himalayas | 11 Dec 10:58 WIB |
 | [Media Programmer (Audio, Video, Graphics & 3D)](https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api) | micro1 | Remote | $60/hourly-$120/hourly | Himalayas | 11 Dec 10:20 WIB |
 | [Product Security Engineer](https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Level AI | Asia Only | - | WeWorkRemotely | 11 Dec 02:20 WIB |
-| [Information Security Engineer](https://weworkremotely.com/remote-jobs/level-ai-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Level AI | Asia Only | - | WeWorkRemotely | 11 Dec 02:00 WIB |
-| [Senior Site Reliability Engineer](https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Fastly | Anywhere in the World | - | WeWorkRemotely | 11 Dec 01:34 WIB |
 
 ## Filter Aktif
 
