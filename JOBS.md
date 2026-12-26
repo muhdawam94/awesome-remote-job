@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 26 Dec 2026 16:54 WIB  
-**Baru:** 0 | **Total match:** 100  
-**Sumber:** remotive (12), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
+**Terakhir update:** 27 Dec 2026 00:39 WIB  
+**Baru:** 3 | **Total match:** 100  
+**Sumber:** remotive (11), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -13,12 +13,19 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-Belum ada lowongan baru pada pengecekan ini.
+| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
+| --- | --- | --- | --- | --- | --- |
+| NEW [Cloud Engineering Manager](https://jobicy.com/jobs/171844-cloud-engineering-manager-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
+| NEW [Alliances Field Engineer](https://jobicy.com/jobs/171838-alliances-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
+| NEW [Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)](https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 26 Dec 19:36 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| NEW [Cloud Engineering Manager](https://jobicy.com/jobs/171844-cloud-engineering-manager-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
+| NEW [Alliances Field Engineer](https://jobicy.com/jobs/171838-alliances-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
+| NEW [Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)](https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 26 Dec 19:36 WIB |
 | [Data analyst](https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api) | SEARADAR | Remote | - | Himalayas | 26 Dec 07:33 WIB |
 | [Network Engineer](https://jobicy.com/jobs/171579-network-engineer-4) | Nebius | APAC | - | Jobicy | 25 Dec 23:23 WIB |
 | [MLOps Field Engineer](https://jobicy.com/jobs/171516-mlops-field-engineer) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 25 Dec 19:17 WIB |
@@ -116,9 +123,6 @@ Belum ada lowongan baru pada pengecekan ini.
 | [Senior Software Engineer, Core Service Interfaces](https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
 | [Senior Product Security Engineer](https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
 | [Software Engineer](https://jobicy.com/jobs/168504-software-engineer-19) | Carrot | Anywhere | - | Jobicy | 11 Dec 19:45 WIB |
-| [Senior DevOps Engineer](https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api) | Juakali | Remote | - | Himalayas | 11 Dec 10:58 WIB |
-| [Media Programmer (Audio, Video, Graphics & 3D)](https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api) | micro1 | Remote | $60/hourly-$120/hourly | Himalayas | 11 Dec 10:20 WIB |
-| [Product Security Engineer](https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Level AI | Asia Only | - | WeWorkRemotely | 11 Dec 02:20 WIB |
 
 ## Filter Aktif
 

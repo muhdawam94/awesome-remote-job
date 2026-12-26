@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-26T09:54:11.962457+00:00",
+  "updated": "2026-12-26T17:39:31.304037+00:00",
   "count": 100,
-  "new": 0,
+  "new": 3,
   "jobs": [
+    {
+      "id": "baceeda0417cec0c",
+      "title": "Cloud Engineering Manager",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171844-cloud-engineering-manager-2",
+      "source": "Jobicy",
+      "location": "Anywhere",
+      "posted": "2026-12-26T13:30:44+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+      "first_seen": "2026-12-26T17:39:31.304037+00:00"
+    },
+    {
+      "id": "13f43d08b3e6abf0",
+      "title": "Alliances Field Engineer",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
+      "source": "Jobicy",
+      "location": "Anywhere",
+      "posted": "2026-12-26T13:30:34+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
+      "first_seen": "2026-12-26T17:39:31.304037+00:00"
+    },
+    {
+      "id": "2de7782b1789f9a1",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+      "source": "Jobicy",
+      "location": "APAC, EMEA, LATAM, Canada, USA",
+      "posted": "2026-12-26T12:36:04+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
+      "first_seen": "2026-12-26T17:39:31.304037+00:00"
+    },
     {
       "company": "SEARADAR",
       "excerpt": "Tasks: • Research customer data and develop specific business recommendations • Develop analytical tools for clients, such as dashboards, calculators, etc.",
@@ -1877,70 +1925,6 @@
       ],
       "title": "Software Engineer",
       "url": "https://jobicy.com/jobs/168504-software-engineer-19"
-    },
-    {
-      "company": "Juakali",
-      "excerpt": "This is a remote position. Who are we? We are Juakali, a FinTech start-up providing a platform for the microfinance lending market.",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00",
-      "id": "571ed07fd2b8301d",
-      "location": "Remote",
-      "posted": "2026-12-11T03:58:00+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Developer",
-        "DevOps-Engineer",
-        "Cloud-Engineer",
-        "Site-Reliability-Engineer",
-        "Platform-Engineer",
-        "Software-Engineer"
-      ],
-      "title": "Senior DevOps Engineer",
-      "url": "https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api"
-    },
-    {
-      "company": "micro1",
-      "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Media Programmers to contribute to a project focused on improving advanced AI systems.",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00",
-      "id": "c110175d442f37e1",
-      "location": "Remote",
-      "posted": "2026-12-11T03:20:34+00:00",
-      "salary": "$60/hourly-$120/hourly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Developer",
-        "Multimedia-Developer",
-        "Multimedia-Software-Engineer",
-        "Media-Software-Engineer",
-        "Multimedia-Engineer",
-        "Media-Systems-Engineer",
-        "Audio-Visual-Programming-Jobs",
-        "Multimedia-Solutions-Developer",
-        "Programmer",
-        "Software-Developer",
-        "Application-Developer"
-      ],
-      "title": "Media Programmer (Audio, Video, Graphics & 3D)",
-      "url": "https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api"
-    },
-    {
-      "company": "Level AI",
-      "excerpt": "Headquarters: India, Remote Level AI was founded in 2019 and is a Series C startup headquartered in Mountain View, California. Level AI revolutionizes customer engagement by transforming contact centers into strategic assets. Our AI-native platform leverages advanced technologies",
-      "first_seen": "2026-12-11T05:51:40.033630+00:00",
-      "id": "4dff69a70dcefbf7",
-      "location": "Asia Only",
-      "posted": "2026-12-10T19:20:19+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Product Security Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }
