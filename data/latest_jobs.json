@@ -1,8 +1,104 @@
 {
-  "updated": "2026-12-26T17:39:31.304037+00:00",
+  "updated": "2026-12-26T21:46:59.069578+00:00",
   "count": 100,
-  "new": 3,
+  "new": 4,
   "jobs": [
+    {
+      "id": "2e659c31a2e7526b",
+      "title": "AI Safety Evaluator – Italian",
+      "company": "Deccan AI",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-26T20:40:45+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "AI-Safety-Evaluator",
+        "AI-Safety-Evaluation",
+        "AI-Safety-Assessment",
+        "AI-Safety-Specialist",
+        "AI-Evaluator",
+        "AI-Evaluation"
+      ],
+      "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Italian speakers currently residing in Budapest, Hungary.",
+      "first_seen": "2026-12-26T21:46:59.069578+00:00"
+    },
+    {
+      "id": "3737657e459dc3e3",
+      "title": "AI Safety Evaluator – French",
+      "company": "Deccan AI",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-26T20:40:44+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "AI-Safety-Evaluator",
+        "AI-Safety-Analyst",
+        "AI-Safety-Evaluation",
+        "AI-Safety-Assessment",
+        "AI-Safety-Specialist",
+        "AI-Safety",
+        "AI-Evaluator",
+        "AI-Evaluation"
+      ],
+      "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native French speakers currently residing in Budapest, Hungary.",
+      "first_seen": "2026-12-26T21:46:59.069578+00:00"
+    },
+    {
+      "id": "59f7f1abff53a4de",
+      "title": "AI Safety Evaluator – German (Budapest, Hungary)",
+      "company": "Deccan AI",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-26T20:40:44+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "AI-Safety-Evaluator",
+        "AI-Safety-Specialist",
+        "AI-Safety-Analyst",
+        "AI-Safety-Practitioner",
+        "AI-Evaluation-Specialist",
+        "AI-Evaluator"
+      ],
+      "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native German speakers currently residing in Budapest, Hungary.",
+      "first_seen": "2026-12-26T21:46:59.069578+00:00"
+    },
+    {
+      "id": "32649568c31a97c3",
+      "title": "DevOps Engineer",
+      "company": "Everything",
+      "url": "https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-26T20:40:43+00:00",
+      "salary": "$100k/annual-$100k/annual",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "DevOps-Engineer",
+        "DevOps-Software-Engineer",
+        "Software-Engineer-DevOps",
+        "Cloud-DevOps-Engineer",
+        "DevOps-Solutions-Engineer",
+        "ProdOps-Engineer",
+        "DevOps-Automation-Engineer",
+        "Infrastructure-DevOps-Engineer",
+        "AWS-DevOps-Engineer",
+        "TechOps-Engineer",
+        "Platform-Engineer",
+        "Site-Reliability-Engineer"
+      ],
+      "excerpt": "Everything is a technology startup based in Hong Kong, and we are hiring a DevOps Engineer (Hong Kong, hybrid or remote, full-time, worldwide candidates welcome).",
+      "first_seen": "2026-12-26T21:46:59.069578+00:00"
+    },
     {
       "id": "baceeda0417cec0c",
       "title": "Cloud Engineering Manager",
@@ -1858,73 +1954,6 @@
       ],
       "title": "IT Operations Engineer",
       "url": "https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api"
-    },
-    {
-      "company": "Grafana Labs",
-      "excerpt": "Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and op",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00",
-      "id": "f8b49db402e0c08a",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-11T18:34:43+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "AI Staff Application Security Engineer | UK | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "id": "cc0f1dbd098f5b50",
-      "title": "Senior Software Engineer, Core Service Interfaces",
-      "company": "Okta",
-      "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-11T18:33:31+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "excerpt": "Headquarters: Canada Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless dri",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00"
-    },
-    {
-      "company": "Reddit",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00",
-      "id": "f15a052ccd317aa5",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-11T18:33:22+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Product Security Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Carrot",
-      "excerpt": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health s",
-      "first_seen": "2026-12-11T23:25:41.796207+00:00",
-      "id": "6a98c27b046a2760",
-      "location": "Anywhere",
-      "posted": "2026-12-11T12:45:46+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "Software Engineering"
-      ],
-      "title": "Software Engineer",
-      "url": "https://jobicy.com/jobs/168504-software-engineer-19"
     }
   ]
 }

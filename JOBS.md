@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 27 Dec 2026 00:39 WIB  
-**Baru:** 3 | **Total match:** 100  
+**Terakhir update:** 27 Dec 2026 04:46 WIB  
+**Baru:** 4 | **Total match:** 100  
 **Sumber:** remotive (11), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,17 +15,22 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Cloud Engineering Manager](https://jobicy.com/jobs/171844-cloud-engineering-manager-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
-| NEW [Alliances Field Engineer](https://jobicy.com/jobs/171838-alliances-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
-| NEW [Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)](https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 26 Dec 19:36 WIB |
+| NEW [AI Safety Evaluator – Italian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
+| NEW [AI Safety Evaluator – French](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
+| NEW [AI Safety Evaluator – German (Budapest, Hungary)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
+| NEW [DevOps Engineer](https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api) | Everything | Remote | $100k/annual-$100k/annual | Himalayas | 27 Dec 03:40 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Cloud Engineering Manager](https://jobicy.com/jobs/171844-cloud-engineering-manager-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
-| NEW [Alliances Field Engineer](https://jobicy.com/jobs/171838-alliances-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
-| NEW [Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)](https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 26 Dec 19:36 WIB |
+| NEW [AI Safety Evaluator – Italian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
+| NEW [AI Safety Evaluator – French](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
+| NEW [AI Safety Evaluator – German (Budapest, Hungary)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
+| NEW [DevOps Engineer](https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api) | Everything | Remote | $100k/annual-$100k/annual | Himalayas | 27 Dec 03:40 WIB |
+| [Cloud Engineering Manager](https://jobicy.com/jobs/171844-cloud-engineering-manager-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
+| [Alliances Field Engineer](https://jobicy.com/jobs/171838-alliances-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
+| [Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)](https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 26 Dec 19:36 WIB |
 | [Data analyst](https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api) | SEARADAR | Remote | - | Himalayas | 26 Dec 07:33 WIB |
 | [Network Engineer](https://jobicy.com/jobs/171579-network-engineer-4) | Nebius | APAC | - | Jobicy | 25 Dec 23:23 WIB |
 | [MLOps Field Engineer](https://jobicy.com/jobs/171516-mlops-field-engineer) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 25 Dec 19:17 WIB |
@@ -119,10 +124,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Staff AI Product Manager](https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Lattice | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:31 WIB |
 | [Security Engineer, Infrastructure](https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:30 WIB |
 | [IT Operations Engineer](https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api) | micro1 | Remote | $200k/annual-$225k/annual | Himalayas | 12 Dec 19:20 WIB |
-| [AI Staff Application Security Engineer \| UK \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Grafana Labs | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:34 WIB |
-| [Senior Software Engineer, Core Service Interfaces](https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
-| [Senior Product Security Engineer](https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 12 Dec 01:33 WIB |
-| [Software Engineer](https://jobicy.com/jobs/168504-software-engineer-19) | Carrot | Anywhere | - | Jobicy | 11 Dec 19:45 WIB |
 
 ## Filter Aktif
 

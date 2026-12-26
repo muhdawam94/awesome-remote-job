@@ -312,23 +312,6 @@
     "title": "Software Engineer - Spark (APAC)",
     "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac"
   },
-  "156e149a6c6dedeb": {
-    "company": "Sezzle",
-    "excerpt": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seam",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "156e149a6c6dedeb",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-05T18:31:39+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-  },
   "15a0e5a9c633e7a2": {
     "company": "Binance",
     "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, dee",
@@ -604,6 +587,28 @@
     "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
     "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2"
   },
+  "2e659c31a2e7526b": {
+    "company": "Deccan AI",
+    "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Italian speakers currently residing in Budapest, Hungary.",
+    "first_seen": "2026-12-26T21:46:59.069578+00:00",
+    "id": "2e659c31a2e7526b",
+    "location": "Remote",
+    "posted": "2026-12-26T20:40:45+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "AI-Safety-Evaluator",
+      "AI-Safety-Evaluation",
+      "AI-Safety-Assessment",
+      "AI-Safety-Specialist",
+      "AI-Evaluator",
+      "AI-Evaluation"
+    ],
+    "title": "AI Safety Evaluator – Italian",
+    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api"
+  },
   "2ec7dcf4aa5e0109": {
     "company": "micro1",
     "excerpt": "Job Title: Engineering Manager, AI Platforms Job Type: Full-time Location: Remote The Role Join our team as an Engineering Manager, AI Platforms and play a pivotal role in shaping the future of distributed AI expertise.",
@@ -703,6 +708,34 @@
     "title": "Frontend Engineer",
     "url": "https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api"
   },
+  "32649568c31a97c3": {
+    "company": "Everything",
+    "excerpt": "Everything is a technology startup based in Hong Kong, and we are hiring a DevOps Engineer (Hong Kong, hybrid or remote, full-time, worldwide candidates welcome).",
+    "first_seen": "2026-12-26T21:46:59.069578+00:00",
+    "id": "32649568c31a97c3",
+    "location": "Remote",
+    "posted": "2026-12-26T20:40:43+00:00",
+    "salary": "$100k/annual-$100k/annual",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "DevOps-Engineer",
+      "DevOps-Software-Engineer",
+      "Software-Engineer-DevOps",
+      "Cloud-DevOps-Engineer",
+      "DevOps-Solutions-Engineer",
+      "ProdOps-Engineer",
+      "DevOps-Automation-Engineer",
+      "Infrastructure-DevOps-Engineer",
+      "AWS-DevOps-Engineer",
+      "TechOps-Engineer",
+      "Platform-Engineer",
+      "Site-Reliability-Engineer"
+    ],
+    "title": "DevOps Engineer",
+    "url": "https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api"
+  },
   "3314918093945c3c": {
     "company": "Supabase",
     "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
@@ -789,6 +822,30 @@
     ],
     "title": "Member of Technical Staff - GPU Infrastructure",
     "url": "https://jobicy.com/jobs/167822-member-of-technical-staff-gpu-infrastructure"
+  },
+  "3737657e459dc3e3": {
+    "company": "Deccan AI",
+    "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native French speakers currently residing in Budapest, Hungary.",
+    "first_seen": "2026-12-26T21:46:59.069578+00:00",
+    "id": "3737657e459dc3e3",
+    "location": "Remote",
+    "posted": "2026-12-26T20:40:44+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "AI-Safety-Evaluator",
+      "AI-Safety-Analyst",
+      "AI-Safety-Evaluation",
+      "AI-Safety-Assessment",
+      "AI-Safety-Specialist",
+      "AI-Safety",
+      "AI-Evaluator",
+      "AI-Evaluation"
+    ],
+    "title": "AI Safety Evaluator – French",
+    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api"
   },
   "392f0427b4d50147": {
     "company": "Clera",
@@ -1369,6 +1426,28 @@
     ],
     "title": "Senior DevOps Engineer",
     "url": "https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api"
+  },
+  "59f7f1abff53a4de": {
+    "company": "Deccan AI",
+    "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native German speakers currently residing in Budapest, Hungary.",
+    "first_seen": "2026-12-26T21:46:59.069578+00:00",
+    "id": "59f7f1abff53a4de",
+    "location": "Remote",
+    "posted": "2026-12-26T20:40:44+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "AI-Safety-Evaluator",
+      "AI-Safety-Specialist",
+      "AI-Safety-Analyst",
+      "AI-Safety-Practitioner",
+      "AI-Evaluation-Specialist",
+      "AI-Evaluator"
+    ],
+    "title": "AI Safety Evaluator – German (Budapest, Hungary)",
+    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary?utm_source=api"
   },
   "5a0c51179651a2ce": {
     "company": "Okta",
@@ -1962,23 +2041,6 @@
     ],
     "title": "Research Engineer / Scientist, Pre-training",
     "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-scientist-pre-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  "8514e8c9fcb1a6c1": {
-    "company": "Ping Identity",
-    "excerpt": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "8514e8c9fcb1a6c1",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-05T18:34:51+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "title": "Staff Software Engineer, Machine Learning",
-    "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "8610e59f414e2cf6": {
     "company": "Coinbase",
@@ -3748,23 +3810,6 @@
     ],
     "title": "Product Security Engineer - Junior+",
     "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api"
-  },
-  "f3ab50c2b65a7ca4": {
-    "company": "Keeper Security",
-    "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Demo Platform Engineer to build and scale the platform that powers customer demonstrations, evaluations, and internal enablement. This is a 100% remote position, with the opportunity to work a hybrid schedule",
-    "first_seen": "2026-12-06T18:20:55.384674+00:00",
-    "id": "f3ab50c2b65a7ca4",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-05T18:31:54+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "title": "Senior Demo Platform Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   "f7c7d69de6ef6aec": {
     "company": "micro1",
