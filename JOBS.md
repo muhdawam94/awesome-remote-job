@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 27 Dec 2026 12:40 WIB  
-**Baru:** 2 | **Total match:** 100  
+**Terakhir update:** 27 Dec 2026 20:11 WIB  
+**Baru:** 0 | **Total match:** 100  
 **Sumber:** remotive (11), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,10 +13,7 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Staff Machine Learning Scientist (R14406)](https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531) | Oportun | Worldwide | - | RemoteOK | 26 Dec 07:00 WIB |
-| NEW [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Remote | - | RemoteOK | 26 Dec 07:00 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
@@ -30,8 +27,8 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Alliances Field Engineer](https://jobicy.com/jobs/171838-alliances-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 26 Dec 20:30 WIB |
 | [Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)](https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 26 Dec 19:36 WIB |
 | [Data analyst](https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api) | SEARADAR | Remote | - | Himalayas | 26 Dec 07:33 WIB |
-| NEW [Staff Machine Learning Scientist (R14406)](https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531) | Oportun | Worldwide | - | RemoteOK | 26 Dec 07:00 WIB |
-| NEW [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Remote | - | RemoteOK | 26 Dec 07:00 WIB |
+| [Staff Machine Learning Scientist (R14406)](https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531) | Oportun | Worldwide | - | RemoteOK | 26 Dec 07:00 WIB |
+| [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Remote | - | RemoteOK | 26 Dec 07:00 WIB |
 | [Network Engineer](https://jobicy.com/jobs/171579-network-engineer-4) | Nebius | APAC | - | Jobicy | 25 Dec 23:23 WIB |
 | [MLOps Field Engineer](https://jobicy.com/jobs/171516-mlops-field-engineer) | Canonical | APAC, EMEA, LATAM, Canada, USA | - | Jobicy | 25 Dec 19:17 WIB |
 | [Software Engineer, Weather and Climate (AI Task Creation)](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 25 Dec 08:00 WIB |
