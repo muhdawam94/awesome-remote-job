@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-26T21:46:59.069578+00:00",
+  "updated": "2026-12-27T05:40:54.423633+00:00",
   "count": 100,
-  "new": 4,
+  "new": 2,
   "jobs": [
     {
-      "id": "2e659c31a2e7526b",
-      "title": "AI Safety Evaluator – Italian",
       "company": "Deccan AI",
-      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Italian speakers currently residing in Budapest, Hungary.",
+      "first_seen": "2026-12-26T21:46:59.069578+00:00",
+      "id": "2e659c31a2e7526b",
       "location": "Remote",
       "posted": "2026-12-26T20:40:45+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Safety-Evaluator",
@@ -22,19 +22,19 @@
         "AI-Evaluator",
         "AI-Evaluation"
       ],
-      "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Italian speakers currently residing in Budapest, Hungary.",
-      "first_seen": "2026-12-26T21:46:59.069578+00:00"
+      "title": "AI Safety Evaluator – Italian",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api"
     },
     {
-      "id": "3737657e459dc3e3",
-      "title": "AI Safety Evaluator – French",
       "company": "Deccan AI",
-      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native French speakers currently residing in Budapest, Hungary.",
+      "first_seen": "2026-12-26T21:46:59.069578+00:00",
+      "id": "3737657e459dc3e3",
       "location": "Remote",
       "posted": "2026-12-26T20:40:44+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Safety-Evaluator",
@@ -46,19 +46,19 @@
         "AI-Evaluator",
         "AI-Evaluation"
       ],
-      "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native French speakers currently residing in Budapest, Hungary.",
-      "first_seen": "2026-12-26T21:46:59.069578+00:00"
+      "title": "AI Safety Evaluator – French",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api"
     },
     {
-      "id": "59f7f1abff53a4de",
-      "title": "AI Safety Evaluator – German (Budapest, Hungary)",
       "company": "Deccan AI",
-      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native German speakers currently residing in Budapest, Hungary.",
+      "first_seen": "2026-12-26T21:46:59.069578+00:00",
+      "id": "59f7f1abff53a4de",
       "location": "Remote",
       "posted": "2026-12-26T20:40:44+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Safety-Evaluator",
@@ -68,19 +68,19 @@
         "AI-Evaluation-Specialist",
         "AI-Evaluator"
       ],
-      "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native German speakers currently residing in Budapest, Hungary.",
-      "first_seen": "2026-12-26T21:46:59.069578+00:00"
+      "title": "AI Safety Evaluator – German (Budapest, Hungary)",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary?utm_source=api"
     },
     {
-      "id": "32649568c31a97c3",
-      "title": "DevOps Engineer",
       "company": "Everything",
-      "url": "https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Everything is a technology startup based in Hong Kong, and we are hiring a DevOps Engineer (Hong Kong, hybrid or remote, full-time, worldwide candidates welcome).",
+      "first_seen": "2026-12-26T21:46:59.069578+00:00",
+      "id": "32649568c31a97c3",
       "location": "Remote",
       "posted": "2026-12-26T20:40:43+00:00",
       "salary": "$100k/annual-$100k/annual",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "DevOps-Engineer",
@@ -96,56 +96,56 @@
         "Platform-Engineer",
         "Site-Reliability-Engineer"
       ],
-      "excerpt": "Everything is a technology startup based in Hong Kong, and we are hiring a DevOps Engineer (Hong Kong, hybrid or remote, full-time, worldwide candidates welcome).",
-      "first_seen": "2026-12-26T21:46:59.069578+00:00"
+      "title": "DevOps Engineer",
+      "url": "https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api"
     },
     {
-      "id": "baceeda0417cec0c",
-      "title": "Cloud Engineering Manager",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/171844-cloud-engineering-manager-2",
-      "source": "Jobicy",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+      "first_seen": "2026-12-26T17:39:31.304037+00:00",
+      "id": "baceeda0417cec0c",
       "location": "Anywhere",
       "posted": "2026-12-26T13:30:44+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
-      "first_seen": "2026-12-26T17:39:31.304037+00:00"
+      "title": "Cloud Engineering Manager",
+      "url": "https://jobicy.com/jobs/171844-cloud-engineering-manager-2"
     },
     {
-      "id": "13f43d08b3e6abf0",
-      "title": "Alliances Field Engineer",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
-      "source": "Jobicy",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
+      "first_seen": "2026-12-26T17:39:31.304037+00:00",
+      "id": "13f43d08b3e6abf0",
       "location": "Anywhere",
       "posted": "2026-12-26T13:30:34+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
-      "first_seen": "2026-12-26T17:39:31.304037+00:00"
+      "title": "Alliances Field Engineer",
+      "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2"
     },
     {
-      "id": "2de7782b1789f9a1",
-      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
-      "source": "Jobicy",
+      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
+      "first_seen": "2026-12-26T17:39:31.304037+00:00",
+      "id": "2de7782b1789f9a1",
       "location": "APAC, EMEA, LATAM, Canada, USA",
       "posted": "2026-12-26T12:36:04+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
-      "first_seen": "2026-12-26T17:39:31.304037+00:00"
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2"
     },
     {
       "company": "SEARADAR",
@@ -167,6 +167,52 @@
       ],
       "title": "Data analyst",
       "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api"
+    },
+    {
+      "id": "f6331a32a20f69aa",
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "company": "Oportun",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+      "source": "RemoteOK",
+      "location": "Worldwide",
+      "posted": "2026-12-26T00:00:21+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "product"
+      ],
+      "excerpt": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
+      "first_seen": "2026-12-27T05:40:54.423633+00:00"
+    },
+    {
+      "id": "a558366cd07e3d20",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "source": "RemoteOK",
+      "location": "Remote",
+      "posted": "2026-12-26T00:00:04+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end",
+        "infosec",
+        "docker",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "quality assurance",
+        "finance",
+        "java",
+        "postgres"
+      ],
+      "excerpt": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely arou",
+      "first_seen": "2026-12-27T05:40:54.423633+00:00"
     },
     {
       "company": "Nebius",
@@ -1913,47 +1959,6 @@
       ],
       "title": "Staff AI Product Manager",
       "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-    },
-    {
-      "company": "Coinbase",
-      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00",
-      "id": "d46c810b6df7c5a6",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-12T18:30:53+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Security Engineer, Infrastructure",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "micro1",
-      "excerpt": "IT Operations Engineer: Job Type: Full-time Location: Remote Job Summary: Join our team as a hands-on IT Operations Engineer, where you'll be pivotal in transforming internal technology operations.",
-      "first_seen": "2026-12-12T14:45:26.366300+00:00",
-      "id": "c71a8a7e46cbbb19",
-      "location": "Remote",
-      "posted": "2026-12-12T12:20:19+00:00",
-      "salary": "$200k/annual-$225k/annual",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Developer",
-        "Operations",
-        "IT-Operations-Engineer",
-        "IT-Infrastructure-Operations-Engineer",
-        "IT-Operations-Engineering",
-        "Systems-Operations-Engineer",
-        "Operations-Engineer",
-        "Infrastructure-Engineer",
-        "Systems-Engineer"
-      ],
-      "title": "IT Operations Engineer",
-      "url": "https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api"
     }
   ]
 }
