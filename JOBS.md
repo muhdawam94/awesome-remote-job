@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 28 Dec 2026 02:43 WIB  
-**Baru:** 0 | **Total match:** 100  
+**Terakhir update:** 28 Dec 2026 08:03 WIB  
+**Baru:** 1 | **Total match:** 100  
 **Sumber:** remotive (11), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,12 +13,15 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-Belum ada lowongan baru pada pengecekan ini.
+| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
+| --- | --- | --- | --- | --- | --- |
+| NEW [Welsh Voice Actor - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/welsh-voice-actor-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 28 Dec 04:24 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| NEW [Welsh Voice Actor - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/welsh-voice-actor-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 28 Dec 04:24 WIB |
 | [AI Safety Evaluator – Italian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
 | [AI Safety Evaluator – French](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
 | [AI Safety Evaluator – German (Budapest, Hungary)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
@@ -118,7 +121,6 @@ Belum ada lowongan baru pada pengecekan ini.
 | [Principal Product Manager, Tigris Agent Cloud](https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
 | [Senior Software Engineer, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
 | [Intermediate Backend Engineer](https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
-| [Staff AI Product Manager](https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Lattice | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:31 WIB |
 
 ## Filter Aktif
 

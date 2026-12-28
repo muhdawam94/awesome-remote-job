@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-27T19:43:47.666483+00:00",
+  "updated": "2026-12-28T01:03:22.844135+00:00",
   "count": 100,
-  "new": 0,
+  "new": 1,
   "jobs": [
+    {
+      "id": "8697322f3960685d",
+      "title": "Welsh Voice Actor - Freelance AI Trainer Project",
+      "company": "Invisible Technologies",
+      "url": "https://himalayas.app/companies/inv/jobs/welsh-voice-actor-freelance-ai-trainer-project?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-27T21:24:47+00:00",
+      "salary": "$6/hourly-$65/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "Voice-Acting",
+        "AI-Training",
+        "Linguistics",
+        "Audio-Production",
+        "Freelance",
+        "Freelance-Voice-Actor"
+      ],
+      "excerpt": "Are you an experienced voice actor eager to shape the future of AI?",
+      "first_seen": "2026-12-28T01:03:22.844135+00:00"
+    },
     {
       "company": "Deccan AI",
       "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Italian speakers currently residing in Budapest, Hungary.",
@@ -1942,23 +1964,6 @@
       ],
       "excerpt": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m",
       "first_seen": "2026-12-13T05:57:15.276613+00:00"
-    },
-    {
-      "company": "Lattice",
-      "excerpt": "Headquarters: Remote - U.S. This is Product at Lattice People + AI is the new way to work, and Lattice's Product team builds the platform that connects people performance to business outcomes for thousands of companies. Our mission is to make work meaningful. Right now, a small t",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00",
-      "id": "8f02e3e792525a10",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-12T18:31:33+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
-      "title": "Staff AI Product Manager",
-      "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     }
   ]
 }
