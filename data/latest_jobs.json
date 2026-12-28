@@ -1,18 +1,34 @@
 {
-  "updated": "2026-12-28T01:03:22.844135+00:00",
+  "updated": "2026-12-28T11:24:23.275545+00:00",
   "count": 100,
   "new": 1,
   "jobs": [
     {
-      "id": "8697322f3960685d",
-      "title": "Welsh Voice Actor - Freelance AI Trainer Project",
+      "id": "c40b815c2c4dddc8",
+      "title": "Database Support Engineer (APAC)",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/172420-database-support-engineer-apac-2",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-28T08:15:36+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Technical Support"
+      ],
+      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+      "first_seen": "2026-12-28T11:24:23.275545+00:00"
+    },
+    {
       "company": "Invisible Technologies",
-      "url": "https://himalayas.app/companies/inv/jobs/welsh-voice-actor-freelance-ai-trainer-project?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Are you an experienced voice actor eager to shape the future of AI?",
+      "first_seen": "2026-12-28T01:03:22.844135+00:00",
+      "id": "8697322f3960685d",
       "location": "Remote",
       "posted": "2026-12-27T21:24:47+00:00",
       "salary": "$6/hourly-$65/hourly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "Voice-Acting",
@@ -22,8 +38,8 @@
         "Freelance",
         "Freelance-Voice-Actor"
       ],
-      "excerpt": "Are you an experienced voice actor eager to shape the future of AI?",
-      "first_seen": "2026-12-28T01:03:22.844135+00:00"
+      "title": "Welsh Voice Actor - Freelance AI Trainer Project",
+      "url": "https://himalayas.app/companies/inv/jobs/welsh-voice-actor-freelance-ai-trainer-project?utm_source=api"
     },
     {
       "company": "Deccan AI",
@@ -1947,23 +1963,6 @@
       ],
       "title": "Senior Software Engineer, Ads",
       "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "id": "b7eb278c4d45df89",
-      "title": "Intermediate Backend Engineer",
-      "company": "GitLab",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-12T18:32:08+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Back-End Programming",
-        "Full-Time"
-      ],
-      "excerpt": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00"
     }
   ]
 }
