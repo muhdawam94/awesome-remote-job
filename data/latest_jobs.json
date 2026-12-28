@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-28T11:24:23.275545+00:00",
+  "updated": "2026-12-28T22:24:45.123496+00:00",
   "count": 100,
-  "new": 1,
+  "new": 0,
   "jobs": [
     {
-      "id": "c40b815c2c4dddc8",
-      "title": "Database Support Engineer (APAC)",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/172420-database-support-engineer-apac-2",
-      "source": "Jobicy",
+      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+      "first_seen": "2026-12-28T11:24:23.275545+00:00",
+      "id": "c40b815c2c4dddc8",
       "location": "APAC",
       "posted": "2026-12-28T08:15:36+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Technical Support"
       ],
-      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-      "first_seen": "2026-12-28T11:24:23.275545+00:00"
+      "title": "Database Support Engineer (APAC)",
+      "url": "https://jobicy.com/jobs/172420-database-support-engineer-apac-2"
     },
     {
       "company": "Invisible Technologies",

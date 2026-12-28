@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 28 Dec 2026 18:24 WIB  
-**Baru:** 1 | **Total match:** 100  
+**Terakhir update:** 29 Dec 2026 05:24 WIB  
+**Baru:** 0 | **Total match:** 100  
 **Sumber:** remotive (10), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,15 +13,13 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Database Support Engineer (APAC)](https://jobicy.com/jobs/172420-database-support-engineer-apac-2) | Supabase | APAC | - | Jobicy | 28 Dec 15:15 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Database Support Engineer (APAC)](https://jobicy.com/jobs/172420-database-support-engineer-apac-2) | Supabase | APAC | - | Jobicy | 28 Dec 15:15 WIB |
+| [Database Support Engineer (APAC)](https://jobicy.com/jobs/172420-database-support-engineer-apac-2) | Supabase | APAC | - | Jobicy | 28 Dec 15:15 WIB |
 | [Welsh Voice Actor - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/welsh-voice-actor-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 28 Dec 04:24 WIB |
 | [AI Safety Evaluator – Italian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
 | [AI Safety Evaluator – French](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
