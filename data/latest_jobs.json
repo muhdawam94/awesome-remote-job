@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-29T17:14:13.496637+00:00",
+  "updated": "2026-12-29T23:34:42.826724+00:00",
   "count": 100,
-  "new": 0,
+  "new": 1,
   "jobs": [
+    {
+      "id": "910b9b82ac89d59c",
+      "title": "Senior Software Engineer",
+      "company": "Convera",
+      "url": "https://jobicy.com/jobs/173223-senior-software-engineer",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-29T19:06:33+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "excerpt": "Senior Software Engineer- (Data Engineering, AWS & MLOPs) Core skills: AWS, Snowflake, data ingestion, data transformation, SQL, MLOps and Python Location: Pune, India (Work from home) Role Overview We are seeking a Senior Data Engineer to design, build and operate scalable data",
+      "first_seen": "2026-12-29T23:34:42.826724+00:00"
+    },
     {
       "company": "WOO X",
       "excerpt": "About WOO X WOO X is a global centralised crypto trading platform offering spot and perpetual futures trading. With roots in quantitative trading, we focus on the details that matter to traders: liquidity, execution quality, and reliable tools. Transparency is part of the product",
@@ -1991,23 +2007,6 @@
       ],
       "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
       "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Pinterest",
-      "excerpt": "Headquarters: New York, NY, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspi",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00",
-      "id": "e12f58031d8666dd",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-13T18:31:35+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
-      "title": "Staff Software Engineer, Infrastructure Data Engineering",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
     }
   ]
 }

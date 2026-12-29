@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 30 Dec 2026 00:14 WIB  
-**Baru:** 0 | **Total match:** 100  
+**Terakhir update:** 30 Dec 2026 06:34 WIB  
+**Baru:** 1 | **Total match:** 100  
 **Sumber:** remotive (10), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,12 +13,15 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-Belum ada lowongan baru pada pengecekan ini.
+| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
+| --- | --- | --- | --- | --- | --- |
+| NEW [Senior Software Engineer](https://jobicy.com/jobs/173223-senior-software-engineer) | Convera | APAC | - | Jobicy | 30 Dec 02:06 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| NEW [Senior Software Engineer](https://jobicy.com/jobs/173223-senior-software-engineer) | Convera | APAC | - | Jobicy | 30 Dec 02:06 WIB |
 | [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
 | [Support Engineer (APAC - Weekends)](https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2) | Supabase | APAC | - | Jobicy | 29 Dec 10:17 WIB |
 | [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 3750k/monthly-IDR 3750k/monthly | Himalayas | 29 Dec 05:55 WIB |
@@ -118,7 +121,6 @@ Belum ada lowongan baru pada pengecekan ini.
 | [Software Engineer, Delivery](https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:34 WIB |
 | [Senior Engineering Manager, AI Foundations](https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:33 WIB |
 | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:31 WIB |
-| [Staff Software Engineer, Infrastructure Data Engineering](https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:31 WIB |
 
 ## Filter Aktif
 
