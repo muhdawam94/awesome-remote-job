@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 29 Dec 2026 05:24 WIB  
-**Baru:** 0 | **Total match:** 100  
+**Terakhir update:** 29 Dec 2026 14:01 WIB  
+**Baru:** 12 | **Total match:** 100  
 **Sumber:** remotive (10), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,12 +13,37 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-Belum ada lowongan baru pada pengecekan ini.
+| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
+| --- | --- | --- | --- | --- | --- |
+| NEW [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
+| NEW [Support Engineer (APAC - Weekends)](https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2) | Supabase | APAC | - | Jobicy | 29 Dec 10:17 WIB |
+| NEW [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 3750k/monthly-IDR 3750k/monthly | Himalayas | 29 Dec 05:55 WIB |
+| NEW [Mobile App Developer](https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Portuguese (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Spanish (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Taiwan Mandarin](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Japanese](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Indonesian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [Solution Architect – AI / GenAI (Salesforce / ServiceNow)](https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow) | Neuron7.ai | APAC, USA | - | Jobicy | 29 Dec 05:16 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| NEW [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
+| NEW [Support Engineer (APAC - Weekends)](https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2) | Supabase | APAC | - | Jobicy | 29 Dec 10:17 WIB |
+| NEW [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 3750k/monthly-IDR 3750k/monthly | Himalayas | 29 Dec 05:55 WIB |
+| NEW [Mobile App Developer](https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Portuguese (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Spanish (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Taiwan Mandarin](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Japanese](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [AI Safety Evaluator – Indonesian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| NEW [Solution Architect – AI / GenAI (Salesforce / ServiceNow)](https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow) | Neuron7.ai | APAC, USA | - | Jobicy | 29 Dec 05:16 WIB |
 | [Database Support Engineer (APAC)](https://jobicy.com/jobs/172420-database-support-engineer-apac-2) | Supabase | APAC | - | Jobicy | 28 Dec 15:15 WIB |
 | [Welsh Voice Actor - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/welsh-voice-actor-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 28 Dec 04:24 WIB |
 | [AI Safety Evaluator – Italian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
@@ -107,18 +132,6 @@ Belum ada lowongan baru pada pengecekan ini.
 | [Senior Engineering Manager, AI Foundations](https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:33 WIB |
 | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:31 WIB |
 | [Staff Software Engineer, Infrastructure Data Engineering](https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:31 WIB |
-| [Staff+ Software Engineer, Deployment](https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Anthropic | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:31 WIB |
-| [Intermediate Backend Engineer, Pipeline Authoring](https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:30 WIB |
-| [Intermediate Backend Engineer, Abuse Engineering](https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | GitLab | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:30 WIB |
-| [Software Engineer - Spark (APAC)](https://jobicy.com/jobs/168723-software-engineer-spark-apac) | Supabase | APAC | - | Jobicy | 13 Dec 17:37 WIB |
-| [Health Lab Report Documents - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/health-lab-report-documents-freelance-ai-data-contributor-1586372839?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 13 Dec 11:39 WIB |
-| [Core Systems Engineer](https://himalayas.app/companies/clera/jobs/core-systems-engineer?utm_source=api) | Clera | Remote | $100k/annual-$250k/annual | Himalayas | 13 Dec 10:20 WIB |
-| [Medical Lab Report Holder - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-535443727?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom, United States | - | Himalayas | 13 Dec 10:18 WIB |
-| [Staff Software Engineer, Edge](https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Pinterest | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:33 WIB |
-| [Staff Software Quality Engineer](https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Ping Identity | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:33 WIB |
-| [Staff Software Engineer (TS/SCI)](https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Okta | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:33 WIB |
-| [Principal Product Manager, Tigris Agent Cloud](https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
-| [Senior Software Engineer, Ads](https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Reddit | Anywhere in the World | - | WeWorkRemotely | 13 Dec 01:32 WIB |
 
 ## Filter Aktif
 
