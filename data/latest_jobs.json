@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-29T07:01:45.269341+00:00",
+  "updated": "2026-12-29T17:14:13.496637+00:00",
   "count": 100,
-  "new": 12,
+  "new": 0,
   "jobs": [
     {
-      "id": "c963773332fd7d59",
-      "title": "Senior Data Engineer",
       "company": "WOO X",
-      "url": "https://jobicy.com/jobs/172968-senior-data-engineer",
-      "source": "Jobicy",
+      "excerpt": "About WOO X WOO X is a global centralised crypto trading platform offering spot and perpetual futures trading. With roots in quantitative trading, we focus on the details that matter to traders: liquidity, execution quality, and reliable tools. Transparency is part of the product",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "c963773332fd7d59",
       "location": "APAC",
       "posted": "2026-12-29T03:17:51+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Data Science & Analytics"
       ],
-      "excerpt": "About WOO X WOO X is a global centralised crypto trading platform offering spot and perpetual futures trading. With roots in quantitative trading, we focus on the details that matter to traders: liquidity, execution quality, and reliable tools. Transparency is part of the product",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "Senior Data Engineer",
+      "url": "https://jobicy.com/jobs/172968-senior-data-engineer"
     },
     {
-      "id": "89edc01dd896c77f",
-      "title": "Support Engineer (APAC - Weekends)",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
-      "source": "Jobicy",
+      "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "89edc01dd896c77f",
       "location": "APAC",
       "posted": "2026-12-29T03:17:46+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Technical Support"
       ],
-      "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Sup",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "Support Engineer (APAC - Weekends)",
+      "url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2"
     },
     {
-      "id": "9f5fbdad49871791",
-      "title": "Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)",
       "company": "NOUS AI, Inc.",
-      "url": "https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in Indonesia.",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "9f5fbdad49871791",
       "location": "Indonesia",
       "posted": "2026-12-28T22:55:54+00:00",
       "salary": "IDR 3750k/monthly-IDR 3750k/monthly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Product",
         "AI-Deployment-Lead",
@@ -52,19 +52,68 @@
         "AI-Product-Manager",
         "Product-Lead"
       ],
-      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in Indonesia.",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)",
+      "url": "https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api"
     },
     {
-      "id": "48f6bd3bd9d7bcf8",
-      "title": "Mobile App Developer",
       "company": "Yestonite LTD",
-      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety.",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "014804aeb59ecd2e",
       "location": "Remote",
       "posted": "2026-12-28T22:55:53+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
+      "tags": [
+        "Developer",
+        "Backend-Web-Developer",
+        "Backend-API-Developer",
+        "Backend-Engineer",
+        "Backend-Development",
+        "Backend-Platform-Developer",
+        "Backend-Systems-Developer",
+        "API-Developer",
+        "Software-Developer"
+      ],
+      "title": "Backend Developer",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api"
+    },
+    {
+      "company": "Yestonite LTD",
+      "excerpt": "You build what people see and touch on : the web app for members and the public pages that bring new people in.",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "2555a94f12b48240",
+      "location": "Remote",
+      "posted": "2026-12-28T22:55:53+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "source": "Himalayas",
+      "tags": [
+        "Developer",
+        "Front-End-Developer",
+        "Frontend-React-Developer",
+        "UI-Frontend-Developer",
+        "React-Frontend-Developer",
+        "Frontend-Development",
+        "Frontend-Engineer",
+        "UX-UI-Front-End-Developer",
+        "Frontend-Web-Development",
+        "Web-Developer"
+      ],
+      "title": "Frontend Developer",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api"
+    },
+    {
+      "company": "Yestonite LTD",
+      "excerpt": "You build the YesTonite mobile app with React Native, Expo and TypeScript.",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "48f6bd3bd9d7bcf8",
+      "location": "Remote",
+      "posted": "2026-12-28T22:55:53+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Mobile-Application-Developer",
@@ -80,89 +129,39 @@
         "Android-Developer",
         "React-Native-Developer"
       ],
-      "excerpt": "You build the YesTonite mobile app with React Native, Expo and TypeScript.",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "Mobile App Developer",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api"
     },
     {
-      "id": "2555a94f12b48240",
-      "title": "Frontend Developer",
-      "company": "Yestonite LTD",
-      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api",
-      "source": "Himalayas",
-      "location": "Remote",
-      "posted": "2026-12-28T22:55:53+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Developer",
-        "Front-End-Developer",
-        "Frontend-React-Developer",
-        "UI-Frontend-Developer",
-        "React-Frontend-Developer",
-        "Frontend-Development",
-        "Frontend-Engineer",
-        "UX-UI-Front-End-Developer",
-        "Frontend-Web-Development",
-        "Web-Developer"
-      ],
-      "excerpt": "You build what people see and touch on : the web app for members and the public pages that bring new people in.",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
-    },
-    {
-      "id": "014804aeb59ecd2e",
-      "title": "Backend Developer",
-      "company": "Yestonite LTD",
-      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
-      "source": "Himalayas",
-      "location": "Remote",
-      "posted": "2026-12-28T22:55:53+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Developer",
-        "Backend-Web-Developer",
-        "Backend-API-Developer",
-        "Backend-Engineer",
-        "Backend-Development",
-        "Backend-Platform-Developer",
-        "Backend-Systems-Developer",
-        "API-Developer",
-        "Software-Developer"
-      ],
-      "excerpt": "You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety.",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
-    },
-    {
-      "id": "725899d3bfc7c3da",
-      "title": "AI Safety Evaluator – Portuguese (Mexico)",
       "company": "Deccan AI",
-      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Japanese speakers currently residing in Taguig, Philippines.",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "4675b5eeee894f52",
       "location": "Remote",
       "posted": "2026-12-28T22:55:52+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Safety-Evaluator",
-        "Portuguese-Language-AI-QA-Specialist",
-        "AI-Safety-Analyst",
-        "AI-Safety-Specialist",
-        "AI-Safety"
+        "AI-Safety-Evaluation",
+        "AI-Evaluator",
+        "AI-Evaluation"
       ],
-      "excerpt": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Portuguese speakers currently residing in Mexico to participate in an AI Safety Evaluation project",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "AI Safety Evaluator – Japanese",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese?utm_source=api"
     },
     {
-      "id": "55d086e575e03167",
-      "title": "AI Safety Evaluator – Spanish (Mexico)",
       "company": "Deccan AI",
-      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Mexican Spanish speakers to participate in an AI Safety Evaluation project focused on Memory & Sen",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "55d086e575e03167",
       "location": "Remote",
       "posted": "2026-12-28T22:55:52+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Safety-Evaluator",
@@ -171,19 +170,40 @@
         "AI-Safety-Practitioner",
         "AI-Safety"
       ],
-      "excerpt": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Mexican Spanish speakers to participate in an AI Safety Evaluation project focused on Memory & Sen",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "AI Safety Evaluator – Spanish (Mexico)",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api"
     },
     {
-      "id": "734a2c88bc851e40",
-      "title": "AI Safety Evaluator – Taiwan Mandarin",
       "company": "Deccan AI",
-      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Portuguese speakers currently residing in Mexico to participate in an AI Safety Evaluation project",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "725899d3bfc7c3da",
       "location": "Remote",
       "posted": "2026-12-28T22:55:52+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
+      "tags": [
+        "Data Science",
+        "AI-Safety-Evaluator",
+        "Portuguese-Language-AI-QA-Specialist",
+        "AI-Safety-Analyst",
+        "AI-Safety-Specialist",
+        "AI-Safety"
+      ],
+      "title": "AI Safety Evaluator – Portuguese (Mexico)",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico?utm_source=api"
+    },
+    {
+      "company": "Deccan AI",
+      "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Taiwan Mandarin speakers currently residing in Taguig, Philippines.",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "734a2c88bc851e40",
+      "location": "Remote",
+      "posted": "2026-12-28T22:55:52+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Safety-Evaluator",
@@ -195,39 +215,19 @@
         "AI-Safety",
         "AI-Evaluator"
       ],
-      "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Taiwan Mandarin speakers currently residing in Taguig, Philippines.",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "AI Safety Evaluator – Taiwan Mandarin",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin?utm_source=api"
     },
     {
-      "id": "4675b5eeee894f52",
-      "title": "AI Safety Evaluator – Japanese",
       "company": "Deccan AI",
-      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese?utm_source=api",
-      "source": "Himalayas",
-      "location": "Remote",
-      "posted": "2026-12-28T22:55:52+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Data Science",
-        "AI-Safety-Evaluator",
-        "AI-Safety-Evaluation",
-        "AI-Evaluator",
-        "AI-Evaluation"
-      ],
-      "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Japanese speakers currently residing in Taguig, Philippines.",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
-    },
-    {
+      "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Indonesian speakers currently residing in Taguig, Philippines.",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
       "id": "46f33afe83d96b00",
-      "title": "AI Safety Evaluator – Indonesian",
-      "company": "Deccan AI",
-      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian?utm_source=api",
-      "source": "Himalayas",
       "location": "Remote",
       "posted": "2026-12-28T22:55:51+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "AI-Safety-Evaluator",
@@ -239,24 +239,24 @@
         "AI-Safety",
         "AI-Evaluator"
       ],
-      "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Indonesian speakers currently residing in Taguig, Philippines.",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "AI Safety Evaluator – Indonesian",
+      "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian?utm_source=api"
     },
     {
-      "id": "e2294dc9b7f154ba",
-      "title": "Solution Architect – AI / GenAI (Salesforce / ServiceNow)",
       "company": "Neuron7.ai",
-      "url": "https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow",
-      "source": "Jobicy",
+      "excerpt": "Solution Architect – AI / GenAI (Salesforce / ServiceNow) Location: India / US (Remote/Hybrid)Company: Neuron7.ai Role Overview We are looking for a highly skilled Solution Architect with deep expertise in Salesforce or ServiceNow ecosystems, combined with strong experience in AI",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "e2294dc9b7f154ba",
       "location": "APAC, USA",
       "posted": "2026-12-28T22:16:03+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "Solution Architect – AI / GenAI (Salesforce / ServiceNow) Location: India / US (Remote/Hybrid)Company: Neuron7.ai Role Overview We are looking for a highly skilled Solution Architect with deep expertise in Salesforce or ServiceNow ecosystems, combined with strong experience in AI",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "Solution Architect – AI / GenAI (Salesforce / ServiceNow)",
+      "url": "https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow"
     },
     {
       "company": "Supabase",

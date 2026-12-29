@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 29 Dec 2026 14:01 WIB  
-**Baru:** 12 | **Total match:** 100  
+**Terakhir update:** 30 Dec 2026 00:14 WIB  
+**Baru:** 0 | **Total match:** 100  
 **Sumber:** remotive (10), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,37 +13,24 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
-| NEW [Support Engineer (APAC - Weekends)](https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2) | Supabase | APAC | - | Jobicy | 29 Dec 10:17 WIB |
-| NEW [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 3750k/monthly-IDR 3750k/monthly | Himalayas | 29 Dec 05:55 WIB |
-| NEW [Mobile App Developer](https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Portuguese (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Spanish (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Taiwan Mandarin](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Japanese](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Indonesian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [Solution Architect – AI / GenAI (Salesforce / ServiceNow)](https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow) | Neuron7.ai | APAC, USA | - | Jobicy | 29 Dec 05:16 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
-| NEW [Support Engineer (APAC - Weekends)](https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2) | Supabase | APAC | - | Jobicy | 29 Dec 10:17 WIB |
-| NEW [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 3750k/monthly-IDR 3750k/monthly | Himalayas | 29 Dec 05:55 WIB |
-| NEW [Mobile App Developer](https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Portuguese (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Spanish (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Taiwan Mandarin](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Japanese](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [AI Safety Evaluator – Indonesian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
-| NEW [Solution Architect – AI / GenAI (Salesforce / ServiceNow)](https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow) | Neuron7.ai | APAC, USA | - | Jobicy | 29 Dec 05:16 WIB |
+| [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
+| [Support Engineer (APAC - Weekends)](https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2) | Supabase | APAC | - | Jobicy | 29 Dec 10:17 WIB |
+| [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 3750k/monthly-IDR 3750k/monthly | Himalayas | 29 Dec 05:55 WIB |
+| [Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| [Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| [Mobile App Developer](https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| [AI Safety Evaluator – Japanese](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| [AI Safety Evaluator – Spanish (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| [AI Safety Evaluator – Portuguese (Mexico)](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| [AI Safety Evaluator – Taiwan Mandarin](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| [AI Safety Evaluator – Indonesian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 29 Dec 05:55 WIB |
+| [Solution Architect – AI / GenAI (Salesforce / ServiceNow)](https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow) | Neuron7.ai | APAC, USA | - | Jobicy | 29 Dec 05:16 WIB |
 | [Database Support Engineer (APAC)](https://jobicy.com/jobs/172420-database-support-engineer-apac-2) | Supabase | APAC | - | Jobicy | 28 Dec 15:15 WIB |
 | [Welsh Voice Actor - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/welsh-voice-actor-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 28 Dec 04:24 WIB |
 | [AI Safety Evaluator – Italian](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api) | Deccan AI | Remote | - | Himalayas | 27 Dec 03:40 WIB |
