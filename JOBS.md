@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 30 Dec 2026 06:34 WIB  
-**Baru:** 1 | **Total match:** 100  
+**Terakhir update:** 30 Dec 2026 13:18 WIB  
+**Baru:** 2 | **Total match:** 100  
 **Sumber:** remotive (10), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,13 +15,16 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Senior Software Engineer](https://jobicy.com/jobs/173223-senior-software-engineer) | Convera | APAC | - | Jobicy | 30 Dec 02:06 WIB |
+| NEW [Science Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:35 WIB |
+| NEW [Computational Chemistry & Materials Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:05 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Senior Software Engineer](https://jobicy.com/jobs/173223-senior-software-engineer) | Convera | APAC | - | Jobicy | 30 Dec 02:06 WIB |
+| NEW [Science Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:35 WIB |
+| NEW [Computational Chemistry & Materials Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:05 WIB |
+| [Senior Software Engineer](https://jobicy.com/jobs/173223-senior-software-engineer) | Convera | APAC | - | Jobicy | 30 Dec 02:06 WIB |
 | [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
 | [Support Engineer (APAC - Weekends)](https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2) | Supabase | APAC | - | Jobicy | 29 Dec 10:17 WIB |
 | [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 3750k/monthly-IDR 3750k/monthly | Himalayas | 29 Dec 05:55 WIB |
@@ -119,8 +122,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Software Engineer - Turso](https://jobicy.com/jobs/168883-software-engineer-turso) | Supabase | Anywhere | - | Jobicy | 14 Dec 15:26 WIB |
 | [Software Engineer, Developer Platform](https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:34 WIB |
 | [Software Engineer, Delivery](https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:34 WIB |
-| [Senior Engineering Manager, AI Foundations](https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Coinbase | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:33 WIB |
-| [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Dropbox | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:31 WIB |
 
 ## Filter Aktif
 

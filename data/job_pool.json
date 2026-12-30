@@ -287,23 +287,6 @@
     "title": "Azure Cloud Engineer I",
     "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280"
   },
-  "1a38a98571beaccf": {
-    "company": "GitLab",
-    "excerpt": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More t",
-    "first_seen": "2026-12-09T20:52:36.904473+00:00",
-    "id": "1a38a98571beaccf",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-09T06:01:44+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "title": "Associate Backend Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-  },
   "1cda0ff697f1cc0e": {
     "company": "GitLab",
     "excerpt": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m",
@@ -320,23 +303,6 @@
     ],
     "title": "Intermediate Backend Engineer, Pipeline Authoring",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-  },
-  "1fd4b94f78bc496f": {
-    "company": "Reddit",
-    "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-    "first_seen": "2026-12-09T20:52:36.904473+00:00",
-    "id": "1fd4b94f78bc496f",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-09T06:03:54+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Full-Stack Programming",
-      "Full-Time"
-    ],
-    "title": "Senior Machine Learning Systems Engineer, ML Platform",
-    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer-ml-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
   "2555a94f12b48240": {
     "company": "Yestonite LTD",
@@ -482,23 +448,6 @@
     ],
     "title": "Engineering Manager, AI Platforms",
     "url": "https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api"
-  },
-  "303af58d9ba6a8bc": {
-    "company": "Sezzle",
-    "excerpt": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seam",
-    "first_seen": "2026-12-09T20:52:36.904473+00:00",
-    "id": "303af58d9ba6a8bc",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-09T06:02:22+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "title": "Senior Software Engineer (Mexico)",
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
   "306dea28b25494fa": {
     "company": "micro1",
@@ -838,6 +787,35 @@
     "title": "Senior Software Engineer (Backend)",
     "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api"
   },
+  "46200f3d23847c66": {
+    "company": "G2i Inc.",
+    "excerpt": "About G2i We are an AI engineering company based in Miami.",
+    "first_seen": "2026-12-30T06:18:17.420244+00:00",
+    "id": "46200f3d23847c66",
+    "location": "Remote",
+    "posted": "2026-12-30T03:05:09+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Research & Development",
+      "Data Science",
+      "Chemistry-AI-Researcher",
+      "AI-For-Chemistry",
+      "Computational-Materials-Scientist",
+      "Computational-Chemistry-Specialist",
+      "Computational-Chemistry",
+      "Computational-Chemistry-Data-Scientist",
+      "Cheminformatics-Research",
+      "Computational-Chemist",
+      "AI-For-Materials",
+      "Materials-Scientist",
+      "AI-Research",
+      "AI-Scientist"
+    ],
+    "title": "Computational Chemistry & Materials Expert - AI Research Project",
+    "url": "https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api"
+  },
   "4675b5eeee894f52": {
     "company": "Deccan AI",
     "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Japanese speakers currently residing in Taguig, Philippines.",
@@ -1127,23 +1105,6 @@
     ],
     "title": "Network Engineer II - IN (IND - 3rd Shift)",
     "url": "https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-  },
-  "5d922938db29b56f": {
-    "company": "Upstart",
-    "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-    "first_seen": "2026-12-09T20:52:36.904473+00:00",
-    "id": "5d922938db29b56f",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-09T06:03:54+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "title": "Senior Software Engineer, Lifecycle",
-    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-lifecycle?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
   "5dce6ee29b52d927": {
     "company": "Upstart",
@@ -1712,6 +1673,33 @@
     "title": "German Voice Actor - AI Trainer",
     "url": "https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api"
   },
+  "98ed06e3f35982f4": {
+    "company": "G2i Inc.",
+    "excerpt": "About G2i We are an AI engineering company based in Miami.",
+    "first_seen": "2026-12-30T06:18:17.420244+00:00",
+    "id": "98ed06e3f35982f4",
+    "location": "Remote",
+    "posted": "2026-12-30T03:35:15+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Data Science",
+      "Science-Expert",
+      "AI-Research-Science",
+      "Scientific-AI-Specialist",
+      "AI-For-Scientific-Research",
+      "Research-AI-Scientist",
+      "AI-Science",
+      "AI-For-Science",
+      "AI-Scientist",
+      "AI-Research-Scientist",
+      "AI-Research",
+      "Research-Scientist"
+    ],
+    "title": "Science Expert - AI Research Project",
+    "url": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api"
+  },
   "9a832bb05b789574": {
     "company": "Nebius",
     "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b",
@@ -2174,23 +2162,6 @@
     "title": "Detective & Police Officers - Freelance AI Trainer Project",
     "url": "https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api"
   },
-  "b987c55e20cc8bd8": {
-    "company": "Grafana Labs",
-    "excerpt": "Headquarters: United States (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and ope",
-    "first_seen": "2026-12-09T20:52:36.904473+00:00",
-    "id": "b987c55e20cc8bd8",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-09T06:03:54+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "title": "Senior Backend Engineer - Databases - Analytics | US | Remote",
-    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-  },
   "baceeda0417cec0c": {
     "company": "Canonical",
     "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
@@ -2441,39 +2412,6 @@
     ],
     "title": "AI Staff Application Security Engineer | Germany | Remote",
     "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  "cdd3900d453eccfa": {
-    "company": "Collibra",
-    "excerpt": "Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that",
-    "first_seen": "2026-12-10T09:33:32.705719+00:00",
-    "id": "cdd3900d453eccfa",
-    "location": "Asia",
-    "posted": "2026-12-09T03:40:24+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "RemoteOK",
-    "tags": [
-      "programming"
-    ],
-    "title": "Staff Customer Engineer",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799"
-  },
-  "cde50527b3a69e2e": {
-    "company": "GitLab",
-    "excerpt": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More th",
-    "first_seen": "2026-12-09T20:52:36.904473+00:00",
-    "id": "cde50527b3a69e2e",
-    "location": "Anywhere in the World",
-    "posted": "2026-12-09T06:01:50+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "title": "Enterprise Applications Engineer, Zendesk",
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-enterprise-applications-engineer-zendesk?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   "d0e7b5d7f6587833": {
     "company": "Temporal Technologies",

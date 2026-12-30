@@ -1,8 +1,64 @@
 {
-  "updated": "2026-12-29T23:34:42.826724+00:00",
+  "updated": "2026-12-30T06:18:17.420244+00:00",
   "count": 100,
-  "new": 1,
+  "new": 2,
   "jobs": [
+    {
+      "id": "98ed06e3f35982f4",
+      "title": "Science Expert - AI Research Project",
+      "company": "G2i Inc.",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-30T03:35:15+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "Science-Expert",
+        "AI-Research-Science",
+        "Scientific-AI-Specialist",
+        "AI-For-Scientific-Research",
+        "Research-AI-Scientist",
+        "AI-Science",
+        "AI-For-Science",
+        "AI-Scientist",
+        "AI-Research-Scientist",
+        "AI-Research",
+        "Research-Scientist"
+      ],
+      "excerpt": "About G2i We are an AI engineering company based in Miami.",
+      "first_seen": "2026-12-30T06:18:17.420244+00:00"
+    },
+    {
+      "id": "46200f3d23847c66",
+      "title": "Computational Chemistry & Materials Expert - AI Research Project",
+      "company": "G2i Inc.",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-30T03:05:09+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Research & Development",
+        "Data Science",
+        "Chemistry-AI-Researcher",
+        "AI-For-Chemistry",
+        "Computational-Materials-Scientist",
+        "Computational-Chemistry-Specialist",
+        "Computational-Chemistry",
+        "Computational-Chemistry-Data-Scientist",
+        "Cheminformatics-Research",
+        "Computational-Chemist",
+        "AI-For-Materials",
+        "Materials-Scientist",
+        "AI-Research",
+        "AI-Scientist"
+      ],
+      "excerpt": "About G2i We are an AI engineering company based in Miami.",
+      "first_seen": "2026-12-30T06:18:17.420244+00:00"
+    },
     {
       "id": "910b9b82ac89d59c",
       "title": "Senior Software Engineer",
@@ -1973,40 +2029,6 @@
       ],
       "title": "Software Engineer, Delivery",
       "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Coinbase",
-      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00",
-      "id": "bf55046afba255d7",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-13T18:33:50+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Product",
-        "Full-Time"
-      ],
-      "title": "Senior Engineering Manager, AI Foundations",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-    },
-    {
-      "company": "Dropbox",
-      "excerpt": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization, you'll take a leading r",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00",
-      "id": "7e2811bc39c9658d",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-13T18:31:50+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }
