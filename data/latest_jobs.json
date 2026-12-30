@@ -1,18 +1,34 @@
 {
-  "updated": "2026-12-30T16:58:48.001412+00:00",
+  "updated": "2026-12-30T23:37:02.221532+00:00",
   "count": 100,
-  "new": 13,
+  "new": 1,
   "jobs": [
     {
-      "id": "9f5fbdad49871791",
-      "title": "Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)",
+      "id": "4784a35770944308",
+      "title": "Cloud Field Engineer",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
+      "source": "Jobicy",
+      "location": "Anywhere",
+      "posted": "2026-12-30T19:50:24+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "excerpt": "Help global companies embrace the latest private cloud infrastructure, Linux and cloud native operations, and open source applications. Our team applies expert insights to real-world customer problems, enabling the enterprise adoption of Linux Ubuntu, OpenStack, Kubernetes and a",
+      "first_seen": "2026-12-30T23:37:02.221532+00:00"
+    },
+    {
       "company": "NOUS AI, Inc.",
-      "url": "https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in Indonesia.",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00",
+      "id": "9f5fbdad49871791",
       "location": "Indonesia",
       "posted": "2026-12-30T12:06:09+00:00",
       "salary": "IDR 1875k/monthly-IDR 3750k/monthly",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Product",
         "AI-Deployment-Lead",
@@ -20,8 +36,8 @@
         "AI-Product-Manager",
         "Product-Lead"
       ],
-      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in Indonesia.",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+      "title": "Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)",
+      "url": "https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api"
     },
     {
       "id": "06cbf95d4b9ed62a",
@@ -1998,22 +2014,6 @@
       ],
       "title": "Senior Cloud Infrastructure Engineer",
       "url": "https://jobicy.com/jobs/162556-senior-cloud-infrastructure-engineer"
-    },
-    {
-      "company": "OKX",
-      "excerpt": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions of access to crypto trading and decentralized crypto applications",
-      "first_seen": "2026-12-17T05:48:40.432008+00:00",
-      "id": "a1ff067c15173339",
-      "location": "APAC",
-      "posted": "2026-12-17T02:41:35+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "Creative & Design"
-      ],
-      "title": "Senior AI Creative Innovator (Paid Ads)",
-      "url": "https://jobicy.com/jobs/153286-senior-ai-creative-innovator-paid-ads"
     }
   ]
 }
