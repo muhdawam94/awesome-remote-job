@@ -1,18 +1,251 @@
 {
-  "updated": "2026-12-30T06:18:17.420244+00:00",
+  "updated": "2026-12-30T16:58:48.001412+00:00",
   "count": 100,
-  "new": 2,
+  "new": 13,
   "jobs": [
     {
-      "id": "98ed06e3f35982f4",
-      "title": "Science Expert - AI Research Project",
-      "company": "G2i Inc.",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api",
+      "id": "9f5fbdad49871791",
+      "title": "Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)",
+      "company": "NOUS AI, Inc.",
+      "url": "https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api",
       "source": "Himalayas",
+      "location": "Indonesia",
+      "posted": "2026-12-30T12:06:09+00:00",
+      "salary": "IDR 1875k/monthly-IDR 3750k/monthly",
+      "salary_min_usd": null,
+      "tags": [
+        "Product",
+        "AI-Deployment-Lead",
+        "Product-Operations-Lead",
+        "AI-Product-Manager",
+        "Product-Lead"
+      ],
+      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in Indonesia.",
+      "first_seen": "2026-12-29T07:01:45.269341+00:00"
+    },
+    {
+      "id": "06cbf95d4b9ed62a",
+      "title": "Senior Cybersecurity Engineer",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T12:05:00+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "All Other Remote",
+        "Full-Time",
+        "Security and Cyber Security"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: On behalf of our client, we are seeking a Senior Cybersecurity Engineer to design, implement, and strengthen security controls across cloud infrastructure, networks, identities, and enterprise applications. In this hand",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "5576d940e0f49ffe",
+      "title": "Senior DevSecOps Engineer (Cloud & Application Security)",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T12:02:24+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "All Other Remote",
+        "Full-Time",
+        "Security and Cyber Security"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: On behalf of our client, we are looking for a Senior DevSecOps Engineer to embed automated security controls directly into their software development lifecycle (SDLC) and cloud infrastructure. In this role, you will bri",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "7cad62d99bdaf6c4",
+      "title": "Senior Microsoft Dynamics 365 Developer",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-dynamics-365-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T11:59:27+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "All Other Remote",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for an expert Senior D365 Developer to act as a technical architect and lead developer across an enterprise Microsoft ecosystem for one of our clients. You are a perfect candidate if you are growth-orient",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "fa4af0f38a136f69",
+      "title": "Senior Backend Developer (Python)",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T11:57:29+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Back-End Programming",
+        "Full-Time",
+        "Django and Python"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Python Developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products. What we",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "931fb83346f53794",
+      "title": "Senior DevOps Engineer (Azure)",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T11:55:44+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "DevOps and Sysadmin",
+        "Full-Time",
+        "Azure and DevOps"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Azure DevOps Engineer for one of our clients who would be responsible for ensuring the reliability, security, and scalability of Azure-based systems. You are a perfect candidate if you are gr",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "c6a105b25dcd1cf2",
+      "title": "Senior Snowflake Developer (Data Architect)",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-snowflake-developer-data-architect?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T11:54:03+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "All Other Remote",
+        "Full-Time",
+        "Data Engineering"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Snowflake Developer to lead the architecture and optimization of a cloud data platform for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, an",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "745bc9dae2be2b5b",
+      "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T11:45:50+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "All Other Remote",
+        "Full-Time",
+        "Data Structures and Algorithms",
+        "Data Engineering",
+        "and Data Warehousing"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: On behalf of our client, we are seeking a Senior Data Engineer with deep expertise in PySpark to design, build, and optimize large-scale distributed data pipelines and modern cloud data architectures. In this hands-on t",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "5bc3ad5d7148480d",
+      "title": "Senior Microsoft Power BI Developer",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T11:36:12+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "All Other Remote",
+        "Full-Time",
+        "Power BI"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Microsoft Power BI developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting produ",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "a850731d530895d7",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T11:34:12+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "All Other Remote",
+        "Full-Time",
+        "Machine Learning"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior ML engineer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products and growth fe",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "b9121b7a8163aa6e",
+      "title": "Senior dbt Developer (Analytics Engineer)",
+      "company": "Proxify AB",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2026-12-30T11:30:12+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "All Other Remote",
+        "Full-Time",
+        "Data Engineering"
+      ],
+      "excerpt": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior dbt Developer to lead the transformation of our clients' raw enterprise data into clean, high-performance, business-ready data models. In this role, you will own our clients' dbt architecture",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "067a6ebafce07711",
+      "title": "Software Engineer II, Risk Engineering",
+      "company": "Flex",
+      "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+      "source": "Jobicy",
+      "location": "Anywhere",
+      "posted": "2026-12-30T11:17:10+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "excerpt": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments a",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "id": "4b8c917034c6b53f",
+      "title": "Data Engineer",
+      "company": "WIN Home Inspection",
+      "url": "https://jobicy.com/jobs/173452-data-engineer-2",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-30T11:16:23+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "excerpt": "ABOUT THE PYTHON DATA ENGINEER ROLE: We are looking for a skilled Python Data Engineer to join our team and work on building high-performance applications and scalable data solutions. In this role, you will be responsible for designing, developing, and maintaining robust Python-b",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+    },
+    {
+      "company": "G2i Inc.",
+      "excerpt": "About G2i We are an AI engineering company based in Miami.",
+      "first_seen": "2026-12-30T06:18:17.420244+00:00",
+      "id": "98ed06e3f35982f4",
       "location": "Remote",
       "posted": "2026-12-30T03:35:15+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Data Science",
         "Science-Expert",
@@ -27,19 +260,19 @@
         "AI-Research",
         "Research-Scientist"
       ],
-      "excerpt": "About G2i We are an AI engineering company based in Miami.",
-      "first_seen": "2026-12-30T06:18:17.420244+00:00"
+      "title": "Science Expert - AI Research Project",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api"
     },
     {
-      "id": "46200f3d23847c66",
-      "title": "Computational Chemistry & Materials Expert - AI Research Project",
       "company": "G2i Inc.",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "About G2i We are an AI engineering company based in Miami.",
+      "first_seen": "2026-12-30T06:18:17.420244+00:00",
+      "id": "46200f3d23847c66",
       "location": "Remote",
       "posted": "2026-12-30T03:05:09+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Research & Development",
         "Data Science",
@@ -56,24 +289,54 @@
         "AI-Research",
         "AI-Scientist"
       ],
-      "excerpt": "About G2i We are an AI engineering company based in Miami.",
-      "first_seen": "2026-12-30T06:18:17.420244+00:00"
+      "title": "Computational Chemistry & Materials Expert - AI Research Project",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api"
     },
     {
-      "id": "910b9b82ac89d59c",
-      "title": "Senior Software Engineer",
       "company": "Convera",
-      "url": "https://jobicy.com/jobs/173223-senior-software-engineer",
-      "source": "Jobicy",
+      "excerpt": "Senior Software Engineer- (Data Engineering, AWS & MLOPs) Core skills: AWS, Snowflake, data ingestion, data transformation, SQL, MLOps and Python Location: Pune, India (Work from home) Role Overview We are seeking a Senior Data Engineer to design, build and operate scalable data",
+      "first_seen": "2026-12-29T23:34:42.826724+00:00",
+      "id": "910b9b82ac89d59c",
       "location": "APAC",
       "posted": "2026-12-29T19:06:33+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Data Science & Analytics"
       ],
-      "excerpt": "Senior Software Engineer- (Data Engineering, AWS & MLOPs) Core skills: AWS, Snowflake, data ingestion, data transformation, SQL, MLOps and Python Location: Pune, India (Work from home) Role Overview We are seeking a Senior Data Engineer to design, build and operate scalable data",
-      "first_seen": "2026-12-29T23:34:42.826724+00:00"
+      "title": "Senior Software Engineer",
+      "url": "https://jobicy.com/jobs/173223-senior-software-engineer"
+    },
+    {
+      "id": "29e9445744ee775e",
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "source": "RemoteOK",
+      "location": "Remote",
+      "posted": "2026-12-29T16:01:06+00:00",
+      "salary": "$150k-$200k",
+      "salary_min_usd": 150000.0,
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis",
+        "hr",
+        "sys admin",
+        "infosec",
+        "exec",
+        "technical",
+        "recruiter",
+        "customer support",
+        "marketing",
+        "web dev",
+        "javascript"
+      ],
+      "excerpt": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetak",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00"
     },
     {
       "company": "WOO X",
@@ -106,26 +369,6 @@
       ],
       "title": "Support Engineer (APAC - Weekends)",
       "url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2"
-    },
-    {
-      "company": "NOUS AI, Inc.",
-      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in Indonesia.",
-      "first_seen": "2026-12-29T07:01:45.269341+00:00",
-      "id": "9f5fbdad49871791",
-      "location": "Indonesia",
-      "posted": "2026-12-28T22:55:54+00:00",
-      "salary": "IDR 3750k/monthly-IDR 3750k/monthly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Product",
-        "AI-Deployment-Lead",
-        "Product-Operations-Lead",
-        "AI-Product-Manager",
-        "Product-Lead"
-      ],
-      "title": "Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)",
-      "url": "https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api"
     },
     {
       "company": "Yestonite LTD",
@@ -1432,21 +1675,21 @@
       "url": "https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api"
     },
     {
-      "id": "54394f3354641606",
-      "title": "Python Coding AI Trainer",
       "company": "Code4AI",
-      "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "source": "WeWorkRemotely",
+      "excerpt": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates",
+      "first_seen": "2026-12-19T21:14:46.665368+00:00",
+      "id": "54394f3354641606",
       "location": "Anywhere in the World",
       "posted": "2026-12-19T19:09:12+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "WeWorkRemotely",
       "tags": [
         "All Other Remote",
         "Contract"
       ],
-      "excerpt": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates",
-      "first_seen": "2026-12-19T21:14:46.665368+00:00"
+      "title": "Python Coding AI Trainer",
+      "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
     },
     {
       "company": "Mindrift",
@@ -1771,264 +2014,6 @@
       ],
       "title": "Senior AI Creative Innovator (Paid Ads)",
       "url": "https://jobicy.com/jobs/153286-senior-ai-creative-innovator-paid-ads"
-    },
-    {
-      "company": "Canonical",
-      "excerpt": "Ubuntu is the most widely used Linux distribution in the world, delivering kernels across a vast matrix of versions, architectures, and configurations – with up to 15 years of security and maintenance commitments for Long Term Support (LTS) releases. Ensuring the quality and reli",
-      "first_seen": "2026-12-17T05:48:40.432008+00:00",
-      "id": "41479c37c8906bbd",
-      "location": "APAC, China",
-      "posted": "2026-12-17T02:41:25+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "QA & Testing"
-      ],
-      "title": "Ubuntu Linux Kernel Test Engineer",
-      "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer"
-    },
-    {
-      "company": "Canonical",
-      "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.",
-      "first_seen": "2026-12-17T05:48:40.432008+00:00",
-      "id": "189dcac46ac23725",
-      "location": "APAC",
-      "posted": "2026-12-17T02:41:23+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "Technical Support"
-      ],
-      "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
-      "url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore"
-    },
-    {
-      "id": "aa932ed6e2f9a7c1",
-      "title": "Senior Software Engineer",
-      "company": "Collaboration.Ai",
-      "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-16T18:35:56+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "tags": [
-        "Back-End Programming",
-        "Full-Time",
-        "Docker",
-        "GraphQL",
-        "Java",
-        "PostgreSQL",
-        "Python",
-        "Large Language Models (LLMs)",
-        "Kubernetes",
-        "Kotlin",
-        "Kafka",
-        "Spring Boot",
-        "and REST APIs"
-      ],
-      "excerpt": "Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to acceler",
-      "first_seen": "2026-12-17T00:02:08.936156+00:00"
-    },
-    {
-      "company": "Volga Partners",
-      "excerpt": "Remote | Project-Based Independent Contractor Compensation: Location-Based Hourly Rates (USD), based on qualifications, experience, and project requirements Help Shape the Future of AI in Legal & Regulatory Intelligence What if your expertise in required Indonesia corporate law,",
-      "first_seen": "2026-12-16T05:55:36.839297+00:00",
-      "id": "e0b0c3f68a02077e",
-      "location": "Indonesia",
-      "posted": "2026-12-16T03:34:40+00:00",
-      "salary": "$18/hourly-$28/hourly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Legal",
-        "Legal-Specialist",
-        "Regulatory-Legal-Counsel",
-        "Legal-Compliance-Specialist",
-        "Corporate-Counsel",
-        "Regulatory-Counsel"
-      ],
-      "title": "Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator",
-      "url": "https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api"
-    },
-    {
-      "company": "vCluster Labs",
-      "excerpt": "As vCluster Labs’ Senior Software Engineer (Backend), you aren’t just writing code; you are defining the future of tenant isolation.",
-      "first_seen": "2026-12-16T05:55:36.839297+00:00",
-      "id": "4580b4b94c28379c",
-      "location": "Remote",
-      "posted": "2026-12-16T03:32:16+00:00",
-      "salary": "EUR 60k/annual-EUR 125k/annual",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Developer",
-        "Backend-Engineering",
-        "Backend-Development",
-        "Backend-Engineer-(Java-Kotlin)",
-        "Java-Backend-Engineer",
-        "Java-Backend-Developer",
-        "Ruby-Backend-Engineer",
-        "Backend-Developer-(Java-Spring-AWS)",
-        "Backend-Engineer-(Fintech)",
-        "Backend-Engineer",
-        "Software-Engineer",
-        "Developer",
-        "Principal-Software-Engineer"
-      ],
-      "title": "Senior Software Engineer (Backend)",
-      "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api"
-    },
-    {
-      "company": "Kagi",
-      "excerpt": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our produc",
-      "first_seen": "2026-12-16T05:55:36.839297+00:00",
-      "id": "af902a242fb26bed",
-      "location": "Remote",
-      "posted": "2026-12-14T15:17:14+00:00",
-      "salary": "$90k-$140k",
-      "salary_min_usd": 90000.0,
-      "source": "RemoteOK",
-      "tags": [
-        "dev",
-        "engineer",
-        "programming",
-        "api"
-      ],
-      "title": "Platform Engineer",
-      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937"
-    },
-    {
-      "company": "micro1",
-      "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experie",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00",
-      "id": "12977417a531fb4d",
-      "location": "Remote",
-      "posted": "2026-12-14T13:00:10+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Data Science",
-        "Chemistry-AI-Trainer",
-        "AI-Chemistry-Trainer",
-        "Technical-AI-Trainer",
-        "AI-Model-Trainer",
-        "AI-Data-Trainer",
-        "AI-Training"
-      ],
-      "title": "AI Trainer (Physical Sciences)",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api"
-    },
-    {
-      "company": "micro1",
-      "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00",
-      "id": "f7c7d69de6ef6aec",
-      "location": "Remote",
-      "posted": "2026-12-14T13:00:10+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Data Science",
-        "AI-Model-Trainer",
-        "AI-ML-Training",
-        "Freelance-Engineering-AI-Trainer",
-        "AI-Training-Data-Engineer",
-        "Technical-AI-Trainer",
-        "AI-Data-Trainer",
-        "AI-Language-Model-Trainer",
-        "Data-Science",
-        "AI-Training"
-      ],
-      "title": "AI Trainer (ML Engineering)",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api"
-    },
-    {
-      "company": "Rackspace",
-      "excerpt": "Headquarters: IND-Work from Home-Remote • Requires working knowledge and experience in own job discipline and broadens capabilities • Continues to build knowledge of the company, processes and customers • Performs a range of assignments related to job discipline • Uses prescribed",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00",
-      "id": "5d6b685768502d9b",
-      "location": "Asia Only",
-      "posted": "2026-12-14T11:40:29+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Customer Support",
-        "Full-Time"
-      ],
-      "title": "Network Engineer II - IN (IND - 3rd Shift)",
-      "url": "https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-    },
-    {
-      "company": "Supabase",
-      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00",
-      "id": "9db71259d41784ab",
-      "location": "Anywhere",
-      "posted": "2026-12-14T08:26:54+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "title": "Software Engineer - AI Tooling Infrastructure",
-      "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure"
-    },
-    {
-      "company": "Supabase",
-      "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-      "first_seen": "2026-12-14T13:59:23.839714+00:00",
-      "id": "3314918093945c3c",
-      "location": "Anywhere",
-      "posted": "2026-12-14T08:26:00+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "Software Engineering"
-      ],
-      "title": "Software Engineer - Turso",
-      "url": "https://jobicy.com/jobs/168883-software-engineer-turso"
-    },
-    {
-      "company": "Upstart",
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00",
-      "id": "286ebf9ed57387d7",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-13T18:34:53+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Software Engineer, Developer Platform",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-    },
-    {
-      "company": "Upstart",
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
-      "first_seen": "2026-12-13T21:29:12.248956+00:00",
-      "id": "b2e6a0d37ae9c6a1",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-13T18:34:43+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "DevOps and Sysadmin",
-        "Full-Time"
-      ],
-      "title": "Software Engineer, Delivery",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
     }
   ]
 }

@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 30 Dec 2026 13:18 WIB  
-**Baru:** 2 | **Total match:** 100  
+**Terakhir update:** 30 Dec 2026 23:58 WIB  
+**Baru:** 13 | **Total match:** 100  
 **Sumber:** remotive (10), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,19 +15,43 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Science Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:35 WIB |
-| NEW [Computational Chemistry & Materials Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:05 WIB |
+| NEW [Senior Cybersecurity Engineer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 19:05 WIB |
+| NEW [Senior DevSecOps Engineer (Cloud & Application Security)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 19:02 WIB |
+| NEW [Senior Microsoft Dynamics 365 Developer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-dynamics-365-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:59 WIB |
+| NEW [Senior Backend Developer (Python)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:57 WIB |
+| NEW [Senior DevOps Engineer (Azure)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:55 WIB |
+| NEW [Senior Snowflake Developer (Data Architect)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-snowflake-developer-data-architect?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:54 WIB |
+| NEW [Senior Data Engineer (PySpark & Cloud Data Platforms)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:45 WIB |
+| NEW [Senior Microsoft Power BI Developer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:36 WIB |
+| NEW [Senior Machine Learning Engineer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:34 WIB |
+| NEW [Senior dbt Developer (Analytics Engineer)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:30 WIB |
+| NEW [Software Engineer II, Risk Engineering](https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering) | Flex | Anywhere | - | Jobicy | 30 Dec 18:17 WIB |
+| NEW [Data Engineer](https://jobicy.com/jobs/173452-data-engineer-2) | WIN Home Inspection | APAC | - | Jobicy | 30 Dec 18:16 WIB |
+| NEW [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) | Neuroscale AI | Remote | $150k-$200k | RemoteOK | 29 Dec 23:01 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Science Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:35 WIB |
-| NEW [Computational Chemistry & Materials Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:05 WIB |
+| [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 1875k/monthly-IDR 3750k/monthly | Himalayas | 30 Dec 19:06 WIB |
+| NEW [Senior Cybersecurity Engineer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 19:05 WIB |
+| NEW [Senior DevSecOps Engineer (Cloud & Application Security)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 19:02 WIB |
+| NEW [Senior Microsoft Dynamics 365 Developer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-dynamics-365-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:59 WIB |
+| NEW [Senior Backend Developer (Python)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:57 WIB |
+| NEW [Senior DevOps Engineer (Azure)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:55 WIB |
+| NEW [Senior Snowflake Developer (Data Architect)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-snowflake-developer-data-architect?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:54 WIB |
+| NEW [Senior Data Engineer (PySpark & Cloud Data Platforms)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:45 WIB |
+| NEW [Senior Microsoft Power BI Developer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:36 WIB |
+| NEW [Senior Machine Learning Engineer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:34 WIB |
+| NEW [Senior dbt Developer (Analytics Engineer)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 18:30 WIB |
+| NEW [Software Engineer II, Risk Engineering](https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering) | Flex | Anywhere | - | Jobicy | 30 Dec 18:17 WIB |
+| NEW [Data Engineer](https://jobicy.com/jobs/173452-data-engineer-2) | WIN Home Inspection | APAC | - | Jobicy | 30 Dec 18:16 WIB |
+| [Science Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:35 WIB |
+| [Computational Chemistry & Materials Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:05 WIB |
 | [Senior Software Engineer](https://jobicy.com/jobs/173223-senior-software-engineer) | Convera | APAC | - | Jobicy | 30 Dec 02:06 WIB |
+| NEW [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) | Neuroscale AI | Remote | $150k-$200k | RemoteOK | 29 Dec 23:01 WIB |
 | [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
 | [Support Engineer (APAC - Weekends)](https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2) | Supabase | APAC | - | Jobicy | 29 Dec 10:17 WIB |
-| [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 3750k/monthly-IDR 3750k/monthly | Himalayas | 29 Dec 05:55 WIB |
 | [Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
 | [Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
 | [Mobile App Developer](https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api) | Yestonite LTD | Remote | - | Himalayas | 29 Dec 05:55 WIB |
@@ -109,19 +133,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Software Engineer (UI/UX)](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082) | FinStrat Management | Asia | - | RemoteOK | 17 Dec 12:20 WIB |
 | [Senior Cloud Infrastructure Engineer](https://jobicy.com/jobs/162556-senior-cloud-infrastructure-engineer) | Tala | APAC | - | Jobicy | 17 Dec 09:42 WIB |
 | [Senior AI Creative Innovator (Paid Ads)](https://jobicy.com/jobs/153286-senior-ai-creative-innovator-paid-ads) | OKX | APAC | - | Jobicy | 17 Dec 09:41 WIB |
-| [Ubuntu Linux Kernel Test Engineer](https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer) | Canonical | APAC, China | - | Jobicy | 17 Dec 09:41 WIB |
-| [Dedicated Linux Desktop & Devices Support Engineer, Singapore](https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore) | Canonical | APAC | - | Jobicy | 17 Dec 09:41 WIB |
-| [Senior Software Engineer](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Collaboration.Ai | Anywhere in the World | - | WeWorkRemotely | 17 Dec 01:35 WIB |
-| [Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 16 Dec 10:34 WIB |
-| [Senior Software Engineer (Backend)](https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api) | vCluster Labs | Remote | EUR 60k/annual-EUR 125k/annual | Himalayas | 16 Dec 10:32 WIB |
-| [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | Remote | $90k-$140k | RemoteOK | 14 Dec 22:17 WIB |
-| [AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
-| [AI Trainer (ML Engineering)](https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api) | micro1 | Remote | - | Himalayas | 14 Dec 20:00 WIB |
-| [Network Engineer II - IN (IND - 3rd Shift)](https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Rackspace | Asia Only | - | WeWorkRemotely | 14 Dec 18:40 WIB |
-| [Software Engineer - AI Tooling Infrastructure](https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure) | Supabase | Anywhere | - | Jobicy | 14 Dec 15:26 WIB |
-| [Software Engineer - Turso](https://jobicy.com/jobs/168883-software-engineer-turso) | Supabase | Anywhere | - | Jobicy | 14 Dec 15:26 WIB |
-| [Software Engineer, Developer Platform](https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:34 WIB |
-| [Software Engineer, Delivery](https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Upstart | Anywhere in the World | - | WeWorkRemotely | 14 Dec 01:34 WIB |
 
 ## Filter Aktif
 
