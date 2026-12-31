@@ -363,6 +363,36 @@
     "title": "Frontend Developer",
     "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api"
   },
+  "26914e1704acb1e5": {
+    "company": "Fundingo",
+    "excerpt": "ABOUT THE ROLE Fundingo is a loan servicing platform built natively on Salesforce. Our customers are lenders and loan servicers who use Fundingo to run their day-to-day operations. Our delivery team works directly with those customers, building custom implementations, integration",
+    "first_seen": "2026-12-31T06:15:13.189677+00:00",
+    "id": "26914e1704acb1e5",
+    "location": "Remote",
+    "posted": "2026-12-30T00:00:23+00:00",
+    "salary": "$130k-$160k",
+    "salary_min_usd": 130000.0,
+    "source": "RemoteOK",
+    "tags": [
+      "salesforce",
+      "dev",
+      "design",
+      "infosec",
+      "education",
+      "consulting",
+      "technical",
+      "customer support",
+      "testing",
+      "web dev",
+      "accounting",
+      "finance",
+      "cloud",
+      "git",
+      "api"
+    ],
+    "title": "Lead Salesforce Developer",
+    "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586"
+  },
   "286ebf9ed57387d7": {
     "company": "Upstart",
     "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping",
@@ -1314,6 +1344,22 @@
     ],
     "title": "Developer Support Engineer",
     "url": "https://jobicy.com/jobs/163453-developer-support-engineer-2"
+  },
+  "70d61f6447980529": {
+    "company": "WIN Home Inspection",
+    "excerpt": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing heavily in agentic AI, intelligent automation, and advanced digital platforms to tran",
+    "first_seen": "2026-12-31T06:15:13.189677+00:00",
+    "id": "70d61f6447980529",
+    "location": "APAC",
+    "posted": "2026-12-31T01:52:22+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Software Engineering"
+    ],
+    "title": "Software Engineer- Agentic AI & Integrations",
+    "url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2"
   },
   "725899d3bfc7c3da": {
     "company": "Deccan AI",

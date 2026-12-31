@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-30T23:37:02.221532+00:00",
+  "updated": "2026-12-31T06:15:13.189677+00:00",
   "count": 100,
-  "new": 1,
+  "new": 2,
   "jobs": [
+    {
+      "id": "70d61f6447980529",
+      "title": "Software Engineer- Agentic AI & Integrations",
+      "company": "WIN Home Inspection",
+      "url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2026-12-31T01:52:22+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "excerpt": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing heavily in agentic AI, intelligent automation, and advanced digital platforms to tran",
+      "first_seen": "2026-12-31T06:15:13.189677+00:00"
+    },
     {
       "id": "4784a35770944308",
       "title": "Cloud Field Engineer",
@@ -221,36 +237,36 @@
       "first_seen": "2026-12-30T16:58:48.001412+00:00"
     },
     {
-      "id": "067a6ebafce07711",
-      "title": "Software Engineer II, Risk Engineering",
       "company": "Flex",
-      "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
-      "source": "Jobicy",
+      "excerpt": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments a",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00",
+      "id": "067a6ebafce07711",
       "location": "Anywhere",
       "posted": "2026-12-30T11:17:10+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments a",
-      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+      "title": "Software Engineer II, Risk Engineering",
+      "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering"
     },
     {
-      "id": "4b8c917034c6b53f",
-      "title": "Data Engineer",
       "company": "WIN Home Inspection",
-      "url": "https://jobicy.com/jobs/173452-data-engineer-2",
-      "source": "Jobicy",
+      "excerpt": "ABOUT THE PYTHON DATA ENGINEER ROLE: We are looking for a skilled Python Data Engineer to join our team and work on building high-performance applications and scalable data solutions. In this role, you will be responsible for designing, developing, and maintaining robust Python-b",
+      "first_seen": "2026-12-30T16:58:48.001412+00:00",
+      "id": "4b8c917034c6b53f",
       "location": "APAC",
       "posted": "2026-12-30T11:16:23+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Data Science & Analytics"
       ],
-      "excerpt": "ABOUT THE PYTHON DATA ENGINEER ROLE: We are looking for a skilled Python Data Engineer to join our team and work on building high-performance applications and scalable data solutions. In this role, you will be responsible for designing, developing, and maintaining robust Python-b",
-      "first_seen": "2026-12-30T16:58:48.001412+00:00"
+      "title": "Data Engineer",
+      "url": "https://jobicy.com/jobs/173452-data-engineer-2"
     },
     {
       "company": "G2i Inc.",
@@ -307,6 +323,36 @@
       ],
       "title": "Computational Chemistry & Materials Expert - AI Research Project",
       "url": "https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api"
+    },
+    {
+      "id": "26914e1704acb1e5",
+      "title": "Lead Salesforce Developer",
+      "company": "Fundingo",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+      "source": "RemoteOK",
+      "location": "Remote",
+      "posted": "2026-12-30T00:00:23+00:00",
+      "salary": "$130k-$160k",
+      "salary_min_usd": 130000.0,
+      "tags": [
+        "salesforce",
+        "dev",
+        "design",
+        "infosec",
+        "education",
+        "consulting",
+        "technical",
+        "customer support",
+        "testing",
+        "web dev",
+        "accounting",
+        "finance",
+        "cloud",
+        "git",
+        "api"
+      ],
+      "excerpt": "ABOUT THE ROLE Fundingo is a loan servicing platform built natively on Salesforce. Our customers are lenders and loan servicers who use Fundingo to run their day-to-day operations. Our delivery team works directly with those customers, building custom implementations, integration",
+      "first_seen": "2026-12-31T06:15:13.189677+00:00"
     },
     {
       "company": "Convera",
@@ -1982,38 +2028,6 @@
       ],
       "title": "AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses",
       "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
-    },
-    {
-      "company": "FinStrat Management",
-      "excerpt": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed t",
-      "first_seen": "2026-12-18T09:31:59.891156+00:00",
-      "id": "82ab4708ffc6c7e5",
-      "location": "Asia",
-      "posted": "2026-12-17T05:20:06+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "RemoteOK",
-      "tags": [
-        "design"
-      ],
-      "title": "Senior Software Engineer (UI/UX)",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082"
-    },
-    {
-      "company": "Tala",
-      "excerpt": "About Tala Tala is the AI-native credit infrastructure that connects global capital to the global majority. We combine proprietary risk intelligence with an expanding network of capital and distribution partners to power credit access at scale. To date, Tala has distributed more",
-      "first_seen": "2026-12-17T05:48:40.432008+00:00",
-      "id": "fef353816e36e175",
-      "location": "APAC",
-      "posted": "2026-12-17T02:42:34+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "title": "Senior Cloud Infrastructure Engineer",
-      "url": "https://jobicy.com/jobs/162556-senior-cloud-infrastructure-engineer"
     }
   ]
 }

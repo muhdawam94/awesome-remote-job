@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 31 Dec 2026 06:37 WIB  
-**Baru:** 1 | **Total match:** 100  
+**Terakhir update:** 31 Dec 2026 13:15 WIB  
+**Baru:** 2 | **Total match:** 100  
 **Sumber:** remotive (10), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,13 +15,15 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Cloud Field Engineer](https://jobicy.com/jobs/173561-cloud-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 31 Dec 02:50 WIB |
+| NEW [Software Engineer- Agentic AI & Integrations](https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2) | WIN Home Inspection | APAC | - | Jobicy | 31 Dec 08:52 WIB |
+| NEW [Lead Salesforce Developer](https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586) | Fundingo | Remote | $130k-$160k | RemoteOK | 30 Dec 07:00 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Cloud Field Engineer](https://jobicy.com/jobs/173561-cloud-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 31 Dec 02:50 WIB |
+| NEW [Software Engineer- Agentic AI & Integrations](https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2) | WIN Home Inspection | APAC | - | Jobicy | 31 Dec 08:52 WIB |
+| [Cloud Field Engineer](https://jobicy.com/jobs/173561-cloud-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 31 Dec 02:50 WIB |
 | [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 1875k/monthly-IDR 3750k/monthly | Himalayas | 30 Dec 19:06 WIB |
 | [Senior Cybersecurity Engineer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 19:05 WIB |
 | [Senior DevSecOps Engineer (Cloud & Application Security)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 19:02 WIB |
@@ -37,6 +39,7 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Data Engineer](https://jobicy.com/jobs/173452-data-engineer-2) | WIN Home Inspection | APAC | - | Jobicy | 30 Dec 18:16 WIB |
 | [Science Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:35 WIB |
 | [Computational Chemistry & Materials Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:05 WIB |
+| NEW [Lead Salesforce Developer](https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586) | Fundingo | Remote | $130k-$160k | RemoteOK | 30 Dec 07:00 WIB |
 | [Senior Software Engineer](https://jobicy.com/jobs/173223-senior-software-engineer) | Convera | APAC | - | Jobicy | 30 Dec 02:06 WIB |
 | [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) | Neuroscale AI | Remote | $150k-$200k | RemoteOK | 29 Dec 23:01 WIB |
 | [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
@@ -119,8 +122,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Software Engineer AI Enablement](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116) | NinjaOne | Remote | - | RemoteOK | 18 Dec 07:00 WIB |
 | [Indonesian Language \| Tax, Accounting & Auditing Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 18 Dec 05:30 WIB |
 | [AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses](https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Lunavia | Anywhere in the World | - | WeWorkRemotely | 17 Dec 21:02 WIB |
-| [Senior Software Engineer (UI/UX)](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082) | FinStrat Management | Asia | - | RemoteOK | 17 Dec 12:20 WIB |
-| [Senior Cloud Infrastructure Engineer](https://jobicy.com/jobs/162556-senior-cloud-infrastructure-engineer) | Tala | APAC | - | Jobicy | 17 Dec 09:42 WIB |
 
 ## Filter Aktif
 
