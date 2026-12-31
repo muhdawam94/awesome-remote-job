@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 31 Dec 2026 21:36 WIB  
-**Baru:** 1 | **Total match:** 100  
+**Terakhir update:** 01 Jan 2027 04:23 WIB  
+**Baru:** 0 | **Total match:** 100  
 **Sumber:** remotive (9), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,16 +13,14 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Production Support Engineer](https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api) | Hupo | Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam | - | Himalayas | 31 Dec 19:31 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
 | [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 31 Dec 20:00 WIB |
-| NEW [Production Support Engineer](https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api) | Hupo | Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam | - | Himalayas | 31 Dec 19:31 WIB |
+| [Production Support Engineer](https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api) | Hupo | Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam | - | Himalayas | 31 Dec 19:31 WIB |
 | [Software Engineer- Agentic AI & Integrations](https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2) | WIN Home Inspection | APAC | - | Jobicy | 31 Dec 08:52 WIB |
 | [Cloud Field Engineer](https://jobicy.com/jobs/173561-cloud-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 31 Dec 02:50 WIB |
 | [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 1875k/monthly-IDR 3750k/monthly | Himalayas | 30 Dec 19:06 WIB |
