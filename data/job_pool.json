@@ -440,31 +440,6 @@
     "title": "Founding Software Engineer",
     "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
   },
-  "2c485a7afeb46fc6": {
-    "company": "Keepgo",
-    "excerpt": "Senior PHP Backend Developer (Laravel) Format: Remote (Ukrainian) Structure: Contractor Agreement, full-time (170 hours/month) Keepgo is a global mobile internet provider offering innovative products and solutions built on virtual technologies, primarily eSIM.",
-    "first_seen": "2026-12-10T09:33:32.705719+00:00",
-    "id": "2c485a7afeb46fc6",
-    "location": "Remote",
-    "posted": "2026-12-10T07:17:46+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "Himalayas",
-    "tags": [
-      "Developer",
-      "Backend-PHP-Developer",
-      "PHP-Backend-Development",
-      "Backend-Web-Developer",
-      "Backend-API-Developer",
-      "Laravel-Developer",
-      "PHP-Developer",
-      "Backend-Engineer",
-      "Developer",
-      "API-Developer"
-    ],
-    "title": "PHP Backend Developer (Laravel) - UKRAINE ONLY",
-    "url": "https://himalayas.app/companies/keepgo/jobs/php-backend-developer-laravel?utm_source=api"
-  },
   "2c48c88ca76152bb": {
     "company": "Ping Identity",
     "excerpt": "Headquarters: CA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires o",
@@ -1069,23 +1044,6 @@
     ],
     "title": "Solutions Architect Lead, Japan",
     "url": "https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  "52d8c404e6860ebd": {
-    "company": "Solvative",
-    "excerpt": "Headquarters: Ahmedabad, IN Junior Boomi Developer Location: Remote (India) Development Center: Ahmedabad, Gujarat, India Headquarters: Dallas, USA Employment Type: Full-Time Department: Engineering / Development Experience: 1–2 Years About the Role We are looking for a motivated",
-    "first_seen": "2026-12-10T09:33:32.705719+00:00",
-    "id": "52d8c404e6860ebd",
-    "location": "Asia Only",
-    "posted": "2026-12-10T09:20:19+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "WeWorkRemotely",
-    "tags": [
-      "Full-Stack Programming",
-      "Full-Time"
-    ],
-    "title": "Junior Boomi Developer",
-    "url": "https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
   "54280d7351cfdbdd": {
     "company": "Level AI",
@@ -2410,7 +2368,7 @@
     "first_seen": "2026-12-22T23:03:11.611112+00:00",
     "id": "c1707c56c89f3f29",
     "location": "Remote",
-    "posted": "2026-12-22T20:30:04+00:00",
+    "posted": "2026-12-31T13:00:03+00:00",
     "salary": "$90/hourly-$155/hourly",
     "salary_min_usd": null,
     "source": "Himalayas",
@@ -2497,6 +2455,27 @@
     ],
     "title": "Senior Data Engineer",
     "url": "https://jobicy.com/jobs/172968-senior-data-engineer"
+  },
+  "ca95eb55ec502428": {
+    "company": "Hupo",
+    "excerpt": "About Hupo We are an AI-native start-up building sales enablement products in the banking, financial services, and insurance industry; already trusted by dozens of enterprise customers (including Fortune 500 companies).",
+    "first_seen": "2026-12-31T14:36:02.236438+00:00",
+    "id": "ca95eb55ec502428",
+    "location": "Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam",
+    "posted": "2026-12-31T12:31:15+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "Production-Support-Engineer",
+      "Support-Engineer",
+      "Site-Reliability-Engineer",
+      "DevOps-Engineer",
+      "Backend-Engineer"
+    ],
+    "title": "Production Support Engineer",
+    "url": "https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api"
   },
   "cb08fcafed6f447f": {
     "company": "Lunavia",

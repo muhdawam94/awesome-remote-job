@@ -3,9 +3,9 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 31 Dec 2026 13:15 WIB  
-**Baru:** 2 | **Total match:** 100  
-**Sumber:** remotive (10), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
+**Terakhir update:** 31 Dec 2026 21:36 WIB  
+**Baru:** 1 | **Total match:** 100  
+**Sumber:** remotive (9), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
 > (keywords, lokasi, umur lowongan, sumber). Perubahan otomatis dipakai
@@ -15,14 +15,15 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Software Engineer- Agentic AI & Integrations](https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2) | WIN Home Inspection | APAC | - | Jobicy | 31 Dec 08:52 WIB |
-| NEW [Lead Salesforce Developer](https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586) | Fundingo | Remote | $130k-$160k | RemoteOK | 30 Dec 07:00 WIB |
+| NEW [Production Support Engineer](https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api) | Hupo | Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam | - | Himalayas | 31 Dec 19:31 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Software Engineer- Agentic AI & Integrations](https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2) | WIN Home Inspection | APAC | - | Jobicy | 31 Dec 08:52 WIB |
+| [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 31 Dec 20:00 WIB |
+| NEW [Production Support Engineer](https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api) | Hupo | Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam | - | Himalayas | 31 Dec 19:31 WIB |
+| [Software Engineer- Agentic AI & Integrations](https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2) | WIN Home Inspection | APAC | - | Jobicy | 31 Dec 08:52 WIB |
 | [Cloud Field Engineer](https://jobicy.com/jobs/173561-cloud-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 31 Dec 02:50 WIB |
 | [Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)](https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-pay?utm_source=api) | NOUS AI, Inc. | Indonesia | IDR 1875k/monthly-IDR 3750k/monthly | Himalayas | 30 Dec 19:06 WIB |
 | [Senior Cybersecurity Engineer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Anywhere in the World | - | WeWorkRemotely | 30 Dec 19:05 WIB |
@@ -39,7 +40,7 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Data Engineer](https://jobicy.com/jobs/173452-data-engineer-2) | WIN Home Inspection | APAC | - | Jobicy | 30 Dec 18:16 WIB |
 | [Science Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:35 WIB |
 | [Computational Chemistry & Materials Expert - AI Research Project](https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project?utm_source=api) | G2i Inc. | Remote | - | Himalayas | 30 Dec 10:05 WIB |
-| NEW [Lead Salesforce Developer](https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586) | Fundingo | Remote | $130k-$160k | RemoteOK | 30 Dec 07:00 WIB |
+| [Lead Salesforce Developer](https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586) | Fundingo | Remote | $130k-$160k | RemoteOK | 30 Dec 07:00 WIB |
 | [Senior Software Engineer](https://jobicy.com/jobs/173223-senior-software-engineer) | Convera | APAC | - | Jobicy | 30 Dec 02:06 WIB |
 | [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) | Neuroscale AI | Remote | $150k-$200k | RemoteOK | 29 Dec 23:01 WIB |
 | [Senior Data Engineer](https://jobicy.com/jobs/172968-senior-data-engineer) | WOO X | APAC | - | Jobicy | 29 Dec 10:17 WIB |
@@ -84,7 +85,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Senior Staff Software Engineer (R14418)](https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447) | Oportun | Asia | - | RemoteOK | 23 Dec 09:40 WIB |
 | [Solutions Engineer Management (India, Bangalore, Remote)](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Broadcom | Asia | - | RemoteOK | 23 Dec 06:20 WIB |
 | [GCP Cloud Administrator](https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429) | Rackspace | Asia | - | RemoteOK | 23 Dec 03:40 WIB |
-| [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 23 Dec 03:30 WIB |
 | [Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Lemon.io | Anywhere in the World | - | WeWorkRemotely | 23 Dec 01:58 WIB |
 | [Solutions Architect Lead, Japan](https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Vercel | Asia Only | - | WeWorkRemotely | 22 Dec 14:20 WIB |
 | [Full Stack Developer](https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api) | micro1 | Remote | $65/hourly-$120/hourly | Himalayas | 22 Dec 12:20 WIB |
@@ -121,7 +121,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones) | Udacity | APAC, EMEA, Canada, Europe, USA | - | Jobicy | 18 Dec 09:29 WIB |
 | [Senior Software Engineer AI Enablement](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116) | NinjaOne | Remote | - | RemoteOK | 18 Dec 07:00 WIB |
 | [Indonesian Language \| Tax, Accounting & Auditing Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 18 Dec 05:30 WIB |
-| [AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses](https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Lunavia | Anywhere in the World | - | WeWorkRemotely | 17 Dec 21:02 WIB |
 
 ## Filter Aktif
 

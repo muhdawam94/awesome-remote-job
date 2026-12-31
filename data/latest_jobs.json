@@ -1,39 +1,80 @@
 {
-  "updated": "2026-12-31T06:15:13.189677+00:00",
+  "updated": "2026-12-31T14:36:02.236438+00:00",
   "count": 100,
-  "new": 2,
+  "new": 1,
   "jobs": [
     {
-      "id": "70d61f6447980529",
-      "title": "Software Engineer- Agentic AI & Integrations",
+      "id": "c1707c56c89f3f29",
+      "title": "Senior Mechanical Design Engineer - Consumer Hardware",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2026-12-31T13:00:03+00:00",
+      "salary": "$90/hourly-$155/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Hardware Engineer",
+        "Mechanical-Design-Engineer",
+        "Mechanical-Engineer",
+        "Mechanical-Product-Engineer",
+        "Design-Engineer"
+      ],
+      "excerpt": "Role Title: Senior Mechanical Design Engineer - Consumer Hardware Role Type: Contractor Location: Fully remote Opportunity Snapshot Pay: $90 -$155/hour Duration: Initial phase of 20 part packages; production phase to follow Location: Fully remote, no geographic restrictions You'l",
+      "first_seen": "2026-12-22T23:03:11.611112+00:00"
+    },
+    {
+      "id": "ca95eb55ec502428",
+      "title": "Production Support Engineer",
+      "company": "Hupo",
+      "url": "https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam",
+      "posted": "2026-12-31T12:31:15+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Production-Support-Engineer",
+        "Support-Engineer",
+        "Site-Reliability-Engineer",
+        "DevOps-Engineer",
+        "Backend-Engineer"
+      ],
+      "excerpt": "About Hupo We are an AI-native start-up building sales enablement products in the banking, financial services, and insurance industry; already trusted by dozens of enterprise customers (including Fortune 500 companies).",
+      "first_seen": "2026-12-31T14:36:02.236438+00:00"
+    },
+    {
       "company": "WIN Home Inspection",
-      "url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2",
-      "source": "Jobicy",
+      "excerpt": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing heavily in agentic AI, intelligent automation, and advanced digital platforms to tran",
+      "first_seen": "2026-12-31T06:15:13.189677+00:00",
+      "id": "70d61f6447980529",
       "location": "APAC",
       "posted": "2026-12-31T01:52:22+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Software Engineering"
       ],
-      "excerpt": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing heavily in agentic AI, intelligent automation, and advanced digital platforms to tran",
-      "first_seen": "2026-12-31T06:15:13.189677+00:00"
+      "title": "Software Engineer- Agentic AI & Integrations",
+      "url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2"
     },
     {
-      "id": "4784a35770944308",
-      "title": "Cloud Field Engineer",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
-      "source": "Jobicy",
+      "excerpt": "Help global companies embrace the latest private cloud infrastructure, Linux and cloud native operations, and open source applications. Our team applies expert insights to real-world customer problems, enabling the enterprise adoption of Linux Ubuntu, OpenStack, Kubernetes and a",
+      "first_seen": "2026-12-30T23:37:02.221532+00:00",
+      "id": "4784a35770944308",
       "location": "Anywhere",
       "posted": "2026-12-30T19:50:24+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "excerpt": "Help global companies embrace the latest private cloud infrastructure, Linux and cloud native operations, and open source applications. Our team applies expert insights to real-world customer problems, enabling the enterprise adoption of Linux Ubuntu, OpenStack, Kubernetes and a",
-      "first_seen": "2026-12-30T23:37:02.221532+00:00"
+      "title": "Cloud Field Engineer",
+      "url": "https://jobicy.com/jobs/173561-cloud-field-engineer-2"
     },
     {
       "company": "NOUS AI, Inc.",
@@ -1193,20 +1234,20 @@
       "first_seen": "2026-12-24T18:43:00.178560+00:00"
     },
     {
-      "id": "413479e0a50fe8ac",
-      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
       "company": "CrowdStrike",
-      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
-      "source": "RemoteOK",
+      "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-",
+      "first_seen": "2026-12-24T10:17:00.444632+00:00",
+      "id": "413479e0a50fe8ac",
       "location": "Asia",
       "posted": "2026-12-23T04:40:22+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "RemoteOK",
       "tags": [
         "devops"
       ],
-      "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-",
-      "first_seen": "2026-12-24T10:17:00.444632+00:00"
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453"
     },
     {
       "id": "91f295861fe3e4e8",
@@ -1255,26 +1296,6 @@
       ],
       "excerpt": "Job Description â GCP Cloud Administrator Role Overview: Responsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization. Key Responsibilities: Manage and maint",
       "first_seen": "2026-12-24T01:27:17.259647+00:00"
-    },
-    {
-      "company": "micro1",
-      "excerpt": "Role Title: Senior Mechanical Design Engineer - Consumer Hardware Role Type: Contractor Location: Fully remote Opportunity Snapshot Pay: $90 -$155/hour Duration: Initial phase of 20 part packages; production phase to follow Location: Fully remote, no geographic restrictions You'l",
-      "first_seen": "2026-12-22T23:03:11.611112+00:00",
-      "id": "c1707c56c89f3f29",
-      "location": "Remote",
-      "posted": "2026-12-22T20:30:04+00:00",
-      "salary": "$90/hourly-$155/hourly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Hardware Engineer",
-        "Mechanical-Design-Engineer",
-        "Mechanical-Engineer",
-        "Mechanical-Product-Engineer",
-        "Design-Engineer"
-      ],
-      "title": "Senior Mechanical Design Engineer - Consumer Hardware",
-      "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api"
     },
     {
       "id": "83127a9f8822d544",
@@ -2010,24 +2031,6 @@
       ],
       "title": "Indonesian Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
       "url": "https://himalayas.app/companies/volga-partners/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api"
-    },
-    {
-      "company": "Lunavia",
-      "excerpt": "Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States URL: http://mylunavia.com AI Short Dramas | Direct Response Scripts | Meta Ads | Full-Time or Part-Time For every $1M your ads spend, you earn $10,000 to $30,000. AI dramas are where we're putting our spen",
-      "first_seen": "2026-12-17T19:44:23.922009+00:00",
-      "id": "cb08fcafed6f447f",
-      "location": "Anywhere in the World",
-      "posted": "2026-12-17T14:02:13+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "WeWorkRemotely",
-      "tags": [
-        "Sales and Marketing",
-        "Full-Time",
-        "Copywriting"
-      ],
-      "title": "AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses",
-      "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
     }
   ]
 }
