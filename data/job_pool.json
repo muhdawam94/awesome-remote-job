@@ -797,6 +797,27 @@
     "title": "Ubuntu Linux Kernel Test Engineer",
     "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer"
   },
+  "43c69fdaa91eb9ac": {
+    "company": "Santana Consulting GmbH",
+    "excerpt": "• Beschäftigungsart: Vollzeit • Standort: 100 % Remote I Hauptsitz Aschaffenburg I international • Abteilung/Kategorie: IT / Entwicklung • Gehalt:40.",
+    "first_seen": "2027-01-01T17:21:55.830503+00:00",
+    "id": "43c69fdaa91eb9ac",
+    "location": "Remote",
+    "posted": "2027-01-01T15:47:11+00:00",
+    "salary": "EUR 40k/annual-EUR 68k/annual",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "Front-End-Developer",
+      "Webflow-Developer",
+      "Frontend-Engineer",
+      "Web-Developer",
+      "Frontend-Development"
+    ],
+    "title": "Senior Frontend Developer (Webflow & Framer) (m/w/d)",
+    "url": "https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api"
+  },
   "43d3f241ac6f0119": {
     "company": "Dropbox",
     "excerpt": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already u",
@@ -1197,22 +1218,6 @@
     ],
     "title": "Senior Frontend Engineer",
     "url": "https://himalayas.app/companies/wego-pte-ltd/jobs/senior-frontend-engineer?utm_source=api"
-  },
-  "6a98c27b046a2760": {
-    "company": "Carrot",
-    "excerpt": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health s",
-    "first_seen": "2026-12-11T23:25:41.796207+00:00",
-    "id": "6a98c27b046a2760",
-    "location": "Anywhere",
-    "posted": "2026-12-11T12:45:46+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "Jobicy",
-    "tags": [
-      "Software Engineering"
-    ],
-    "title": "Software Engineer",
-    "url": "https://jobicy.com/jobs/168504-software-engineer-19"
   },
   "6d09409d73fa02e5": {
     "company": "Mindrift",
@@ -2092,6 +2097,25 @@
     ],
     "title": "Intermediate Backend Engineer",
     "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
+  "b8515c84502c2e22": {
+    "company": "micro1",
+    "excerpt": "Role Title: Godot Game Developer Role Type: Contractor Location: Remote micro1 is engaging Godot Game Developers to participate in a dynamic project for a valued customer, focusing on crafting engaging interactive experiences using the Godot engine.",
+    "first_seen": "2027-01-01T17:21:55.830503+00:00",
+    "id": "b8515c84502c2e22",
+    "location": "Remote",
+    "posted": "2027-01-01T14:20:22+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "Game-Developer",
+      "2D-Game-Developer",
+      "Godot-Developer"
+    ],
+    "title": "Godot Game Developer",
+    "url": "https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api"
   },
   "b905248a661ba25f": {
     "company": "Invisible Technologies",

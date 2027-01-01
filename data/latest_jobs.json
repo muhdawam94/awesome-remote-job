@@ -1,18 +1,58 @@
 {
-  "updated": "2027-01-01T06:49:40.375501+00:00",
+  "updated": "2027-01-01T17:21:55.830503+00:00",
   "count": 100,
   "new": 2,
   "jobs": [
     {
-      "id": "e3d033d052768255",
-      "title": "Lead Software Engineer",
-      "company": "Bjak",
-      "url": "https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api",
+      "id": "43c69fdaa91eb9ac",
+      "title": "Senior Frontend Developer (Webflow & Framer) (m/w/d)",
+      "company": "Santana Consulting GmbH",
+      "url": "https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api",
       "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2027-01-01T15:47:11+00:00",
+      "salary": "EUR 40k/annual-EUR 68k/annual",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Front-End-Developer",
+        "Webflow-Developer",
+        "Frontend-Engineer",
+        "Web-Developer",
+        "Frontend-Development"
+      ],
+      "excerpt": "• Beschäftigungsart: Vollzeit • Standort: 100 % Remote I Hauptsitz Aschaffenburg I international • Abteilung/Kategorie: IT / Entwicklung • Gehalt:40.",
+      "first_seen": "2027-01-01T17:21:55.830503+00:00"
+    },
+    {
+      "id": "b8515c84502c2e22",
+      "title": "Godot Game Developer",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2027-01-01T14:20:22+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Game-Developer",
+        "2D-Game-Developer",
+        "Godot-Developer"
+      ],
+      "excerpt": "Role Title: Godot Game Developer Role Type: Contractor Location: Remote micro1 is engaging Godot Game Developers to participate in a dynamic project for a valued customer, focusing on crafting engaging interactive experiences using the Godot engine.",
+      "first_seen": "2027-01-01T17:21:55.830503+00:00"
+    },
+    {
+      "company": "Bjak",
+      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+      "first_seen": "2027-01-01T06:49:40.375501+00:00",
+      "id": "e3d033d052768255",
       "location": "Indonesia",
       "posted": "2027-01-01T03:48:37+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Software-Developer",
@@ -28,19 +68,19 @@
         "Technical-Lead",
         "Principal-Software-Engineer"
       ],
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
-      "first_seen": "2027-01-01T06:49:40.375501+00:00"
+      "title": "Lead Software Engineer",
+      "url": "https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api"
     },
     {
-      "id": "ebad47623a231eac",
-      "title": "Product Manager - AI Finance",
       "company": "Bjak",
-      "url": "https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+      "first_seen": "2027-01-01T06:49:40.375501+00:00",
+      "id": "ebad47623a231eac",
       "location": "Indonesia",
       "posted": "2027-01-01T03:33:05+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Product",
         "AI-Product-Manager",
@@ -53,8 +93,8 @@
         "Digital-Finance-Product-Manager",
         "Product-Manager"
       ],
-      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
-      "first_seen": "2027-01-01T06:49:40.375501+00:00"
+      "title": "Product Manager - AI Finance",
+      "url": "https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api"
     },
     {
       "company": "micro1",
@@ -2008,38 +2048,6 @@
       ],
       "title": "Senior Software Engineer (Node.js/Python)",
       "url": "https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api"
-    },
-    {
-      "company": "Supabase",
-      "excerpt": "About the Role We are seeking a platform engineer to join our Compute team. This team owns the critical systems that power project provisioning, scaling, and the compute that our users rely on every day. You’ll work on the core platform that ensures Supabase can seamlessly scalea",
-      "first_seen": "2026-12-18T09:31:59.891156+00:00",
-      "id": "fe996648d72d7bef",
-      "location": "Anywhere",
-      "posted": "2026-12-18T02:30:41+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "title": "Platform Engineer - Compute",
-      "url": "https://jobicy.com/jobs/162979-platform-engineer-compute"
-    },
-    {
-      "company": "Udacity",
-      "excerpt": "About Us Udacity is now an Accenture company, and exciting things are happening! We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical tr",
-      "first_seen": "2026-12-18T09:31:59.891156+00:00",
-      "id": "55c426394da997ce",
-      "location": "APAC, EMEA, Canada, Europe, USA",
-      "posted": "2026-12-18T02:29:19+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Jobicy",
-      "tags": [
-        "Education & E-learning"
-      ],
-      "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
-      "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones"
     }
   ]
 }

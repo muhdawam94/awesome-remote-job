@@ -3,7 +3,7 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 01 Jan 2027 13:49 WIB  
+**Terakhir update:** 02 Jan 2027 00:21 WIB  
 **Baru:** 2 | **Total match:** 100  
 **Sumber:** remotive (9), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
@@ -15,15 +15,17 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Lead Software Engineer](https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:48 WIB |
-| NEW [Product Manager - AI Finance](https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:33 WIB |
+| NEW [Senior Frontend Developer (Webflow & Framer) (m/w/d)](https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api) | Santana Consulting GmbH | Remote | EUR 40k/annual-EUR 68k/annual | Himalayas | 01 Jan 22:47 WIB |
+| NEW [Godot Game Developer](https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api) | micro1 | Remote | - | Himalayas | 01 Jan 21:20 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Lead Software Engineer](https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:48 WIB |
-| NEW [Product Manager - AI Finance](https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:33 WIB |
+| NEW [Senior Frontend Developer (Webflow & Framer) (m/w/d)](https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api) | Santana Consulting GmbH | Remote | EUR 40k/annual-EUR 68k/annual | Himalayas | 01 Jan 22:47 WIB |
+| NEW [Godot Game Developer](https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api) | micro1 | Remote | - | Himalayas | 01 Jan 21:20 WIB |
+| [Lead Software Engineer](https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:48 WIB |
+| [Product Manager - AI Finance](https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:33 WIB |
 | [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 31 Dec 20:00 WIB |
 | [Production Support Engineer](https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api) | Hupo | Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam | - | Himalayas | 31 Dec 19:31 WIB |
 | [Software Engineer- Agentic AI & Integrations](https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2) | WIN Home Inspection | APAC | - | Jobicy | 31 Dec 08:52 WIB |
@@ -120,8 +122,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Engineering Manager, AI Platforms](https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api) | micro1 | Remote | $300k/annual-$450k/annual | Himalayas | 18 Dec 23:34 WIB |
 | [German Voice Actor - AI Trainer](https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 14:05 WIB |
 | [Senior Software Engineer (Node.js/Python)](https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api) | Opinov8 | Remote | - | Himalayas | 18 Dec 13:29 WIB |
-| [Platform Engineer - Compute](https://jobicy.com/jobs/162979-platform-engineer-compute) | Supabase | Anywhere | - | Jobicy | 18 Dec 09:30 WIB |
-| [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones) | Udacity | APAC, EMEA, Canada, Europe, USA | - | Jobicy | 18 Dec 09:29 WIB |
 
 ## Filter Aktif
 
