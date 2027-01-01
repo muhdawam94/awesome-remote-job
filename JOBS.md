@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 01 Jan 2027 04:23 WIB  
-**Baru:** 0 | **Total match:** 100  
+**Terakhir update:** 01 Jan 2027 13:49 WIB  
+**Baru:** 2 | **Total match:** 100  
 **Sumber:** remotive (9), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,12 +13,17 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-Belum ada lowongan baru pada pengecekan ini.
+| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
+| --- | --- | --- | --- | --- | --- |
+| NEW [Lead Software Engineer](https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:48 WIB |
+| NEW [Product Manager - AI Finance](https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:33 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| NEW [Lead Software Engineer](https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:48 WIB |
+| NEW [Product Manager - AI Finance](https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:33 WIB |
 | [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 31 Dec 20:00 WIB |
 | [Production Support Engineer](https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api) | Hupo | Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam | - | Himalayas | 31 Dec 19:31 WIB |
 | [Software Engineer- Agentic AI & Integrations](https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2) | WIN Home Inspection | APAC | - | Jobicy | 31 Dec 08:52 WIB |
@@ -117,8 +122,6 @@ Belum ada lowongan baru pada pengecekan ini.
 | [Senior Software Engineer (Node.js/Python)](https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api) | Opinov8 | Remote | - | Himalayas | 18 Dec 13:29 WIB |
 | [Platform Engineer - Compute](https://jobicy.com/jobs/162979-platform-engineer-compute) | Supabase | Anywhere | - | Jobicy | 18 Dec 09:30 WIB |
 | [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones) | Udacity | APAC, EMEA, Canada, Europe, USA | - | Jobicy | 18 Dec 09:29 WIB |
-| [Senior Software Engineer AI Enablement](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116) | NinjaOne | Remote | - | RemoteOK | 18 Dec 07:00 WIB |
-| [Indonesian Language \| Tax, Accounting & Auditing Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api) | Volga Partners | Indonesia | $18/hourly-$28/hourly | Himalayas | 18 Dec 05:30 WIB |
 
 ## Filter Aktif
 

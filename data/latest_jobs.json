@@ -1,8 +1,61 @@
 {
-  "updated": "2026-12-31T21:23:10.758947+00:00",
+  "updated": "2027-01-01T06:49:40.375501+00:00",
   "count": 100,
-  "new": 0,
+  "new": 2,
   "jobs": [
+    {
+      "id": "e3d033d052768255",
+      "title": "Lead Software Engineer",
+      "company": "Bjak",
+      "url": "https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api",
+      "source": "Himalayas",
+      "location": "Indonesia",
+      "posted": "2027-01-01T03:48:37+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Software-Developer",
+        "Lead-Software-Engineering",
+        "Senior-Lead-Software-Developer",
+        "Software-Development-Lead",
+        "Lead-Engineer",
+        "Java-Software-Engineer",
+        "Software-Engineering-Team-Lead",
+        "Engineering-Lead",
+        "Software-Engineer-Python",
+        "Software-Engineer",
+        "Technical-Lead",
+        "Principal-Software-Engineer"
+      ],
+      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+      "first_seen": "2027-01-01T06:49:40.375501+00:00"
+    },
+    {
+      "id": "ebad47623a231eac",
+      "title": "Product Manager - AI Finance",
+      "company": "Bjak",
+      "url": "https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api",
+      "source": "Himalayas",
+      "location": "Indonesia",
+      "posted": "2027-01-01T03:33:05+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Product",
+        "AI-Product-Manager",
+        "Product-Manager-AI-ML",
+        "Product-Manager-Financial-Products",
+        "Financial-Product-Manager",
+        "AI-ML-Product-Manager",
+        "Fintech-Product-Manager",
+        "Finance-Product-Management",
+        "Digital-Finance-Product-Manager",
+        "Product-Manager"
+      ],
+      "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+      "first_seen": "2027-01-01T06:49:40.375501+00:00"
+    },
     {
       "company": "micro1",
       "excerpt": "Role Title: Senior Mechanical Design Engineer - Consumer Hardware Role Type: Contractor Location: Fully remote Opportunity Snapshot Pay: $90 -$155/hour Duration: Initial phase of 20 part packages; production phase to follow Location: Fully remote, no geographic restrictions You'l",
@@ -1250,36 +1303,36 @@
       "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453"
     },
     {
-      "id": "91f295861fe3e4e8",
-      "title": "Senior Staff Software Engineer (R14418)",
       "company": "Oportun",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
-      "source": "RemoteOK",
+      "excerpt": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
+      "first_seen": "2026-12-24T10:17:00.444632+00:00",
+      "id": "91f295861fe3e4e8",
       "location": "Asia",
       "posted": "2026-12-23T02:40:22+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "RemoteOK",
       "tags": [
         "programming"
       ],
-      "excerpt": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
-      "first_seen": "2026-12-24T10:17:00.444632+00:00"
+      "title": "Senior Staff Software Engineer (R14418)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447"
     },
     {
-      "id": "06da97f3902b2a17",
-      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
       "company": "Broadcom",
-      "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
-      "source": "RemoteOK",
+      "excerpt": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retenti",
+      "first_seen": "2026-12-24T01:27:17.259647+00:00",
+      "id": "06da97f3902b2a17",
       "location": "Asia",
       "posted": "2026-12-22T23:20:21+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "RemoteOK",
       "tags": [
         "devops"
       ],
-      "excerpt": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retenti",
-      "first_seen": "2026-12-24T01:27:17.259647+00:00"
+      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438"
     },
     {
       "company": "Rackspace",
@@ -1987,50 +2040,6 @@
       ],
       "title": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
       "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones"
-    },
-    {
-      "company": "NinjaOne",
-      "excerpt": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and",
-      "first_seen": "2026-12-19T05:07:17.291474+00:00",
-      "id": "b184a886a0330a64",
-      "location": "Remote",
-      "posted": "2026-12-18T00:00:40+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "RemoteOK",
-      "tags": [
-        "dev",
-        "design",
-        "customer support",
-        "exec",
-        "senior",
-        "ops",
-        "engineer",
-        "digital nomad"
-      ],
-      "title": "Senior Software Engineer AI Enablement",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116"
-    },
-    {
-      "company": "Volga Partners",
-      "excerpt": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming",
-      "first_seen": "2026-12-18T00:32:02.320479+00:00",
-      "id": "8fb793ca889f62a0",
-      "location": "Indonesia",
-      "posted": "2026-12-17T22:30:04+00:00",
-      "salary": "$18/hourly-$28/hourly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Finance",
-        "Accounting-Audit-and-Tax-Professional",
-        "Tax-Specialist",
-        "Accounting-Specialist",
-        "Auditor",
-        "Tax-Accountant"
-      ],
-      "title": "Indonesian Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
-      "url": "https://himalayas.app/companies/volga-partners/jobs/indonesian-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api"
     }
   ]
 }

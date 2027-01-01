@@ -1100,27 +1100,6 @@
     "title": "AI Safety Evaluator – Spanish (Mexico)",
     "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api"
   },
-  "571ed07fd2b8301d": {
-    "company": "Juakali",
-    "excerpt": "This is a remote position. Who are we? We are Juakali, a FinTech start-up providing a platform for the microfinance lending market.",
-    "first_seen": "2026-12-11T05:51:40.033630+00:00",
-    "id": "571ed07fd2b8301d",
-    "location": "Remote",
-    "posted": "2026-12-11T03:58:00+00:00",
-    "salary": "",
-    "salary_min_usd": null,
-    "source": "Himalayas",
-    "tags": [
-      "Developer",
-      "DevOps-Engineer",
-      "Cloud-Engineer",
-      "Site-Reliability-Engineer",
-      "Platform-Engineer",
-      "Software-Engineer"
-    ],
-    "title": "Senior DevOps Engineer",
-    "url": "https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api"
-  },
   "59f7f1abff53a4de": {
     "company": "Deccan AI",
     "excerpt": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native German speakers currently residing in Budapest, Hungary.",
@@ -2217,32 +2196,6 @@
     "title": "Senior Engineering Manager, AI Foundations",
     "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
-  "c110175d442f37e1": {
-    "company": "micro1",
-    "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Media Programmers to contribute to a project focused on improving advanced AI systems.",
-    "first_seen": "2026-12-11T05:51:40.033630+00:00",
-    "id": "c110175d442f37e1",
-    "location": "Remote",
-    "posted": "2026-12-11T03:20:34+00:00",
-    "salary": "$60/hourly-$120/hourly",
-    "salary_min_usd": null,
-    "source": "Himalayas",
-    "tags": [
-      "Developer",
-      "Multimedia-Developer",
-      "Multimedia-Software-Engineer",
-      "Media-Software-Engineer",
-      "Multimedia-Engineer",
-      "Media-Systems-Engineer",
-      "Audio-Visual-Programming-Jobs",
-      "Multimedia-Solutions-Developer",
-      "Programmer",
-      "Software-Developer",
-      "Application-Developer"
-    ],
-    "title": "Media Programmer (Audio, Video, Graphics & 3D)",
-    "url": "https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api"
-  },
   "c1707c56c89f3f29": {
     "company": "micro1",
     "excerpt": "Role Title: Senior Mechanical Design Engineer - Consumer Hardware Role Type: Contractor Location: Fully remote Opportunity Snapshot Pay: $90 -$155/hour Duration: Initial phase of 20 part packages; production phase to follow Location: Fully remote, no geographic restrictions You'l",
@@ -2548,6 +2501,34 @@
     "title": "Solution Architect – AI / GenAI (Salesforce / ServiceNow)",
     "url": "https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow"
   },
+  "e3d033d052768255": {
+    "company": "Bjak",
+    "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+    "first_seen": "2027-01-01T06:49:40.375501+00:00",
+    "id": "e3d033d052768255",
+    "location": "Indonesia",
+    "posted": "2027-01-01T03:48:37+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Developer",
+      "Software-Developer",
+      "Lead-Software-Engineering",
+      "Senior-Lead-Software-Developer",
+      "Software-Development-Lead",
+      "Lead-Engineer",
+      "Java-Software-Engineer",
+      "Software-Engineering-Team-Lead",
+      "Engineering-Lead",
+      "Software-Engineer-Python",
+      "Software-Engineer",
+      "Technical-Lead",
+      "Principal-Software-Engineer"
+    ],
+    "title": "Lead Software Engineer",
+    "url": "https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api"
+  },
   "e4f5c405cef6a470": {
     "company": "G2i Inc.",
     "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in graphics, media and signal processing.",
@@ -2591,6 +2572,31 @@
     ],
     "title": "Native Indonesian Speakers for AI Training",
     "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-indonesian-speakers-for-ai-training-9715256753?utm_source=api"
+  },
+  "ebad47623a231eac": {
+    "company": "Bjak",
+    "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+    "first_seen": "2027-01-01T06:49:40.375501+00:00",
+    "id": "ebad47623a231eac",
+    "location": "Indonesia",
+    "posted": "2027-01-01T03:33:05+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Himalayas",
+    "tags": [
+      "Product",
+      "AI-Product-Manager",
+      "Product-Manager-AI-ML",
+      "Product-Manager-Financial-Products",
+      "Financial-Product-Manager",
+      "AI-ML-Product-Manager",
+      "Fintech-Product-Manager",
+      "Finance-Product-Management",
+      "Digital-Finance-Product-Manager",
+      "Product-Manager"
+    ],
+    "title": "Product Manager - AI Finance",
+    "url": "https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api"
   },
   "ed497783dbb6996d": {
     "company": "Syneos Health",
