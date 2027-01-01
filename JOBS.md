@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 02 Jan 2027 00:21 WIB  
-**Baru:** 2 | **Total match:** 100  
+**Terakhir update:** 02 Jan 2027 06:34 WIB  
+**Baru:** 0 | **Total match:** 100  
 **Sumber:** remotive (9), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,17 +13,14 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
-| --- | --- | --- | --- | --- | --- |
-| NEW [Senior Frontend Developer (Webflow & Framer) (m/w/d)](https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api) | Santana Consulting GmbH | Remote | EUR 40k/annual-EUR 68k/annual | Himalayas | 01 Jan 22:47 WIB |
-| NEW [Godot Game Developer](https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api) | micro1 | Remote | - | Himalayas | 01 Jan 21:20 WIB |
+Belum ada lowongan baru pada pengecekan ini.
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [Senior Frontend Developer (Webflow & Framer) (m/w/d)](https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api) | Santana Consulting GmbH | Remote | EUR 40k/annual-EUR 68k/annual | Himalayas | 01 Jan 22:47 WIB |
-| NEW [Godot Game Developer](https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api) | micro1 | Remote | - | Himalayas | 01 Jan 21:20 WIB |
+| [Senior Frontend Developer (Webflow & Framer) (m/w/d)](https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api) | Santana Consulting GmbH | Remote | EUR 40k/annual-EUR 68k/annual | Himalayas | 01 Jan 22:47 WIB |
+| [Godot Game Developer](https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api) | micro1 | Remote | - | Himalayas | 01 Jan 21:20 WIB |
 | [Lead Software Engineer](https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:48 WIB |
 | [Product Manager - AI Finance](https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:33 WIB |
 | [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 31 Dec 20:00 WIB |

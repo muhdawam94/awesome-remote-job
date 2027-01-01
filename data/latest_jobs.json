@@ -1,18 +1,18 @@
 {
-  "updated": "2027-01-01T17:21:55.830503+00:00",
+  "updated": "2027-01-01T23:34:24.042207+00:00",
   "count": 100,
-  "new": 2,
+  "new": 0,
   "jobs": [
     {
-      "id": "43c69fdaa91eb9ac",
-      "title": "Senior Frontend Developer (Webflow & Framer) (m/w/d)",
       "company": "Santana Consulting GmbH",
-      "url": "https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "• Beschäftigungsart: Vollzeit • Standort: 100 % Remote I Hauptsitz Aschaffenburg I international • Abteilung/Kategorie: IT / Entwicklung • Gehalt:40.",
+      "first_seen": "2027-01-01T17:21:55.830503+00:00",
+      "id": "43c69fdaa91eb9ac",
       "location": "Remote",
       "posted": "2027-01-01T15:47:11+00:00",
       "salary": "EUR 40k/annual-EUR 68k/annual",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Front-End-Developer",
@@ -21,27 +21,27 @@
         "Web-Developer",
         "Frontend-Development"
       ],
-      "excerpt": "• Beschäftigungsart: Vollzeit • Standort: 100 % Remote I Hauptsitz Aschaffenburg I international • Abteilung/Kategorie: IT / Entwicklung • Gehalt:40.",
-      "first_seen": "2027-01-01T17:21:55.830503+00:00"
+      "title": "Senior Frontend Developer (Webflow & Framer) (m/w/d)",
+      "url": "https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api"
     },
     {
-      "id": "b8515c84502c2e22",
-      "title": "Godot Game Developer",
       "company": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "Role Title: Godot Game Developer Role Type: Contractor Location: Remote micro1 is engaging Godot Game Developers to participate in a dynamic project for a valued customer, focusing on crafting engaging interactive experiences using the Godot engine.",
+      "first_seen": "2027-01-01T17:21:55.830503+00:00",
+      "id": "b8515c84502c2e22",
       "location": "Remote",
       "posted": "2027-01-01T14:20:22+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Developer",
         "Game-Developer",
         "2D-Game-Developer",
         "Godot-Developer"
       ],
-      "excerpt": "Role Title: Godot Game Developer Role Type: Contractor Location: Remote micro1 is engaging Godot Game Developers to participate in a dynamic project for a valued customer, focusing on crafting engaging interactive experiences using the Godot engine.",
-      "first_seen": "2027-01-01T17:21:55.830503+00:00"
+      "title": "Godot Game Developer",
+      "url": "https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api"
     },
     {
       "company": "Bjak",
