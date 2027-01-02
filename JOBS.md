@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 02 Jan 2027 13:05 WIB  
-**Baru:** 3 | **Total match:** 100  
+**Terakhir update:** 02 Jan 2027 20:38 WIB  
+**Baru:** 1 | **Total match:** 100  
 **Sumber:** remotive (9), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -15,24 +15,23 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
-| NEW [E-commerce & Operations Specialist (Shopify & AI)](https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs) | Dr. Dobias Healing Solutions Inc. | Anywhere in the World | - | WeWorkRemotely | 02 Jan 07:39 WIB |
-| NEW [Sr. Security Operations Manager](https://jobicy.com/jobs/174452-sr-security-operations-manager-2) | Carrot | Anywhere | - | Jobicy | 02 Jan 07:07 WIB |
-| NEW [AWS Data Engineer (Senior) (Freelancer)](https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer) | Mactores | APAC | - | Jobicy | 02 Jan 05:41 WIB |
+| NEW [Cloudflare Security Engineer, Asia](https://himalayas.app/companies/vigilbase/jobs/cloudflare-security-engineer-asia?utm_source=api) | Vigilbase | Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Jap | - | Himalayas | 02 Jan 19:07 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 02 Jan 20:00 WIB |
+| NEW [Cloudflare Security Engineer, Asia](https://himalayas.app/companies/vigilbase/jobs/cloudflare-security-engineer-asia?utm_source=api) | Vigilbase | Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Jap | - | Himalayas | 02 Jan 19:07 WIB |
 | [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-5635704373?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 02 Jan 09:31 WIB |
 | [Medical Lab Report Holder - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-314111490?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 02 Jan 08:11 WIB |
-| NEW [E-commerce & Operations Specialist (Shopify & AI)](https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs) | Dr. Dobias Healing Solutions Inc. | Anywhere in the World | - | WeWorkRemotely | 02 Jan 07:39 WIB |
-| NEW [Sr. Security Operations Manager](https://jobicy.com/jobs/174452-sr-security-operations-manager-2) | Carrot | Anywhere | - | Jobicy | 02 Jan 07:07 WIB |
-| NEW [AWS Data Engineer (Senior) (Freelancer)](https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer) | Mactores | APAC | - | Jobicy | 02 Jan 05:41 WIB |
+| [E-commerce & Operations Specialist (Shopify & AI)](https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs) | Dr. Dobias Healing Solutions Inc. | Anywhere in the World | - | WeWorkRemotely | 02 Jan 07:39 WIB |
+| [Sr. Security Operations Manager](https://jobicy.com/jobs/174452-sr-security-operations-manager-2) | Carrot | Anywhere | - | Jobicy | 02 Jan 07:07 WIB |
+| [AWS Data Engineer (Senior) (Freelancer)](https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer) | Mactores | APAC | - | Jobicy | 02 Jan 05:41 WIB |
 | [Senior Frontend Developer (Webflow & Framer) (m/w/d)](https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api) | Santana Consulting GmbH | Remote | EUR 40k/annual-EUR 68k/annual | Himalayas | 01 Jan 22:47 WIB |
 | [Godot Game Developer](https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api) | micro1 | Remote | - | Himalayas | 01 Jan 21:20 WIB |
 | [Lead Software Engineer](https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:48 WIB |
 | [Product Manager - AI Finance](https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:33 WIB |
-| [Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api) | micro1 | Remote | $90/hourly-$155/hourly | Himalayas | 31 Dec 20:00 WIB |
 | [Production Support Engineer](https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api) | Hupo | Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam | - | Himalayas | 31 Dec 19:31 WIB |
 | [Software Engineer- Agentic AI & Integrations](https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2) | WIN Home Inspection | APAC | - | Jobicy | 31 Dec 08:52 WIB |
 | [Cloud Field Engineer](https://jobicy.com/jobs/173561-cloud-field-engineer-2) | Canonical | Anywhere | - | Jobicy | 31 Dec 02:50 WIB |
@@ -122,7 +121,6 @@ lalu difilter sesuai profil di `config/job-search.json`.
 | [Azure Cloud Engineer I](https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280) | Rackspace | Asia | - | RemoteOK | 19 Dec 18:20 WIB |
 | [Senior Solutions Architect, APJ](https://jobicy.com/jobs/163151-senior-solutions-architect-apj) | Temporal Technologies | APAC | - | Jobicy | 19 Dec 09:49 WIB |
 | [Entry-Level Remote Job - Generative AI Content Reviewer](https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api) | Rise Data Labs | Remote | - | Himalayas | 19 Dec 02:31 WIB |
-| [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
 
 ## Filter Aktif
 

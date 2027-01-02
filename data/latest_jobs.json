@@ -1,8 +1,49 @@
 {
-  "updated": "2027-01-02T06:05:08.250189+00:00",
+  "updated": "2027-01-02T13:38:53.601819+00:00",
   "count": 100,
-  "new": 3,
+  "new": 1,
   "jobs": [
+    {
+      "id": "c1707c56c89f3f29",
+      "title": "Senior Mechanical Design Engineer - Consumer Hardware",
+      "company": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api",
+      "source": "Himalayas",
+      "location": "Remote",
+      "posted": "2027-01-02T13:00:04+00:00",
+      "salary": "$90/hourly-$155/hourly",
+      "salary_min_usd": null,
+      "tags": [
+        "Hardware Engineer",
+        "Mechanical-Design-Engineer",
+        "Mechanical-Engineer",
+        "Mechanical-Product-Engineer",
+        "Design-Engineer"
+      ],
+      "excerpt": "Role Title: Senior Mechanical Design Engineer - Consumer Hardware Role Type: Contractor Location: Fully remote Opportunity Snapshot Pay: $90 -$155/hour Duration: Initial phase of 20 part packages; production phase to follow Location: Fully remote, no geographic restrictions You'l",
+      "first_seen": "2026-12-22T23:03:11.611112+00:00"
+    },
+    {
+      "id": "2148bcfbb360cbae",
+      "title": "Cloudflare Security Engineer, Asia",
+      "company": "Vigilbase",
+      "url": "https://himalayas.app/companies/vigilbase/jobs/cloudflare-security-engineer-asia?utm_source=api",
+      "source": "Himalayas",
+      "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Jap",
+      "posted": "2027-01-02T12:07:12+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Developer",
+        "Security-Engineer",
+        "Cloud-Security-Engineer",
+        "Network-Security-Engineer",
+        "Security-Operations-Engineer",
+        "Technical-Implementation-Engineer"
+      ],
+      "excerpt": "Vigilbase sets up, runs and protects Cloudflare for companies that depend on their websites, apps and networks.",
+      "first_seen": "2027-01-02T13:38:53.601819+00:00"
+    },
     {
       "id": "3e91b2e9d1e080eb",
       "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
@@ -23,23 +64,23 @@
       "first_seen": "2026-12-13T05:57:15.276613+00:00"
     },
     {
-      "id": "6d09409d73fa02e5",
-      "title": "Medical Lab Report Holder - Freelance AI Data Contributor",
       "company": "Mindrift",
-      "url": "https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-314111490?utm_source=api",
-      "source": "Himalayas",
+      "excerpt": "What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card.",
+      "first_seen": "2026-12-07T02:32:31.810456+00:00",
+      "id": "6d09409d73fa02e5",
       "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
       "posted": "2027-01-02T01:11:40+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Himalayas",
       "tags": [
         "Medical-Data-Contributor",
         "AI-Data-Contributor",
         "Data-Contributor",
         "Data-Collection-Specialist"
       ],
-      "excerpt": "What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card.",
-      "first_seen": "2026-12-07T02:32:31.810456+00:00"
+      "title": "Medical Lab Report Holder - Freelance AI Data Contributor",
+      "url": "https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-314111490?utm_source=api"
     },
     {
       "id": "5be819be1beeaa8c",
@@ -59,36 +100,36 @@
       "first_seen": "2027-01-02T06:05:08.250189+00:00"
     },
     {
-      "id": "491ecd3c279d46b3",
-      "title": "Sr. Security Operations Manager",
       "company": "Carrot",
-      "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
-      "source": "Jobicy",
+      "excerpt": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health s",
+      "first_seen": "2027-01-02T06:05:08.250189+00:00",
+      "id": "491ecd3c279d46b3",
       "location": "Anywhere",
       "posted": "2027-01-02T00:07:57+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Cybersecurity"
       ],
-      "excerpt": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health s",
-      "first_seen": "2027-01-02T06:05:08.250189+00:00"
+      "title": "Sr. Security Operations Manager",
+      "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2"
     },
     {
-      "id": "61c6853e9559b1b2",
-      "title": "AWS Data Engineer (Senior) (Freelancer)",
       "company": "Mactores",
-      "url": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer",
-      "source": "Jobicy",
+      "excerpt": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery is built on Aedeon, t",
+      "first_seen": "2027-01-02T06:05:08.250189+00:00",
+      "id": "61c6853e9559b1b2",
       "location": "APAC",
       "posted": "2027-01-01T22:41:23+00:00",
       "salary": "",
       "salary_min_usd": null,
+      "source": "Jobicy",
       "tags": [
         "Data Science & Analytics"
       ],
-      "excerpt": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery is built on Aedeon, t",
-      "first_seen": "2027-01-02T06:05:08.250189+00:00"
+      "title": "AWS Data Engineer (Senior) (Freelancer)",
+      "url": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer"
     },
     {
       "company": "Santana Consulting GmbH",
@@ -182,26 +223,6 @@
       ],
       "title": "Product Manager - AI Finance",
       "url": "https://himalayas.app/companies/bjak/jobs/product-manager-ai-finance-802343519?utm_source=api"
-    },
-    {
-      "company": "micro1",
-      "excerpt": "Role Title: Senior Mechanical Design Engineer - Consumer Hardware Role Type: Contractor Location: Fully remote Opportunity Snapshot Pay: $90 -$155/hour Duration: Initial phase of 20 part packages; production phase to follow Location: Fully remote, no geographic restrictions You'l",
-      "first_seen": "2026-12-22T23:03:11.611112+00:00",
-      "id": "c1707c56c89f3f29",
-      "location": "Remote",
-      "posted": "2026-12-31T13:00:03+00:00",
-      "salary": "$90/hourly-$155/hourly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Hardware Engineer",
-        "Mechanical-Design-Engineer",
-        "Mechanical-Engineer",
-        "Mechanical-Product-Engineer",
-        "Design-Engineer"
-      ],
-      "title": "Senior Mechanical Design Engineer - Consumer Hardware",
-      "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api"
     },
     {
       "company": "Hupo",
@@ -2006,28 +2027,6 @@
       ],
       "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
       "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api"
-    },
-    {
-      "company": "Invisible Technologies",
-      "excerpt": "Are you a current or former law enforcement professional interested in helping shape the future of AI?",
-      "first_seen": "2026-12-18T17:42:41.518498+00:00",
-      "id": "b905248a661ba25f",
-      "location": "Remote",
-      "posted": "2026-12-18T16:57:38+00:00",
-      "salary": "$6/hourly-$65/hourly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Data Science",
-        "Law-Enforcement",
-        "Police-Officer",
-        "Detective",
-        "Criminal-Investigation",
-        "AI-Training",
-        "Public-Safety"
-      ],
-      "title": "Detective & Police Officers - Freelance AI Trainer Project",
-      "url": "https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api"
     }
   ]
 }
