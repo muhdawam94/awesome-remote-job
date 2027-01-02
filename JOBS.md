@@ -3,8 +3,8 @@
 Daftar lowongan remote yang diambil otomatis dari beberapa job board,
 lalu difilter sesuai profil di `config/job-search.json`.
 
-**Terakhir update:** 02 Jan 2027 06:34 WIB  
-**Baru:** 0 | **Total match:** 100  
+**Terakhir update:** 02 Jan 2027 13:05 WIB  
+**Baru:** 3 | **Total match:** 100  
 **Sumber:** remotive (9), remoteok (100), jobicy (100), himalayas (200), weworkremotely (100)
 
 > Mau ubah lowongan yang dicari? Edit `config/job-search.json`
@@ -13,12 +13,21 @@ lalu difilter sesuai profil di `config/job-search.json`.
 
 ## Baru
 
-Belum ada lowongan baru pada pengecekan ini.
+| Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
+| --- | --- | --- | --- | --- | --- |
+| NEW [E-commerce & Operations Specialist (Shopify & AI)](https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs) | Dr. Dobias Healing Solutions Inc. | Anywhere in the World | - | WeWorkRemotely | 02 Jan 07:39 WIB |
+| NEW [Sr. Security Operations Manager](https://jobicy.com/jobs/174452-sr-security-operations-manager-2) | Carrot | Anywhere | - | Jobicy | 02 Jan 07:07 WIB |
+| NEW [AWS Data Engineer (Senior) (Freelancer)](https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer) | Mactores | APAC | - | Jobicy | 02 Jan 05:41 WIB |
 
 ## Semua Match
 
 | Lowongan | Perusahaan | Lokasi | Gaji | Sumber | Diposting |
 | --- | --- | --- | --- | --- | --- |
+| [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-5635704373?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 02 Jan 09:31 WIB |
+| [Medical Lab Report Holder - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-314111490?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 02 Jan 08:11 WIB |
+| NEW [E-commerce & Operations Specialist (Shopify & AI)](https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs) | Dr. Dobias Healing Solutions Inc. | Anywhere in the World | - | WeWorkRemotely | 02 Jan 07:39 WIB |
+| NEW [Sr. Security Operations Manager](https://jobicy.com/jobs/174452-sr-security-operations-manager-2) | Carrot | Anywhere | - | Jobicy | 02 Jan 07:07 WIB |
+| NEW [AWS Data Engineer (Senior) (Freelancer)](https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer) | Mactores | APAC | - | Jobicy | 02 Jan 05:41 WIB |
 | [Senior Frontend Developer (Webflow & Framer) (m/w/d)](https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api) | Santana Consulting GmbH | Remote | EUR 40k/annual-EUR 68k/annual | Himalayas | 01 Jan 22:47 WIB |
 | [Godot Game Developer](https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api) | micro1 | Remote | - | Himalayas | 01 Jan 21:20 WIB |
 | [Lead Software Engineer](https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8908894955?utm_source=api) | Bjak | Indonesia | - | Himalayas | 01 Jan 10:48 WIB |
@@ -110,15 +119,10 @@ Belum ada lowongan baru pada pengecekan ini.
 | [Software Engineer \| Global, Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract?utm_source=api) | Xperteez Technology | Remote | $50/hourly-$100/hourly | Himalayas | 20 Dec 09:12 WIB |
 | [AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd](https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api) | Elvoro | Remote | - | Himalayas | 20 Dec 09:12 WIB |
 | [Python Coding AI Trainer](https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Code4AI | Anywhere in the World | - | WeWorkRemotely | 20 Dec 02:09 WIB |
-| [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api) | Mindrift | Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom | - | Himalayas | 19 Dec 20:44 WIB |
 | [Azure Cloud Engineer I](https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280) | Rackspace | Asia | - | RemoteOK | 19 Dec 18:20 WIB |
 | [Senior Solutions Architect, APJ](https://jobicy.com/jobs/163151-senior-solutions-architect-apj) | Temporal Technologies | APAC | - | Jobicy | 19 Dec 09:49 WIB |
 | [Entry-Level Remote Job - Generative AI Content Reviewer](https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api) | Rise Data Labs | Remote | - | Himalayas | 19 Dec 02:31 WIB |
 | [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 23:57 WIB |
-| [Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$20/hourly | Himalayas | 18 Dec 23:57 WIB |
-| [Engineering Manager, AI Platforms](https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api) | micro1 | Remote | $300k/annual-$450k/annual | Himalayas | 18 Dec 23:34 WIB |
-| [German Voice Actor - AI Trainer](https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api) | Invisible Technologies | Remote | $6/hourly-$65/hourly | Himalayas | 18 Dec 14:05 WIB |
-| [Senior Software Engineer (Node.js/Python)](https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api) | Opinov8 | Remote | - | Himalayas | 18 Dec 13:29 WIB |
 
 ## Filter Aktif
 

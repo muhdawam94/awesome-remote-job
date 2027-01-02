@@ -729,17 +729,18 @@
     "first_seen": "2026-12-13T05:57:15.276613+00:00",
     "id": "3e91b2e9d1e080eb",
     "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
-    "posted": "2026-12-19T13:44:27+00:00",
+    "posted": "2027-01-02T02:31:20+00:00",
     "salary": "",
     "salary_min_usd": null,
     "source": "Himalayas",
     "tags": [
+      "Data Science",
       "AI-Data-Contributor",
-      "Data-Contributor",
-      "Medical-Data-Contributor"
+      "Data-Annotator",
+      "Data-Contributor"
     ],
     "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
-    "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api"
+    "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-5635704373?utm_source=api"
   },
   "3fb660845ca17708": {
     "company": "G2i Inc.",
@@ -996,6 +997,22 @@
     "title": "Mobile App Developer",
     "url": "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api"
   },
+  "491ecd3c279d46b3": {
+    "company": "Carrot",
+    "excerpt": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health s",
+    "first_seen": "2027-01-02T06:05:08.250189+00:00",
+    "id": "491ecd3c279d46b3",
+    "location": "Anywhere",
+    "posted": "2027-01-02T00:07:57+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "title": "Sr. Security Operations Manager",
+    "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2"
+  },
   "4b8c917034c6b53f": {
     "company": "WIN Home Inspection",
     "excerpt": "ABOUT THE PYTHON DATA ENGINEER ROLE: We are looking for a skilled Python Data Engineer to join our team and work on building high-performance applications and scalable data solutions. In this role, you will be responsible for designing, developing, and maintaining robust Python-b",
@@ -1161,6 +1178,23 @@
     "title": "Senior Microsoft Power BI Developer",
     "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
   },
+  "5be819be1beeaa8c": {
+    "company": "Dr. Dobias Healing Solutions Inc.",
+    "excerpt": "Headquarters: Canada URL: https://peterdobias.com Dr. Dobias Healing Solutions makes top-rated natural supplements and products for dogs (and the people who love them), backed by an outstanding reputation and thousands of five-star customer reviews. We're a small, organized, dog-",
+    "first_seen": "2027-01-02T06:05:08.250189+00:00",
+    "id": "5be819be1beeaa8c",
+    "location": "Anywhere in the World",
+    "posted": "2027-01-02T00:39:59+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "WeWorkRemotely",
+    "tags": [
+      "Management and Finance",
+      "Full-Time"
+    ],
+    "title": "E-commerce & Operations Specialist (Shopify & AI)",
+    "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
   "5d6b685768502d9b": {
     "company": "Rackspace",
     "excerpt": "Headquarters: IND-Work from Home-Remote • Requires working knowledge and experience in own job discipline and broadens capabilities • Continues to build knowledge of the company, processes and customers • Performs a range of assignments related to job discipline • Uses prescribed",
@@ -1199,6 +1233,22 @@
     "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api"
   },
+  "61c6853e9559b1b2": {
+    "company": "Mactores",
+    "excerpt": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery is built on Aedeon, t",
+    "first_seen": "2027-01-02T06:05:08.250189+00:00",
+    "id": "61c6853e9559b1b2",
+    "location": "APAC",
+    "posted": "2027-01-01T22:41:23+00:00",
+    "salary": "",
+    "salary_min_usd": null,
+    "source": "Jobicy",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "title": "AWS Data Engineer (Senior) (Freelancer)",
+    "url": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer"
+  },
   "64eb94a3b602a0d6": {
     "company": "Wego Pte Ltd",
     "excerpt": "About WegoPro WegoPro is the business travel platform built for modern companies.",
@@ -1224,18 +1274,19 @@
     "excerpt": "What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card.",
     "first_seen": "2026-12-07T02:32:31.810456+00:00",
     "id": "6d09409d73fa02e5",
-    "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom, United States",
-    "posted": "2026-12-13T03:18:10+00:00",
+    "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
+    "posted": "2027-01-02T01:11:40+00:00",
     "salary": "",
     "salary_min_usd": null,
     "source": "Himalayas",
     "tags": [
+      "Medical-Data-Contributor",
       "AI-Data-Contributor",
-      "AI-Data-Annotator",
+      "Data-Contributor",
       "Data-Collection-Specialist"
     ],
     "title": "Medical Lab Report Holder - Freelance AI Data Contributor",
-    "url": "https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-535443727?utm_source=api"
+    "url": "https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-314111490?utm_source=api"
   },
   "6fc7459b79680ad7": {
     "company": "RevenueCat",

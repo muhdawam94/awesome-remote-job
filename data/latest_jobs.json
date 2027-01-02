@@ -1,8 +1,95 @@
 {
-  "updated": "2027-01-01T23:34:24.042207+00:00",
+  "updated": "2027-01-02T06:05:08.250189+00:00",
   "count": 100,
-  "new": 0,
+  "new": 3,
   "jobs": [
+    {
+      "id": "3e91b2e9d1e080eb",
+      "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
+      "company": "Mindrift",
+      "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-5635704373?utm_source=api",
+      "source": "Himalayas",
+      "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
+      "posted": "2027-01-02T02:31:20+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science",
+        "AI-Data-Contributor",
+        "Data-Annotator",
+        "Data-Contributor"
+      ],
+      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
+      "first_seen": "2026-12-13T05:57:15.276613+00:00"
+    },
+    {
+      "id": "6d09409d73fa02e5",
+      "title": "Medical Lab Report Holder - Freelance AI Data Contributor",
+      "company": "Mindrift",
+      "url": "https://himalayas.app/companies/mindrift/jobs/medical-lab-report-holder-freelance-ai-data-contributor-314111490?utm_source=api",
+      "source": "Himalayas",
+      "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
+      "posted": "2027-01-02T01:11:40+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Medical-Data-Contributor",
+        "AI-Data-Contributor",
+        "Data-Contributor",
+        "Data-Collection-Specialist"
+      ],
+      "excerpt": "What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card.",
+      "first_seen": "2026-12-07T02:32:31.810456+00:00"
+    },
+    {
+      "id": "5be819be1beeaa8c",
+      "title": "E-commerce & Operations Specialist (Shopify & AI)",
+      "company": "Dr. Dobias Healing Solutions Inc.",
+      "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "posted": "2027-01-02T00:39:59+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Management and Finance",
+        "Full-Time"
+      ],
+      "excerpt": "Headquarters: Canada URL: https://peterdobias.com Dr. Dobias Healing Solutions makes top-rated natural supplements and products for dogs (and the people who love them), backed by an outstanding reputation and thousands of five-star customer reviews. We're a small, organized, dog-",
+      "first_seen": "2027-01-02T06:05:08.250189+00:00"
+    },
+    {
+      "id": "491ecd3c279d46b3",
+      "title": "Sr. Security Operations Manager",
+      "company": "Carrot",
+      "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
+      "source": "Jobicy",
+      "location": "Anywhere",
+      "posted": "2027-01-02T00:07:57+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Cybersecurity"
+      ],
+      "excerpt": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health s",
+      "first_seen": "2027-01-02T06:05:08.250189+00:00"
+    },
+    {
+      "id": "61c6853e9559b1b2",
+      "title": "AWS Data Engineer (Senior) (Freelancer)",
+      "company": "Mactores",
+      "url": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer",
+      "source": "Jobicy",
+      "location": "APAC",
+      "posted": "2027-01-01T22:41:23+00:00",
+      "salary": "",
+      "salary_min_usd": null,
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "excerpt": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery is built on Aedeon, t",
+      "first_seen": "2027-01-02T06:05:08.250189+00:00"
+    },
     {
       "company": "Santana Consulting GmbH",
       "excerpt": "• Beschäftigungsart: Vollzeit • Standort: 100 % Remote I Hauptsitz Aschaffenburg I international • Abteilung/Kategorie: IT / Entwicklung • Gehalt:40.",
@@ -1868,24 +1955,6 @@
       "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
     },
     {
-      "company": "Mindrift",
-      "excerpt": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
-      "first_seen": "2026-12-13T05:57:15.276613+00:00",
-      "id": "3e91b2e9d1e080eb",
-      "location": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
-      "posted": "2026-12-19T13:44:27+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "AI-Data-Contributor",
-        "Data-Contributor",
-        "Medical-Data-Contributor"
-      ],
-      "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
-      "url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-251588199?utm_source=api"
-    },
-    {
       "company": "Rackspace",
       "excerpt": "Job Summary: We are seeking a resource with 2-3 yearsâ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure . The candidate will support day-to-day infrastructure management, incident resolution, patching, backups, and mo",
       "first_seen": "2026-12-20T12:09:40.269090+00:00",
@@ -1959,95 +2028,6 @@
       ],
       "title": "Detective & Police Officers - Freelance AI Trainer Project",
       "url": "https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api"
-    },
-    {
-      "company": "Invisible Technologies",
-      "excerpt": "Are you a pavement professional or roadway inspector with hands-on experience conducting or interpreting Pavement Condition Index (PCI) surveys?",
-      "first_seen": "2026-12-18T17:42:41.518498+00:00",
-      "id": "d4aeadd398873073",
-      "location": "Remote",
-      "posted": "2026-12-18T16:57:07+00:00",
-      "salary": "$6/hourly-$20/hourly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Data Science",
-        "Civil-Engineering",
-        "Transportation-Engineering",
-        "Roadway-Inspection",
-        "Pavement-Engineering",
-        "Data-Annotation",
-        "AI-Training"
-      ],
-      "title": "Road Inspector / Civil Engineer – Freelance AI Trainer Project",
-      "url": "https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api"
-    },
-    {
-      "company": "micro1",
-      "excerpt": "Job Title: Engineering Manager, AI Platforms Job Type: Full-time Location: Remote The Role Join our team as an Engineering Manager, AI Platforms and play a pivotal role in shaping the future of distributed AI expertise.",
-      "first_seen": "2026-12-18T17:42:41.518498+00:00",
-      "id": "2ec7dcf4aa5e0109",
-      "location": "Remote",
-      "posted": "2026-12-18T16:34:37+00:00",
-      "salary": "$300k/annual-$450k/annual",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Developer",
-        "AI-Engineering-Manager",
-        "Platform-Engineering-Manager",
-        "AI-ML-Engineering-Manager",
-        "AI-ML-Infrastructure-Engineering-Manager",
-        "Engineering-Manager",
-        "Software-Engineering-Manager",
-        "Platform-Engineer"
-      ],
-      "title": "Engineering Manager, AI Platforms",
-      "url": "https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms?utm_source=api"
-    },
-    {
-      "company": "Invisible Technologies",
-      "excerpt": "Are you an experienced German voice actor eager to shape the future of AI?",
-      "first_seen": "2026-12-18T09:31:59.891156+00:00",
-      "id": "94bdae056c2e87ba",
-      "location": "Remote",
-      "posted": "2026-12-18T07:05:27+00:00",
-      "salary": "$6/hourly-$65/hourly",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Data Science",
-        "Voice-Acting",
-        "AI-Training",
-        "Data-Annotation",
-        "Linguistics",
-        "Entertainment"
-      ],
-      "title": "German Voice Actor - AI Trainer",
-      "url": "https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api"
-    },
-    {
-      "company": "Opinov8",
-      "excerpt": "PROJECT OVERVIEW Our client builds some of the world's most powerful electric motorcycles — championship-winning bikes engineered to outperform traditional combustion engines.",
-      "first_seen": "2026-12-18T09:31:59.891156+00:00",
-      "id": "3c6ee28fcbb0cc05",
-      "location": "Remote",
-      "posted": "2026-12-18T06:29:14+00:00",
-      "salary": "",
-      "salary_min_usd": null,
-      "source": "Himalayas",
-      "tags": [
-        "Developer",
-        "Backend-Engineer",
-        "Software-Engineer",
-        "NodeJS-Developer",
-        "Python-Developer",
-        "Node.Js-Engineer",
-        "Python-Engineer",
-        "Python-Software-Engineer"
-      ],
-      "title": "Senior Software Engineer (Node.js/Python)",
-      "url": "https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api"
     }
   ]
 }
